@@ -1,8 +1,8 @@
-#include "cartffront/coculture.hpp"
+#include "cartsim/coculture.hpp"
 #include <gtest/gtest.h>
 #include <cmath>
 #include <stdexcept>
-namespace cf = cartffront;
+namespace cf = cartsim;
 TEST(CocultureGrowth, ZeroGrowthPreservesFullEventTrajectory) {
     cf::Coculture a({2, 1, 1, 1}, 2, {0, .5, 1}, 42), b({2, 1, 1, 1, 0}, 2, {0, .5, 1}, 42);
     a.advance_to(20);

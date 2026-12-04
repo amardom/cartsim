@@ -37,7 +37,7 @@ All 186 GoogleTest and 143 Python tests pass. The same 186 GoogleTest pass in a 
 Use separate build directories and fresh counters when measuring. The following sequence assumes build-quality-coverage is a NEW directory; for repeat measurements use a new directory or explicitly reset only generated .gcda files within the chosen build after checking its resolved path. Do not delete scientific output folders.
 
 ```sh
-cmake -S . -B build-quality-coverage -DCMAKE_BUILD_TYPE=Debug -DCARTFFRONT_ENABLE_COVERAGE=ON
+cmake -S . -B build-quality-coverage -DCMAKE_BUILD_TYPE=Debug -DCARTSIM_ENABLE_COVERAGE=ON
 cmake --build build-quality-coverage -j 4
 ctest --test-dir build-quality-coverage --output-on-failure
 python3 python/check_cli_outputs.py build-quality-coverage results/new_cli_checks
@@ -52,9 +52,9 @@ python3 -m venv --system-site-packages .venv/quality
 .venv/quality/bin/python -m coverage json
 .venv/quality/bin/python -m coverage html
 
-cmake -S . -B build-quality-sanitize -DCMAKE_BUILD_TYPE=Debug -DCARTFFRONT_ENABLE_SANITIZERS=ON
+cmake -S . -B build-quality-sanitize -DCMAKE_BUILD_TYPE=Debug -DCARTSIM_ENABLE_SANITIZERS=ON
 cmake --build build-quality-sanitize -j 4
-ASAN_OPTIONS=detect_leaks=1 UBSAN_OPTIONS=halt_on_error=1 build-quality-sanitize/cartffront_tests
+ASAN_OPTIONS=detect_leaks=1 UBSAN_OPTIONS=halt_on_error=1 build-quality-sanitize/cartsim_tests
 ```
 
 .coveragerc records the full Python scope, branch measurement and subprocess patch. Coverage and sanitizer builds are intentionally separate; simultaneous options are rejected. C++ coverage needs GCC/gcov; sanitizer flags support GCC/Clang. Python integration tests currently expect normal executables in build/, so build and test the normal configuration first. When used without prior generated reference results, the CLI checker reports reference comparison unavailable instead of fabricating a pass. No graphics rendering is included in the measured Python workload.

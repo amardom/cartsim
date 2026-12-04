@@ -1,10 +1,10 @@
-#include "cartffront/attack.hpp"
+#include "cartsim/attack.hpp"
 #include <gtest/gtest.h>
 #include <cmath>
 #include <limits>
 #include <stdexcept>
 #include <vector>
-namespace cf = cartffront;
+namespace cf = cartsim;
 
 TEST(ContactRelease, CompetingRisksMatchAnalyticEventProbabilities) {
     constexpr int n = 5000;

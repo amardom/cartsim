@@ -158,7 +158,7 @@ def main():
     image = source_bitmap(args.supplement)
     exe, out = args.executable.resolve(strict=True), args.output.resolve()
     sources = [ROOT / "CMakeLists.txt", *sorted(ROOT.glob("src/*.cpp")),
-               *sorted(ROOT.glob("include/cartffront/*.hpp")), Path(__file__).resolve(),
+               *sorted(ROOT.glob("include/cartsim/*.hpp")), Path(__file__).resolve(),
                ROOT / "python/study_support.py", ROOT / "python/validate_coculture.py",
                *sorted(DATA.glob("*"))]
     identity = {"engine_sha256": digest(exe), "supplement_sha256": digest(args.supplement),

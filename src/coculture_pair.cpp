@@ -1,9 +1,9 @@
-#include "cartffront/coculture_pair.hpp"
+#include "cartsim/coculture_pair.hpp"
 #include <cmath>
 #include <limits>
 #include <stdexcept>
 
-namespace cartffront {
+namespace cartsim {
 CoculturePair::CoculturePair(PairRates rates, std::uint64_t seed, bool engaged)
     : rates_(rates), rng_(seed), state_(engaged ? PairState::engaged : PairState::free) {
     for (double rate :

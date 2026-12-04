@@ -1,4 +1,4 @@
-#include "cartffront/microwell.hpp"
+#include "cartsim/microwell.hpp"
 #include <filesystem>
 #include <fstream>
 #include <iomanip>
@@ -27,12 +27,12 @@ int main(int argc, char** argv) {
             return x;
         };
         const auto seed = integer(argv[2]), wells = integer(argv[3]);
-        const cartffront::MicrowellRates rates{real(argv[4]), real(argv[5]), real(argv[6])};
+        const cartsim::MicrowellRates rates{real(argv[4]), real(argv[5]), real(argv[6])};
         const double horizon = real(argv[7]);
         if (std::string(argv[8]) != "v1" || wells == 0 || wells > 1000000 ||
             seed > std::numeric_limits<std::uint64_t>::max() - (wells - 1))
             throw std::invalid_argument("Invalid schema, well count or seed range");
-        (void)cartffront::sample_microwell(rates, horizon, seed);
+        (void)cartsim::sample_microwell(rates, horizon, seed);
         if (std::filesystem::exists(output))
             throw std::invalid_argument("Refuse to overwrite existing output");
         std::ofstream stream(output);
@@ -40,7 +40,7 @@ int main(int argc, char** argv) {
         stream << "well_id,seed,outcome,time_min\n" << std::setprecision(17);
         const char* names[]{"target_death", "detachment", "effector_death", "censored"};
         for (std::uint64_t i = 0; i < wells; ++i) {
-            const auto result = cartffront::sample_microwell(rates, horizon, seed + i);
+            const auto result = cartsim::sample_microwell(rates, horizon, seed + i);
             stream << i << ',' << seed + i << ',' << names[static_cast<int>(result.event)] << ','
                    << result.time_min << '\n';
         }

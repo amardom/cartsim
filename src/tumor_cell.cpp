@@ -1,9 +1,9 @@
-#include "cartffront/tumor_cell.hpp"
+#include "cartsim/tumor_cell.hpp"
 #include <algorithm>
 #include <cmath>
 #include <stdexcept>
 
-namespace cartffront {
+namespace cartsim {
 TumorCell::TumorCell(Sphere initial, ClearanceLaw law, double recognition)
     : initial_(initial), law_(law), recognition_(recognition) {
     if (!std::isfinite(recognition) || recognition < 0 || recognition > 1)

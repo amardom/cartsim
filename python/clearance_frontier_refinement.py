@@ -41,7 +41,7 @@ def main():
         raise ValueError('Reference design mismatch')
     identity=dict(reference_manifest_sha256=digest(ref/'manifest.json'),reference=str(ref),engine_sha256=digest(exe),
         seeds=seeds,scales=list(study.SCALES),rates=list(study.RATES),dts=list(pair),source_sha256={str(p.relative_to(root)):digest(p) for pattern in
-            ('python/*.py','src/*.cpp','include/cartffront/*.hpp','CMakeLists.txt') for p in root.glob(pattern)})
+            ('python/*.py','src/*.cpp','include/cartsim/*.hpp','CMakeLists.txt') for p in root.glob(pattern)})
     if not args.resume:out.mkdir(parents=True,exist_ok=False)
     elif not (out/'manifest.json').exists():raise ValueError('No refinement campaign')
     with coordinator_lock(out):

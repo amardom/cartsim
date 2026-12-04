@@ -1,10 +1,10 @@
-#include "cartffront/contact.hpp"
+#include "cartsim/contact.hpp"
 #include <algorithm>
 #include <cmath>
 #include <limits>
 #include <stdexcept>
 
-namespace cartffront {
+namespace cartsim {
 namespace {
 bool finite(Vec3 v) {
     return std::isfinite(v.x) && std::isfinite(v.y) && std::isfinite(v.z);

@@ -10,16 +10,16 @@ Short example (two paired blocks = 48 total cases), initially capped at five new
 case launches:
 
 ```sh
-python3 python/campaign_runner.py results/new_resumable --executable build-release/cartffront --workers 4 --seeds 2 --max-cases 5
-python3 python/campaign_runner.py results/new_resumable --executable build-release/cartffront --workers 4 --seeds 2 --resume
+python3 python/campaign_runner.py results/new_resumable --executable build-release/cartsim --workers 4 --seeds 2 --max-cases 5
+python3 python/campaign_runner.py results/new_resumable --executable build-release/cartsim --workers 4 --seeds 2 --resume
 ```
 
 Prepared example for a future approximately half-day allocation; choose the number
 of blocks from the scientific design and storage budget rather than this example:
 
 ```sh
-python3 python/campaign_runner.py results/new_budgeted --executable build-release/cartffront --workers 4 --seeds 32 --wall-seconds 43200
-python3 python/campaign_runner.py results/new_budgeted --executable build-release/cartffront --workers 4 --seeds 32 --wall-seconds 43200 --resume
+python3 python/campaign_runner.py results/new_budgeted --executable build-release/cartsim --workers 4 --seeds 32 --wall-seconds 43200
+python3 python/campaign_runner.py results/new_budgeted --executable build-release/cartsim --workers 4 --seeds 32 --wall-seconds 43200 --resume
 ```
 
 Thirty-two blocks here mean 768 finite cases, not a command to keep a machine busy

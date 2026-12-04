@@ -149,7 +149,7 @@ def main():
     source_names = ("spatial_timestep_sensitivity.py", "spatial_dose_study.py",
                     "validate_spatial_regrowth.py", "validate_demo.py", "validate_coculture.py",
                     "residual_regrowth_study.py", "study_support.py")
-    sources = [*sorted(root.glob("src/*.cpp")), *sorted(root.glob("include/cartffront/*.hpp")),
+    sources = [*sorted(root.glob("src/*.cpp")), *sorted(root.glob("include/cartsim/*.hpp")),
                root / "CMakeLists.txt", *[root / "python" / name for name in source_names]]
     identity = {"schema": "spatial_timestep_sensitivity_v1", "mode": mode, "seeds": seeds,
                 "dts": list(DTS), "duration_min": duration, "criteria": CRITERIA,

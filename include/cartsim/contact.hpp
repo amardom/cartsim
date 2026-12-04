@@ -1,10 +1,10 @@
 #pragma once
-#include "cartffront/geometry.hpp"
+#include "cartsim/geometry.hpp"
 #include <cstddef>
 #include <optional>
 #include <span>
 
-namespace cartffront {
+namespace cartsim {
 struct ContactMove {
     Vec3 position;
     std::optional<std::size_t> obstacle_index;

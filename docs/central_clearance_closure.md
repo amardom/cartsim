@@ -7,7 +7,7 @@ This stage fixes dt .003125 versus .0015625 min across the entire original 5-sca
 The extra halving is motivated by the observed failure and is explicitly a new verification stage. It is not evidence of general asymptotic convergence. If a control fails, retain the result as a limitation rather than claiming resolution. Biological validation remains separate.
 
 ```sh
-python3 python/clearance_frontier_refinement.py results/central_clearance_refined_20261028 results/central_clearance_closure_20261028 --executable build-release/cartffront --workers 4 --coarse-dt .003125 --fine-dt .0015625
+python3 python/clearance_frontier_refinement.py results/central_clearance_refined_20261028 results/central_clearance_closure_20261028 --executable build-release/cartsim --workers 4 --coarse-dt .003125 --fine-dt .0015625
 ```
 
 ## Completed result

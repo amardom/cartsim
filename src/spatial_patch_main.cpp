@@ -1,5 +1,5 @@
-#include "cartffront/spatial_patch.hpp"
-#include "cartffront/output.hpp"
+#include "cartsim/spatial_patch.hpp"
+#include "cartsim/output.hpp"
 #include <algorithm>
 #include <cmath>
 #include <filesystem>
@@ -8,7 +8,7 @@
 #include <iostream>
 #include <sstream>
 #include <stdexcept>
-using namespace cartffront;
+using namespace cartsim;
 int main(int argc, char** argv) {
     try {
         if (argc != 7 && argc != 9)

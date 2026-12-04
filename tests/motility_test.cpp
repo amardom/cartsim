@@ -1,10 +1,10 @@
-#include "cartffront/motility.hpp"
+#include "cartsim/motility.hpp"
 #include <gtest/gtest.h>
 #include <cmath>
 #include <limits>
 #include <stdexcept>
 
-namespace cf = cartffront;
+namespace cf = cartsim;
 
 TEST(Motility, ZeroStepAndZeroSpeedLeavePositionUnchanged) {
     cf::MotileCell cell({1, 2, 3}, 6, 2, 42, 0);

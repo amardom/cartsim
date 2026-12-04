@@ -1,11 +1,11 @@
-#include "cartffront/recognition_map.hpp"
+#include "cartsim/recognition_map.hpp"
 #include <algorithm>
 #include <cmath>
 #include <numeric>
 #include <random>
 #include <stdexcept>
 
-namespace cartffront {
+namespace cartsim {
 std::vector<double> make_recognition_map(std::span<const Sphere> geometry, std::string_view layout,
                                          std::size_t negative_count, double positive_recognition,
                                          std::uint64_t map_seed) {

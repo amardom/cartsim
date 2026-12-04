@@ -16,8 +16,8 @@ The renderer uses DejaVu fonts at their Ubuntu paths. The pinned VTK package sup
 Clone the repository or open an existing checkout:
 
 ```sh
-git clone https://github.com/amardom/cartffront_sucio.git
-cd cartffront_sucio
+git clone https://github.com/amardom/cartsim.git
+cd cartsim
 ```
 
 Run every command below from the repository root. Do not copy old build directories or results into a fresh checkout.
@@ -74,6 +74,6 @@ A scientific dose report or companion figure must reject this technical dataset.
 
 ## Full videos and figures
 
-Use the full [antigen campaign](antigen_coverage_video.md#reproduction-when-ready) and [dose/persistence campaign](cd19_spatial_dose_study.md#implementation-and-reproducibility), then follow [progressive playback](progressive_video_playback.md#verification) and [companion figure export](study_companion_figures.md#export). Full scientific outputs require full campaigns and fresh output folders. Progressive rendering also needs the separately documented `build-spatial-release/libcartffront_core.a`; the short workflow does not build that library or regenerate the final movies.
+Use the full [antigen campaign](antigen_coverage_video.md#reproduction-when-ready) and [dose/persistence campaign](cd19_spatial_dose_study.md#implementation-and-reproducibility), then follow [progressive playback](progressive_video_playback.md#verification) and [companion figure export](study_companion_figures.md#export). Full scientific outputs require full campaigns and fresh output folders. Progressive rendering also needs the separately documented `build-spatial-release/libcartsim_core.a`; the short workflow does not build that library or regenerate the final movies.
 
 Source-locked historical campaigns must be audited with their original source revision; do not rewrite hashes or change their mode to make current code accept them. Tests and technical previews do not establish biological validity, convergence or clinical predictions.

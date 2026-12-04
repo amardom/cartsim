@@ -1,9 +1,9 @@
-#include "cartffront/spatial_patch.hpp"
+#include "cartsim/spatial_patch.hpp"
 #include <algorithm>
 #include <cmath>
 #include <random>
 #include <stdexcept>
-namespace cartffront {
+namespace cartsim {
 SpatialPatch make_spatial_patch(std::uint64_t seed, double speed, double kill,
                                 ClearanceLaw clearance, std::span<const double> recognition,
                                 std::size_t effector_count) {

@@ -5,8 +5,8 @@ C++ formatting follows the root `.clang-format`, verified with clang-format 18.1
 Run from the repository root on the files being changed:
 
 ```sh
-clang-format -i src/spatial_regrowth.cpp include/cartffront/spatial_regrowth.hpp
-clang-format --dry-run --Werror src/spatial_regrowth.cpp include/cartffront/spatial_regrowth.hpp
+clang-format -i src/spatial_regrowth.cpp include/cartsim/spatial_regrowth.hpp
+clang-format --dry-run --Werror src/spatial_regrowth.cpp include/cartsim/spatial_regrowth.hpp
 ```
 
 Review formatting changes separately from equations, random-number consumption, event ordering and output schemas. Run the verification appropriate to the affected model or interface.

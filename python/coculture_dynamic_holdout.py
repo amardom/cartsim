@@ -20,7 +20,7 @@ def main():
     root=Path(__file__).resolve().parents[1]
     for name in ('growth_controls','loss_controls','calibration','prediction','heldout'):(out/name).mkdir()
     names=('coculture_dynamic_fit.py', 'coculture_dynamic_holdout.py', 'coculture_holdout.py', 'coculture_identifiability.py', 'validate_coculture_growth.py', 'validate_coculture.py', 'study_support.py')
-    files=[*root.glob('src/coculture*.cpp'),*root.glob('include/cartffront/coculture*.hpp'),root/'CMakeLists.txt',*[root/'python'/n for n in names]]
+    files=[*root.glob('src/coculture*.cpp'),*root.glob('include/cartsim/coculture*.hpp'),root/'CMakeLists.txt',*[root/'python'/n for n in names]]
     manifest=dict(status='running',stage='calibration',scope='Synthetic dynamic populations, known q and exact histories; no biological validation',
         engine_sha256=digest(exe),source_sha256={str(p.relative_to(root)):digest(p) for p in files})
     atomic_json(out/'manifest.json',manifest)

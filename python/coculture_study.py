@@ -111,7 +111,7 @@ def main():
     args=parser.parse_args()
     if args.workers<1:parser.error('Need at least one worker')
     exe=args.executable.resolve(strict=True);out=args.output.resolve();root=Path(__file__).resolve().parents[1]
-    sources=[*root.glob('src/coculture*.cpp'),*root.glob('include/cartffront/coculture*.hpp'),root/'CMakeLists.txt',
+    sources=[*root.glob('src/coculture*.cpp'),*root.glob('include/cartsim/coculture*.hpp'),root/'CMakeLists.txt',
         *[root/'python'/name for name in ('coculture_study.py', 'coculture_classes.py', 'coculture_identifiability.py', 'validate_coculture.py', 'study_support.py')]]
     identity=dict(engine_sha256=digest(exe),sources={str(p.relative_to(root)):digest(p) for p in sources},
         seeds=list(SEEDS),profiles=PROFILES,betas=BETAS,kills=KILLS)

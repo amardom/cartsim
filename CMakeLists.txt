@@ -1,7 +1,7 @@
 cmake_minimum_required(VERSION 3.20)
-project(cartffront_sucio VERSION 0.1.0 LANGUAGES CXX)
+project(cartsim VERSION 0.1.0 LANGUAGES CXX)
 
-add_library(cartffront_core
+add_library(cartsim_core
     # Geometry, cell state and local interactions.
     src/geometry.cpp
     src/motility.cpp
@@ -22,64 +22,64 @@ add_library(cartffront_core
     src/output.cpp
     src/telemetry.cpp
 )
-target_compile_features(cartffront_core PUBLIC cxx_std_20)
-target_include_directories(cartffront_core PUBLIC include)
+target_compile_features(cartsim_core PUBLIC cxx_std_20)
+target_include_directories(cartsim_core PUBLIC include)
 
-option(CARTFFRONT_ENABLE_COVERAGE "Instrument project C++ targets with GCC gcov" OFF)
-option(CARTFFRONT_ENABLE_SANITIZERS "Enable AddressSanitizer and UndefinedBehaviorSanitizer" OFF)
-if(CARTFFRONT_ENABLE_COVERAGE AND CARTFFRONT_ENABLE_SANITIZERS)
+option(CARTSIM_ENABLE_COVERAGE "Instrument project C++ targets with GCC gcov" OFF)
+option(CARTSIM_ENABLE_SANITIZERS "Enable AddressSanitizer and UndefinedBehaviorSanitizer" OFF)
+if(CARTSIM_ENABLE_COVERAGE AND CARTSIM_ENABLE_SANITIZERS)
     message(FATAL_ERROR "Use separate coverage and sanitizer builds")
 endif()
-if(CARTFFRONT_ENABLE_COVERAGE)
+if(CARTSIM_ENABLE_COVERAGE)
     if(NOT CMAKE_CXX_COMPILER_ID STREQUAL "GNU")
         message(FATAL_ERROR "Coverage configuration requires GCC/gcov")
     endif()
-    target_compile_options(cartffront_core PUBLIC --coverage -O0 -g)
-    target_link_options(cartffront_core PUBLIC --coverage)
+    target_compile_options(cartsim_core PUBLIC --coverage -O0 -g)
+    target_link_options(cartsim_core PUBLIC --coverage)
 endif()
-if(CARTFFRONT_ENABLE_SANITIZERS)
+if(CARTSIM_ENABLE_SANITIZERS)
     if(NOT CMAKE_CXX_COMPILER_ID MATCHES "GNU|Clang")
         message(FATAL_ERROR "Sanitizers require GCC or Clang")
     endif()
-    target_compile_options(cartffront_core PUBLIC -fsanitize=address,undefined -fno-omit-frame-pointer)
-    target_link_options(cartffront_core PUBLIC -fsanitize=address,undefined)
+    target_compile_options(cartsim_core PUBLIC -fsanitize=address,undefined -fno-omit-frame-pointer)
+    target_link_options(cartsim_core PUBLIC -fsanitize=address,undefined)
 endif()
 if(CMAKE_CXX_COMPILER_ID MATCHES "GNU|Clang")
-    target_compile_options(cartffront_core PRIVATE -Wall -Wextra -Wpedantic)
+    target_compile_options(cartsim_core PRIVATE -Wall -Wextra -Wpedantic)
 endif()
 
-add_executable(cartffront src/main.cpp)
-target_link_libraries(cartffront PRIVATE cartffront_core)
+add_executable(cartsim src/main.cpp)
+target_link_libraries(cartsim PRIVATE cartsim_core)
 
 add_executable(coculture_demo src/coculture_main.cpp)
-target_link_libraries(coculture_demo PRIVATE cartffront_core)
+target_link_libraries(coculture_demo PRIVATE cartsim_core)
 
 add_executable(spatial_patch_demo src/spatial_patch_main.cpp)
-target_link_libraries(spatial_patch_demo PRIVATE cartffront_core)
+target_link_libraries(spatial_patch_demo PRIVATE cartsim_core)
 
 add_executable(antigen_patch_demo src/antigen_patch_main.cpp)
-target_link_libraries(antigen_patch_demo PRIVATE cartffront_core)
+target_link_libraries(antigen_patch_demo PRIVATE cartsim_core)
 
 add_executable(spatial_regrowth_demo src/spatial_regrowth_main.cpp)
-target_link_libraries(spatial_regrowth_demo PRIVATE cartffront_core)
+target_link_libraries(spatial_regrowth_demo PRIVATE cartsim_core)
 
 add_executable(microwell_demo src/microwell_main.cpp)
-target_link_libraries(microwell_demo PRIVATE cartffront_core)
+target_link_libraries(microwell_demo PRIVATE cartsim_core)
 
 include(CTest)
 if(BUILD_TESTING)
     find_package(GTest CONFIG QUIET)
     if(NOT GTest_FOUND)
-        set(CARTFFRONT_GTEST_SOURCE_DIR "" CACHE PATH "Local GoogleTest source directory")
-        if(NOT CARTFFRONT_GTEST_SOURCE_DIR AND EXISTS "/usr/src/googletest/CMakeLists.txt")
-            set(CARTFFRONT_GTEST_SOURCE_DIR "/usr/src/googletest")
+        set(CARTSIM_GTEST_SOURCE_DIR "" CACHE PATH "Local GoogleTest source directory")
+        if(NOT CARTSIM_GTEST_SOURCE_DIR AND EXISTS "/usr/src/googletest/CMakeLists.txt")
+            set(CARTSIM_GTEST_SOURCE_DIR "/usr/src/googletest")
         endif()
-        if(NOT EXISTS "${CARTFFRONT_GTEST_SOURCE_DIR}/CMakeLists.txt")
-            message(FATAL_ERROR "GoogleTest required. Install it or set CARTFFRONT_GTEST_SOURCE_DIR.")
+        if(NOT EXISTS "${CARTSIM_GTEST_SOURCE_DIR}/CMakeLists.txt")
+            message(FATAL_ERROR "GoogleTest required. Install it or set CARTSIM_GTEST_SOURCE_DIR.")
         endif()
-        add_subdirectory("${CARTFFRONT_GTEST_SOURCE_DIR}" "${CMAKE_BINARY_DIR}/googletest" EXCLUDE_FROM_ALL)
+        add_subdirectory("${CARTSIM_GTEST_SOURCE_DIR}" "${CMAKE_BINARY_DIR}/googletest" EXCLUDE_FROM_ALL)
     endif()
-    add_executable(cartffront_tests
+    add_executable(cartsim_tests
         # Geometry, cell state and local interactions.
         tests/geometry_test.cpp
         tests/motility_test.cpp
@@ -112,9 +112,9 @@ if(BUILD_TESTING)
         tests/numerical_robustness_test.cpp
         tests/numerical_reference_test.cpp
     )
-    target_link_libraries(cartffront_tests PRIVATE cartffront_core GTest::gtest_main)
+    target_link_libraries(cartsim_tests PRIVATE cartsim_core GTest::gtest_main)
     include(GoogleTest)
-    gtest_discover_tests(cartffront_tests PROPERTIES LABELS "core")
+    gtest_discover_tests(cartsim_tests PROPERTIES LABELS "core")
 
     # Share the same export-test target with its standalone configuration.
     add_subdirectory(tests/video_export)

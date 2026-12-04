@@ -13,7 +13,7 @@ def main():
     parser.add_argument('output',type=Path);parser.add_argument('--executable',type=Path,required=True)
     args=parser.parse_args();exe=args.executable.resolve(strict=True);out=args.output.resolve();out.mkdir(parents=True,exist_ok=False)
     root=Path(__file__).resolve().parents[1];rate=math.log(2)/120;seeds=tuple(range(9000,9016))
-    files=[*root.glob('src/coculture*.cpp'),*root.glob('include/cartffront/coculture*.hpp'),root/'CMakeLists.txt',
+    files=[*root.glob('src/coculture*.cpp'),*root.glob('include/cartsim/coculture*.hpp'),root/'CMakeLists.txt',
         *[root/'python'/n for n in ('coculture_loss_study.py', 'validate_coculture_growth.py', 'validate_coculture.py', 'study_support.py')]]
     m=dict(status='running',rate=rate,seeds=seeds,calibrated=False,engine_sha256=digest(exe),sources={str(p.relative_to(root)):digest(p) for p in files})
     atomic_json(out/'manifest.json',m)

@@ -1,13 +1,13 @@
-#include "cartffront/attack.hpp"
-#include "cartffront/contact.hpp"
-#include "cartffront/run_config.hpp"
+#include "cartsim/attack.hpp"
+#include "cartsim/contact.hpp"
+#include "cartsim/run_config.hpp"
 #include <gtest/gtest.h>
 #include <array>
 #include <cmath>
 #include <limits>
 #include <stdexcept>
 #include <vector>
-namespace cf = cartffront;
+namespace cf = cartsim;
 using namespace std::literals;
 
 TEST(Recognition, RejectsCoefficientsOutsideFiniteUnitInterval) {

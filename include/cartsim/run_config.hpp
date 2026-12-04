@@ -4,7 +4,7 @@
 #include <span>
 #include <string>
 #include <string_view>
-namespace cartffront {
+namespace cartsim {
 struct RunConfig {
     std::string output_directory;
     std::string geometry{"cubic"};

@@ -98,7 +98,7 @@ def main():
     parser=argparse.ArgumentParser(description=__doc__);parser.add_argument('output',type=Path);parser.add_argument('--executable',type=Path,required=True);parser.add_argument('--workers',type=int,default=4);args=parser.parse_args()
     require(args.workers>0,'Need positive worker count');out=args.output.resolve();out.mkdir(parents=True,exist_ok=False);exe=args.executable.resolve(strict=True)
     root=Path(__file__).resolve().parents[1]
-    source_paths=[*root.glob('src/coculture*.cpp'),*root.glob('include/cartffront/coculture*.hpp'),root/'CMakeLists.txt',*[root/'python'/s for s in ('cd19_collaboration_demo.py', 'coculture_identifiability.py', 'validate_coculture.py', 'study_support.py')]]
+    source_paths=[*root.glob('src/coculture*.cpp'),*root.glob('include/cartsim/coculture*.hpp'),root/'CMakeLists.txt',*[root/'python'/s for s in ('cd19_collaboration_demo.py', 'coculture_identifiability.py', 'validate_coculture.py', 'study_support.py')]]
     manifest={'status':'planned','synthetic':True,'biologically_calibrated':False,'scenarios':SCENARIOS,'seeds':SEEDS,'workers':args.workers,'engine_sha256':digest(exe),'sources':{str(p.relative_to(root)):digest(p) for p in source_paths},'assumptions':['200 targets, 20 effectors, 1e6 um3, 120 min, separation 1/min','Well mixed; constant rates; uniform fixed q; no proliferation or effector loss','All events and identities exactly observed; no marker delay','Intervals quantify Monte Carlo sampling only; not biological uncertainty']}
     mp=out/'manifest.json';mp.write_text(json.dumps(manifest,indent=2)+'\n')
     (out/'cases').mkdir()

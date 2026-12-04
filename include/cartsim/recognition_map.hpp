@@ -1,11 +1,11 @@
 #pragma once
-#include "cartffront/geometry.hpp"
+#include "cartsim/geometry.hpp"
 #include <cstdint>
 #include <span>
 #include <string_view>
 #include <vector>
 
-namespace cartffront {
+namespace cartsim {
 // Core/shell rank center distance, breaking ties by cell ID.
 // Dispersed assigns a uniform random subset without enforcing minimum separation.
 std::vector<double> make_recognition_map(std::span<const Sphere> geometry, std::string_view layout,

@@ -1,8 +1,8 @@
-#include "cartffront/assay.hpp"
+#include "cartsim/assay.hpp"
 #include <cmath>
 #include <stdexcept>
 
-namespace cartffront {
+namespace cartsim {
 namespace {
 void validate(AssayState s) {
     if (!std::isfinite(s.live) || s.live < 0 || !std::isfinite(s.dead_reporter) ||

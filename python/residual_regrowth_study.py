@@ -89,7 +89,7 @@ def main():
     p=argparse.ArgumentParser(description=__doc__);p.add_argument('output',type=Path);p.add_argument('--executable',type=Path,required=True);p.add_argument('--workers',type=int,default=4);p.add_argument('--verification',action='store_true');p.add_argument('--resume',action='store_true');a=p.parse_args()
     require(a.workers>0,'Need positive worker count');exe=a.executable.resolve(strict=True);out=a.output.resolve();root=Path(__file__).resolve().parents[1]
     seeds=list(range(12000,12002 if a.verification else 12032));duration=4. if a.verification else 720.
-    sources=[*root.glob('src/coculture*.cpp'),*root.glob('include/cartffront/coculture*.hpp'),root/'CMakeLists.txt',*[root/'python'/n for n in ('residual_regrowth_study.py','validate_coculture_growth.py','validate_coculture.py','study_support.py')]]
+    sources=[*root.glob('src/coculture*.cpp'),*root.glob('include/cartsim/coculture*.hpp'),root/'CMakeLists.txt',*[root/'python'/n for n in ('residual_regrowth_study.py','validate_coculture_growth.py','validate_coculture.py','study_support.py')]]
     identity={'schema':'residual_regrowth_campaign_v1','mode':'verification' if a.verification else 'study','seeds':seeds,'conditions':CONDITIONS,'duration_min':duration,'criteria':CRITERIA,'engine_sha256':digest(exe),'sources':{str(f.relative_to(root)):digest(f) for f in sources}}
     if not a.resume:out.mkdir(parents=True,exist_ok=False)
     with coordinator_lock(out):

@@ -2,7 +2,7 @@
 #include <cmath>
 #include <cstddef>
 #include <stdexcept>
-namespace cartffront {
+namespace cartsim {
 inline bool dense_video_frame_due(std::size_t step, std::size_t steps, double dt,
                                   std::size_t stride) {
     if (step > steps || !std::isfinite(dt) || dt <= 0 || stride == 0 || !std::isfinite(step * dt))

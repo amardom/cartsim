@@ -19,7 +19,7 @@ shuffle implementations can differ. Geometry and dynamic seeds remain separate.
 ## Configuration and exported assignment
 
 ```sh
-./build/cartffront results/new_shell --geometry irregular --recognition-map shell --negative-count 117 --map-seed 123 --recognition 1 --no-frames
+./build/cartsim results/new_shell --geometry irregular --recognition-map shell --negative-count 117 --map-seed 123 --recognition 1 --no-frames
 ```
 
 Use a new output directory each time. The same command with `dispersed` or `core`

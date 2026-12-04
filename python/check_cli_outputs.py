@@ -9,7 +9,7 @@ from spatial_patch_campaign import audit as validate_spatial
 
 def main():
  p=argparse.ArgumentParser(description=__doc__);p.add_argument('build',type=Path);p.add_argument('output',type=Path);a=p.parse_args();build=a.build.resolve();out=a.output.resolve();out.mkdir(parents=True,exist_ok=False);records=[]
- designs=[('cartffront',['--duration','.2','--dt','.05','--frame-stride','1']),('coculture_demo',['--targets','4','--effectors','2','--null-count','1','--beta','1000','--volume','1000','--division','.05','--loss','.1','--duration','20','--sample','1']),('spatial_patch_demo',['7300','6','1','.05','1']),('antigen_patch_demo',['OR','7300','107300','.05','1','1'])]
+ designs=[('cartsim',['--duration','.2','--dt','.05','--frame-stride','1']),('coculture_demo',['--targets','4','--effectors','2','--null-count','1','--beta','1000','--volume','1000','--division','.05','--loss','.1','--duration','20','--sample','1']),('spatial_patch_demo',['7300','6','1','.05','1']),('antigen_patch_demo',['OR','7300','107300','.05','1','1'])]
  for exe,flags in designs:
   folder=out/exe;proc=subprocess.run([str(build/exe),str(folder),*flags],capture_output=True,text=True);require(proc.returncode==0,proc.stderr)
   if exe=='coculture_demo':report=validate_dynamic(folder)

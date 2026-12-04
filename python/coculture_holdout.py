@@ -69,7 +69,7 @@ def main():
     q=[0]*20+[.1]*40+[.25]*40+[.5]*50+[1]*50
     table.write_text('target_id,source_id,recognition,cd19_value,cd19_unit\n'+''.join(f'{i},synthetic_{i},{v},,\n' for i,v in enumerate(q)))
     root=Path(__file__).resolve().parents[1]
-    sources=[*root.glob('src/coculture*.cpp'),*root.glob('include/cartffront/coculture*.hpp'),root/'CMakeLists.txt',
+    sources=[*root.glob('src/coculture*.cpp'),*root.glob('include/cartsim/coculture*.hpp'),root/'CMakeLists.txt',
         *[root/'python'/name for name in ('coculture_holdout.py', 'coculture_identifiability.py', 'validate_coculture.py', 'study_support.py')]]
     manifest=dict(status='running',stage='calibration',calibrated=False,
         scope='Synthetic same-model rehearsal; known q, exact events; no biological validation',

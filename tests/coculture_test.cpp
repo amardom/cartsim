@@ -1,10 +1,10 @@
-#include "cartffront/coculture.hpp"
+#include "cartsim/coculture.hpp"
 #include <gtest/gtest.h>
 #include <algorithm>
 #include <array>
 #include <cmath>
 #include <stdexcept>
-namespace cf = cartffront;
+namespace cf = cartsim;
 
 TEST(Coculture, RejectsInvalidInputsAndObservationTimes) {
     const double inf = std::numeric_limits<double>::infinity(),

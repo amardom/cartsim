@@ -4,7 +4,7 @@
 #include <cstddef>
 #include <cstdint>
 
-namespace cartffront {
+namespace cartsim {
 
 // All lengths are in micrometers; spheres represent excluded volume.
 struct Vec3 {

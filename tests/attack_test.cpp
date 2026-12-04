@@ -1,10 +1,10 @@
-#include "cartffront/attack.hpp"
+#include "cartsim/attack.hpp"
 #include <gtest/gtest.h>
 #include <cmath>
 #include <limits>
 #include <stdexcept>
 #include <vector>
-namespace cf = cartffront;
+namespace cf = cartsim;
 TEST(Attack, ZeroRateAndZeroExposureNeverKill) {
     cf::AttackClock off(0, 42, 1), on(1, 42, 1);
     EXPECT_FALSE(off.expose(1e100));

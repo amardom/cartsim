@@ -1,11 +1,11 @@
-#include "cartffront/tumor_cell.hpp"
-#include "cartffront/contact.hpp"
+#include "cartsim/tumor_cell.hpp"
+#include "cartsim/contact.hpp"
 #include <gtest/gtest.h>
 #include <cmath>
 #include <limits>
 #include <stdexcept>
 #include <vector>
-namespace cf = cartffront;
+namespace cf = cartsim;
 
 TEST(TumorCell, LivingCellDoesNotClearWithElapsedTime) {
     cf::TumorCell c({{1, 2, 3}, 5}, {2, 4});

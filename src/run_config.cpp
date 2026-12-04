@@ -1,9 +1,9 @@
-#include "cartffront/run_config.hpp"
+#include "cartsim/run_config.hpp"
 #include <charconv>
 #include <cmath>
 #include <stdexcept>
 #include <unordered_set>
-namespace cartffront {
+namespace cartsim {
 namespace {
 template <class T> T parse_number(std::string_view text) {
     T value{};

@@ -1,9 +1,9 @@
-#include "cartffront/microwell.hpp"
+#include "cartsim/microwell.hpp"
 #include <gtest/gtest.h>
 #include <array>
 #include <cmath>
 #include <limits>
-namespace cf = cartffront;
+namespace cf = cartsim;
 TEST(Microwell, ZeroHazardsAndZeroHorizonAreCensored) {
     const auto off = cf::sample_microwell({0, 0, 0}, 720, 1);
     EXPECT_EQ(off.event, cf::MicrowellEvent::censored);

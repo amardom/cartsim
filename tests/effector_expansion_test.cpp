@@ -1,10 +1,10 @@
-#include "cartffront/coculture.hpp"
-#include "cartffront/coculture_run.hpp"
+#include "cartsim/coculture.hpp"
+#include "cartsim/coculture_run.hpp"
 #include <gtest/gtest.h>
 #include <algorithm>
 #include <cmath>
 #include <limits>
-namespace cf = cartffront;
+namespace cf = cartsim;
 TEST(EffectorExpansion, ZeroDefaultPreservesEveryLegacyEventAndBudget) {
     cf::Coculture a({2, 1, 1, 1, .1, .2}, 3, {0, .5, 1}, 12),
         b({2, 1, 1, 1, .1, .2, 0}, 3, {0, .5, 1}, 12);

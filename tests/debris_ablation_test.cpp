@@ -1,8 +1,8 @@
-#include "cartffront/attack.hpp"
+#include "cartsim/attack.hpp"
 #include <gtest/gtest.h>
 #include <vector>
 #include <stdexcept>
-namespace cf = cartffront;
+namespace cf = cartsim;
 
 TEST(DebrisAblation, DisablesOnlyDeadExclusionWhilePreservingVolumeLaw) {
     cf::MotileCell moving({}, 6, 1e12, 42, 1);

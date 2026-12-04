@@ -1,4 +1,4 @@
-#include "cartffront/output.hpp"
+#include "cartsim/output.hpp"
 #include <cmath>
 #include <iomanip>
 #include <locale>
@@ -6,7 +6,7 @@
 #include <stdexcept>
 #include <unordered_set>
 
-namespace cartffront {
+namespace cartsim {
 void write_vtp(std::ostream& out, std::span<const VisualCell> cells) {
     std::unordered_set<std::uint64_t> ids;
     for (const auto& c : cells) {

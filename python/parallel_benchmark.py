@@ -92,7 +92,7 @@ def main():
     env = dict(os.environ, **THREAD_ENV)
     cases = [(c, s) for s in range(7600, 7612) for c in ARMS]
     sources = [root / "CMakeLists.txt", *sorted(root.glob("src/*.cpp")),
-               *sorted(root.glob("include/cartffront/*.hpp")), *sorted(root.glob("python/*.py"))]
+               *sorted(root.glob("include/cartsim/*.hpp")), *sorted(root.glob("python/*.py"))]
     identity = {"engine_sha256": digest(exe),
                 "sources": {str(p.relative_to(root)): digest(p) for p in sources}}
     out.mkdir(parents=True, exist_ok=False)

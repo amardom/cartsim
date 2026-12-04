@@ -1,12 +1,12 @@
-#include "cartffront/attack.hpp"
-#include "cartffront/contact.hpp"
+#include "cartsim/attack.hpp"
+#include "cartsim/contact.hpp"
 #include <cmath>
 #include <algorithm>
 #include <limits>
 #include <stdexcept>
 #include <vector>
 
-namespace cartffront {
+namespace cartsim {
 AttackClock::AttackClock(double rate, std::uint64_t seed, std::uint64_t id,
                          std::uint32_t stream_tag)
     : rate_(rate) {

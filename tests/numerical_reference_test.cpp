@@ -1,4 +1,4 @@
-#include "cartffront/spatial_regrowth.hpp"
+#include "cartsim/spatial_regrowth.hpp"
 #include <gtest/gtest.h>
 #include <algorithm>
 #include <array>
@@ -8,7 +8,7 @@
 #include <numeric>
 #include <vector>
 
-namespace cf = cartffront;
+namespace cf = cartsim;
 namespace {
 constexpr std::array<double, 4> steps{.1, .05, .025, .0125};
 constexpr cf::ClearanceLaw clearance{.23, .61};

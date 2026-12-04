@@ -1,9 +1,9 @@
-#include "cartffront/spatial_regrowth.hpp"
+#include "cartsim/spatial_regrowth.hpp"
 #include <algorithm>
 #include <cmath>
 #include <numbers>
 #include <stdexcept>
-namespace cartffront {
+namespace cartsim {
 double SpatialRegrowth::uniform(std::mt19937_64& r) {
     return (static_cast<double>(r() >> 12) + .5) * 0x1p-52;
 }

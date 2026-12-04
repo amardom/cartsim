@@ -73,8 +73,8 @@ diagnósticos, sin nuevas afirmaciones cuantitativas sobre penetración.
 
 ```sh
 cmake --build build-release -j 2
-python3 python/clearance_frontier_study.py results/new_central_question --executable build-release/cartffront --workers 4 --seeds 16
-python3 python/clearance_frontier_study.py results/new_central_question --executable build-release/cartffront --workers 4 --seeds 16 --resume
+python3 python/clearance_frontier_study.py results/new_central_question --executable build-release/cartsim --workers 4 --seeds 16
+python3 python/clearance_frontier_study.py results/new_central_question --executable build-release/cartsim --workers 4 --seeds 16 --resume
 ```
 
 `python/clearance_frontier_study.py` conserva checkpoints por caso validado,
@@ -118,7 +118,7 @@ par de pasos. Esto es un nuevo refinamiento con procedencia declarada, no una
 reanudación que pretenda ignorar cambios de fuente. La referencia no se modifica.
 
 ```sh
-python3 python/clearance_frontier_refinement.py results/central_clearance_frontier_20261028 results/new_central_refinement --executable build-release/cartffront --workers 4
+python3 python/clearance_frontier_refinement.py results/central_clearance_frontier_20261028 results/new_central_refinement --executable build-release/cartsim --workers 4
 ```
 
 El resultado de esta comparación .00625/.003125 determina si se satisface el

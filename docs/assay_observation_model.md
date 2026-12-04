@@ -3,7 +3,7 @@
 ## Scope
 
 This increment adds a separate nonspatial observation primitive in
-`include/cartffront/assay.hpp` / `src/assay.cpp`, and audits control fluorescence
+`include/cartsim/assay.hpp` / `src/assay.cpp`, and audits control fluorescence
 with `python/archive/gastric/gsu_control_growth.py`. It does not add growth to the spatial engine,
 fit CAR-T cytotoxicity, or claim reproduction of the complete GSU experiment.
 

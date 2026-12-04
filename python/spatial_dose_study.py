@@ -70,7 +70,7 @@ def summarize(rows,seeds=SEEDS,dts=DTS):
 def main():
  parser=argparse.ArgumentParser(description=__doc__);parser.add_argument('output',type=Path);parser.add_argument('--executable',required=True,type=Path);parser.add_argument('--workers',type=int,default=4);parser.add_argument('--verification',action='store_true');parser.add_argument('--resume',action='store_true');a=parser.parse_args();require(a.workers>0,'Need positive workers')
  root=Path(__file__).resolve().parents[1];exe=a.executable.resolve(strict=True);out=a.output.resolve();seeds=list(SEEDS[:1] if a.verification else SEEDS);duration=4. if a.verification else 720.
- sources=[*sorted((root/'src').glob('*.cpp')),*sorted((root/'include/cartffront').glob('*.hpp')),root/'CMakeLists.txt',*[root/'python'/n for n in ('spatial_dose_study.py','validate_spatial_regrowth.py','validate_demo.py','validate_coculture.py','residual_regrowth_study.py','study_support.py')]]
+ sources=[*sorted((root/'src').glob('*.cpp')),*sorted((root/'include/cartsim').glob('*.hpp')),root/'CMakeLists.txt',*[root/'python'/n for n in ('spatial_dose_study.py','validate_spatial_regrowth.py','validate_demo.py','validate_coculture.py','residual_regrowth_study.py','study_support.py')]]
  identity={'schema':'spatial_dose_persistence_v1','mode':'verification' if a.verification else 'study','conditions':CONDITIONS,'seeds':seeds,'dts':list(DTS),'duration_min':duration,'criteria':CRITERIA,'engine_sha256':digest(exe),'sources':{str(f.relative_to(root)):digest(f) for f in sources}}
  if not a.resume:out.mkdir(parents=True,exist_ok=False)
  with coordinator_lock(out):

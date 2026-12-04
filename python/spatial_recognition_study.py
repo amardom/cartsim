@@ -135,7 +135,7 @@ def main():
     sha=lambda p:hashlib.sha256(p.read_bytes()).hexdigest()
     manifest=dict(status='running',workers=args.workers,seeds=seeds,dts=DTS,
         executable_sha256=sha(exe),source_sha256={str(p.relative_to(root)):sha(p)
-            for pattern in ['src/*.cpp','include/cartffront/*.hpp','python/*.py','tests/*.*','CMakeLists.txt'] for p in root.glob(pattern)},
+            for pattern in ['src/*.cpp','include/cartsim/*.hpp','python/*.py','tests/*.*','CMakeLists.txt'] for p in root.glob(pattern)},
         primary='(positive kills at rate4 - rate1) immediate minus delayed, per map',
         matched='same geometry and map within seed block across rate, clearance and dt; geometry shared across maps',
         central_region='initial center radius <=25 um; denominator can be zero, secondary descriptive only',

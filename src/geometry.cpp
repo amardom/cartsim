@@ -1,4 +1,4 @@
-#include "cartffront/geometry.hpp"
+#include "cartsim/geometry.hpp"
 
 #include <cmath>
 #include <algorithm>
@@ -6,7 +6,7 @@
 #include <random>
 #include <stdexcept>
 
-namespace cartffront {
+namespace cartsim {
 
 double distance(Vec3 a, Vec3 b) {
     return std::hypot(a.x - b.x, a.y - b.y, a.z - b.z);

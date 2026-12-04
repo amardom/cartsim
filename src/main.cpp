@@ -1,9 +1,9 @@
-#include "cartffront/geometry.hpp"
-#include "cartffront/motility.hpp"
-#include "cartffront/output.hpp"
-#include "cartffront/attack.hpp"
-#include "cartffront/run_config.hpp"
-#include "cartffront/recognition_map.hpp"
+#include "cartsim/geometry.hpp"
+#include "cartsim/motility.hpp"
+#include "cartsim/output.hpp"
+#include "cartsim/attack.hpp"
+#include "cartsim/run_config.hpp"
+#include "cartsim/recognition_map.hpp"
 #include <algorithm>
 #include <chrono>
 #include <cmath>
@@ -21,16 +21,16 @@ int main(int argc, char** argv) {
         std::vector<std::string_view> arguments;
         for (int i = 1; i < argc; ++i)
             arguments.emplace_back(argv[i]);
-        const auto config = cartffront::parse_run_config(arguments);
+        const auto config = cartsim::parse_run_config(arguments);
         const auto started = std::chrono::steady_clock::now();
         const std::filesystem::path output = config.output_directory;
         if (!std::filesystem::create_directory(output))
             throw std::runtime_error("Output directory already exists; choose a new path");
-        auto initial_tumor = cartffront::make_spheroid(50.0, 5.0);
+        auto initial_tumor = cartsim::make_spheroid(50.0, 5.0);
         if (config.geometry == "irregular")
-            initial_tumor = cartffront::make_irregular_spheroid(50.0, 5.0, initial_tumor.size(),
+            initial_tumor = cartsim::make_irregular_spheroid(50.0, 5.0, initial_tumor.size(),
                                                                 config.geometry_seed);
-        const auto recognition = cartffront::make_recognition_map(
+        const auto recognition = cartsim::make_recognition_map(
             initial_tumor, config.recognition_map, config.negative_count, config.recognition,
             config.map_seed);
         const auto negative_count = std::count(recognition.begin(), recognition.end(), 0.0);
@@ -44,37 +44,37 @@ int main(int argc, char** argv) {
         map_file.close();
         if (!map_file)
             throw std::runtime_error("Failed to write recognition map");
-        std::vector<cartffront::VisualCell> initial_visual;
+        std::vector<cartsim::VisualCell> initial_visual;
         for (std::size_t i = 0; i < initial_tumor.size(); ++i)
             initial_visual.push_back({i, initial_tumor[i], 0});
         std::ofstream geometry_file(output / "initial_tumor.vtp");
-        cartffront::write_vtp(geometry_file, initial_visual);
+        cartsim::write_vtp(geometry_file, initial_visual);
         geometry_file.close();
         if (!geometry_file)
             throw std::runtime_error("Failed to write initial geometry");
-        std::vector<cartffront::TumorCell> tumor;
+        std::vector<cartsim::TumorCell> tumor;
         for (std::size_t i = 0; i < initial_tumor.size(); ++i)
             tumor.emplace_back(initial_tumor[i],
-                               cartffront::ClearanceLaw{config.hold_minutes, config.shrink_minutes},
+                               cartsim::ClearanceLaw{config.hold_minutes, config.shrink_minutes},
                                recognition[i]);
         constexpr int n_cart = 24;
         constexpr double cart_radius = 3.0;
-        std::vector<cartffront::MotileCell> cart;
-        std::vector<cartffront::AttackClock> attacks;
-        std::vector<cartffront::ContactRelease> releases;
+        std::vector<cartsim::MotileCell> cart;
+        std::vector<cartsim::AttackClock> attacks;
+        std::vector<cartsim::ContactRelease> releases;
         for (int i = 0; i < n_cart; ++i) {
             const double z = 1.0 - 2.0 * (i + .5) / n_cart;
             const double phi = i * std::numbers::pi * (3 - std::sqrt(5.0));
             const double radial = std::sqrt(1 - z * z);
             cart.emplace_back(
-                cartffront::Vec3{60 * radial * std::cos(phi), 60 * radial * std::sin(phi), 60 * z},
+                cartsim::Vec3{60 * radial * std::cos(phi), 60 * radial * std::sin(phi), 60 * z},
                 6, 2, config.seed, tumor.size() + i);
             attacks.emplace_back(config.attack_rate_per_min, config.seed, tumor.size() + i);
             releases.emplace_back(config.detach_rate_per_min, config.refractory_minutes,
                                   config.seed, tumor.size() + i);
         }
-        std::vector<cartffront::CellTelemetry> telemetry(cart.size());
-        std::vector<cartffront::FrameFile> frames;
+        std::vector<cartsim::CellTelemetry> telemetry(cart.size());
+        std::vector<cartsim::FrameFile> frames;
         std::ofstream metrics(output / "counts.csv");
         metrics
             << std::setprecision(17)
@@ -85,14 +85,14 @@ int main(int argc, char** argv) {
             static_cast<std::size_t>(std::ceil(config.duration_minutes / config.dt_minutes));
         for (std::size_t step = 0; step <= steps; ++step) {
             const double time = std::min(step * config.dt_minutes, config.duration_minutes);
-            std::vector<cartffront::VisualCell> cells;
+            std::vector<cartsim::VisualCell> cells;
             std::size_t alive = 0, dead = 0, removed = 0;
             double dead_volume = 0;
             for (std::size_t i = 0; i < tumor.size(); ++i) {
                 const auto state = tumor[i].state();
-                if (state == cartffront::TumorState::alive)
+                if (state == cartsim::TumorState::alive)
                     ++alive;
-                else if (state == cartffront::TumorState::dead) {
+                else if (state == cartsim::TumorState::dead) {
                     ++dead;
                     dead_volume += initial_volume * tumor[i].volume_fraction();
                 } else
@@ -100,19 +100,19 @@ int main(int argc, char** argv) {
                 if (config.frames)
                     if (auto sphere = tumor[i].obstacle())
                         cells.push_back(
-                            {i, *sphere, 0, state == cartffront::TumorState::dead ? 1 : 0});
+                            {i, *sphere, 0, state == cartsim::TumorState::dead ? 1 : 0});
             }
             double depth_sum = 0, depth_max = 0;
             for (std::size_t i = 0; i < cart.size(); ++i) {
                 const double depth =
-                    std::max(0.0, 50 - cartffront::distance(cart[i].position(), {}));
+                    std::max(0.0, 50 - cartsim::distance(cart[i].position(), {}));
                 depth_sum += depth;
                 depth_max = std::max(depth_max, depth);
                 if (config.frames)
                     cells.push_back({tumor.size() + i, {cart[i].position(), cart_radius}, 1});
             }
             deepest_ever = std::max(deepest_ever, depth_max);
-            cartffront::CellTelemetry total;
+            cartsim::CellTelemetry total;
             for (const auto& stats : telemetry) {
                 total.live_contact_minutes += stats.live_contact_minutes;
                 total.moving_minutes += stats.moving_minutes;
@@ -136,7 +136,7 @@ int main(int argc, char** argv) {
                 std::ostringstream name;
                 name << "frame_" << std::setw(6) << std::setfill('0') << step << ".vtp";
                 std::ofstream file(output / name.str());
-                cartffront::write_vtp(file, cells);
+                cartsim::write_vtp(file, cells);
                 file.close();
                 if (!file)
                     throw std::runtime_error("Failed to close frame file");
@@ -145,12 +145,12 @@ int main(int argc, char** argv) {
             if (step < steps) {
                 const double next =
                     std::min((step + 1) * config.dt_minutes, config.duration_minutes);
-                cartffront::advance_combat_step(tumor, cart, attacks, cart_radius, next - time,
+                cartsim::advance_combat_step(tumor, cart, attacks, cart_radius, next - time,
                                                 telemetry, 50, config.debris_blocks, releases);
             }
         }
         std::ofstream endpoints(output / "final_tumor.csv");
-        cartffront::write_tumor_endpoints(endpoints, tumor);
+        cartsim::write_tumor_endpoints(endpoints, tumor);
         endpoints.close();
         if (!endpoints)
             throw std::runtime_error("Failed to close tumor endpoints");
@@ -159,7 +159,7 @@ int main(int argc, char** argv) {
             throw std::runtime_error("Failed to write metrics");
         if (config.frames) {
             std::ofstream index(output / "cells.pvd");
-            cartffront::write_pvd(index, frames);
+            cartsim::write_pvd(index, frames);
             index.close();
             if (!index)
                 throw std::runtime_error("Failed to close collection file");
@@ -208,7 +208,7 @@ int main(int argc, char** argv) {
     } catch (const std::exception& e) {
         std::cerr
             << "Error: " << e.what()
-            << "\nUsage: cartffront NEW_OUTPUT_DIRECTORY [--geometry cubic|irregular] [--geometry-seed UINT64] [--frame-stride N] [--dt MIN] [--duration MIN] [--seed UINT64] [--hold MIN] [--shrink MIN] [--attack-rate PER_MIN] [--recognition Q_IN_0_1] [--recognition-map uniform|dispersed|core|shell] [--negative-count N] [--map-seed UINT64] [--detach-rate PER_MIN] [--refractory MIN] [--no-frames] [--pass-through-debris]\n";
+            << "\nUsage: cartsim NEW_OUTPUT_DIRECTORY [--geometry cubic|irregular] [--geometry-seed UINT64] [--frame-stride N] [--dt MIN] [--duration MIN] [--seed UINT64] [--hold MIN] [--shrink MIN] [--attack-rate PER_MIN] [--recognition Q_IN_0_1] [--recognition-map uniform|dispersed|core|shell] [--negative-count N] [--map-seed UINT64] [--detach-rate PER_MIN] [--refractory MIN] [--no-frames] [--pass-through-debris]\n";
         return 1;
     }
 }

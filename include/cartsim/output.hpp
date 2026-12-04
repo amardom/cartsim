@@ -1,12 +1,12 @@
 #pragma once
-#include "cartffront/geometry.hpp"
-#include "cartffront/tumor_cell.hpp"
+#include "cartsim/geometry.hpp"
+#include "cartsim/tumor_cell.hpp"
 #include <cstdint>
 #include <iosfwd>
 #include <span>
 #include <string>
 
-namespace cartffront {
+namespace cartsim {
 struct VisualCell {
     std::uint64_t id;
     Sphere sphere;

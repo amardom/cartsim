@@ -42,5 +42,5 @@ Para una afirmacion cientifica fuerte queda comprobar que el efecto no depende d
 Resultados, logs, metadatos, manifiestos, hashes, resumentes y controles: results/debris_ablation_001/.
 
 ```sh
-python3 python/debris_ablation_study.py results/telemetry_001 results/nueva_ablacion --executable build-release/cartffront --workers 4
+python3 python/debris_ablation_study.py results/telemetry_001 results/nueva_ablacion --executable build-release/cartsim --workers 4
 ```

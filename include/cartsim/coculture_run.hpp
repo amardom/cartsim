@@ -1,9 +1,9 @@
 #pragma once
-#include "cartffront/coculture.hpp"
+#include "cartsim/coculture.hpp"
 #include <string>
 #include <optional>
 #include <string_view>
-namespace cartffront {
+namespace cartsim {
 struct CocultureRun {
     std::string output, target_table;
     std::uint64_t seed{1900};

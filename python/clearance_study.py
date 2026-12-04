@@ -56,7 +56,7 @@ def main():
     root = Path(__file__).resolve().parents[1]
     seeds = list(range(1000, 1000 + args.seeds))
     hashes = {str(f.relative_to(root)): hashlib.sha256(f.read_bytes()).hexdigest()
-              for pattern in ("src/*.cpp", "include/cartffront/*.hpp", "python/*.py", "tests/*.*", "CMakeLists.txt")
+              for pattern in ("src/*.cpp", "include/cartsim/*.hpp", "python/*.py", "tests/*.*", "CMakeLists.txt")
               for f in root.glob(pattern)}
     manifest = {"status": "running", "regimes_hold_shrink_minutes": REGIMES,
                 "seeds": seeds, "dt_minutes": DTS, "duration_min": 30,

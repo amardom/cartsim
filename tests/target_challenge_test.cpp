@@ -1,9 +1,9 @@
-#include "cartffront/coculture.hpp"
-#include "cartffront/coculture_run.hpp"
+#include "cartsim/coculture.hpp"
+#include "cartsim/coculture_run.hpp"
 #include <gtest/gtest.h>
 #include <cmath>
 #include <limits>
-namespace cf = cartffront;
+namespace cf = cartsim;
 namespace {
 void same_events(const cf::Coculture& a, const cf::Coculture& b) {
     ASSERT_EQ(a.events().size(), b.events().size());

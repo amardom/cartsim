@@ -94,7 +94,7 @@ def main():
     else:out.mkdir(exist_ok=False)
     root=Path(__file__).resolve().parents[1]
     hashes={str(f.relative_to(root)):hashlib.sha256(f.read_bytes()).hexdigest()
-        for pattern in ("src/*.cpp","include/cartffront/*.hpp","python/*.py","tests/*.*","CMakeLists.txt") for f in root.glob(pattern)}
+        for pattern in ("src/*.cpp","include/cartsim/*.hpp","python/*.py","tests/*.*","CMakeLists.txt") for f in root.glob(pattern)}
     manifest={"status":"running","reference":str(reference),"reference_sha256":hashlib.sha256((reference/"manifest.json").read_bytes()).hexdigest(),
         "source_sha256":hashes,"executable_sha256":hashlib.sha256(exe.read_bytes()).hexdigest(),
         "seeds":seeds,"rates":RATES,"dt":DTS,"workers":args.workers,

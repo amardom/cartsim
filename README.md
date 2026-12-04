@@ -1,5 +1,4 @@
-# cartffront_sucio
-
+# CARTSIM
 A C++/Python project for simulating CAR-T interactions with tumor cells in 3D and running parallel parameter studies.
 
 The examples below use synthetic parameters and idealized antigen recognition.

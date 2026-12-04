@@ -1,11 +1,11 @@
-#include "cartffront/motility.hpp"
-#include "cartffront/contact.hpp"
+#include "cartsim/motility.hpp"
+#include "cartsim/contact.hpp"
 #include <algorithm>
 #include <cmath>
 #include <numbers>
 #include <stdexcept>
 
-namespace cartffront {
+namespace cartsim {
 MotileCell::MotileCell(Vec3 position, double speed, double persistence, std::uint64_t seed,
                        std::uint64_t id)
     : position_(position), speed_(speed), persistence_(persistence) {

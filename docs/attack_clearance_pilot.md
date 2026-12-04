@@ -41,7 +41,7 @@ Datos, logs, manifiesto con hashes, resumen, beneficios, interacciones, controle
 Ejecutar desde la raiz del repositorio:
 
 ```sh
-python3 python/attack_clearance_study.py results/nueva_campana --executable build-release/cartffront --seeds 32 --workers 4
+python3 python/attack_clearance_study.py results/nueva_campana --executable build-release/cartsim --seeds 32 --workers 4
 ```
 
 Los directorios existentes se rechazan para preservar resultados previos. El manifiesto guarda parametros, hashes del codigo y ejecutable, semillas y estado de finalizacion.

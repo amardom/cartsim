@@ -1,12 +1,12 @@
 #pragma once
-#include "cartffront/geometry.hpp"
+#include "cartsim/geometry.hpp"
 #include <cstdint>
 #include <random>
 #include <span>
 #include <optional>
 #include <vector>
 
-namespace cartffront {
+namespace cartsim {
 // Speed is in um/min and persistence in minutes; reorientation is Poisson and isotropic.
 struct MotionSegment {
     Vec3 start;

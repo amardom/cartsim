@@ -50,7 +50,7 @@ def main():
     exe=args.executable.resolve(strict=True);out=args.output.resolve();out.mkdir(exist_ok=False)
     root=Path(__file__).resolve().parents[1];seeds=list(range(1000,1000+args.seeds))
     hashes={str(f.relative_to(root)):hashlib.sha256(f.read_bytes()).hexdigest()
-            for pattern in ("src/*.cpp","include/cartffront/*.hpp","python/*.py","tests/*.*","CMakeLists.txt")
+            for pattern in ("src/*.cpp","include/cartsim/*.hpp","python/*.py","tests/*.*","CMakeLists.txt")
             for f in root.glob(pattern)}
     manifest={"status":"running","rates_per_min":RATES,"dt_min":DTS,"seeds":seeds,
               "regimes_hold_shrink_min":REGIMES,"duration_min":30,"workers":args.workers,

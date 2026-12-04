@@ -98,7 +98,7 @@ ctest --test-dir build --output-on-failure
 
 cmake -S . -B build-numerical-reference -DCMAKE_BUILD_TYPE=Release
 cmake --build build-numerical-reference -j 4
-build-numerical-reference/cartffront_tests --gtest_filter='NumericalReference.*' --gtest_output=xml:results/numerical_reference_tests.xml
+build-numerical-reference/cartsim_tests --gtest_filter='NumericalReference.*' --gtest_output=xml:results/numerical_reference_tests.xml
 ```
 
 For sanitizers use the existing separate sanitizer configuration described in the numerical quality audit. No plotting package, new numerical framework or runtime model option is needed.

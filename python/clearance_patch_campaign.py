@@ -25,7 +25,7 @@ def contrasts(rows,seeds):
 
 def main():
  p=argparse.ArgumentParser(description=__doc__);p.add_argument('output',type=Path);p.add_argument('--executable',type=Path,required=True);a=p.parse_args();out=a.output.resolve();out.mkdir(parents=True,exist_ok=False);(out/'cases').mkdir();exe=a.executable.resolve(strict=True);root=Path(__file__).resolve().parents[1]
- sources=[*root.glob('src/*.cpp'),*root.glob('include/cartffront/*.hpp'),*[root/'python'/n for n in ('clearance_patch_campaign.py', 'spatial_patch_campaign.py', 'validate_demo.py', 'validate_coculture.py', 'study_support.py')],root/'CMakeLists.txt']
+ sources=[*root.glob('src/*.cpp'),*root.glob('include/cartsim/*.hpp'),*[root/'python'/n for n in ('clearance_patch_campaign.py', 'spatial_patch_campaign.py', 'validate_demo.py', 'validate_coculture.py', 'study_support.py')],root/'CMakeLists.txt']
  manifest={'status':'planned','synthetic':True,'calibrated':False,'conditions':CONDITIONS,'seeds':SEEDS,'dt_values':DTS,'workers':4,'frames_seed':7300,'common_settings':{'speed_um_per_min':6,'kill_per_contact_min':1,'duration_min':120,'static_targets':200,'effectors':20,'open_domain':True},'hypothesis':'Does changing only post-death excluded-volume persistence change elimination and dead-obstacle blocking in this synthetic open patch?','interval_scope':'Pointwise paired whole-seed bootstrap, 4000 resamples, seed12345; Monte Carlo uncertainty only','engine_sha256':digest(exe),'sources':{str(p.relative_to(root)):digest(p) for p in sources}}
  mp=out/'manifest.json';mp.write_text(json.dumps(manifest,indent=2)+'\n')
  def run(case):

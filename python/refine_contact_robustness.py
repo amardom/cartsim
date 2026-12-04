@@ -29,7 +29,7 @@ def main():
     root=Path(__file__).resolve().parents[1]
     manifest={"status":"running","reference":str(ref),"reference_sha256":hashlib.sha256((ref/"manifest.json").read_bytes()).hexdigest(),
         "executable_sha256":old["executable_sha256"],"source_sha256":{str(f.relative_to(root)):hashlib.sha256(f.read_bytes()).hexdigest()
-            for pattern in ("src/*.cpp","include/cartffront/*.hpp","python/*.py","tests/*.*","CMakeLists.txt") for f in root.glob(pattern)},
+            for pattern in ("src/*.cpp","include/cartsim/*.hpp","python/*.py","tests/*.*","CMakeLists.txt") for f in root.glob(pattern)},
         "seeds":seeds,"dt_coarse":COARSE,"dt_fine":FINE,"workers":args.workers,
         "reason":"Six initial numerical controls failed, including primary interaction",
         "primary":"Alive-cell benefit 1->4 in immediate minus delayed under contact release"}

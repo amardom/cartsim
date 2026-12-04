@@ -1,10 +1,10 @@
-#include "cartffront/coculture_pair.hpp"
+#include "cartsim/coculture_pair.hpp"
 #include <gtest/gtest.h>
 #include <array>
 #include <cmath>
 #include <limits>
 #include <stdexcept>
-namespace cf = cartffront;
+namespace cf = cartsim;
 
 TEST(CoculturePair, RejectsInvalidRatesRecognitionAndObservationTimes) {
     const double nan = std::numeric_limits<double>::quiet_NaN();

@@ -1,8 +1,8 @@
 #pragma once
-#include "cartffront/geometry.hpp"
+#include "cartsim/geometry.hpp"
 #include <optional>
 
-namespace cartffront {
+namespace cartsim {
 enum class TumorState { alive, dead, removed };
 
 // Time is in minutes. Excluded volume is held constant, then decreases linearly during shrink.

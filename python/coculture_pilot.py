@@ -19,7 +19,7 @@ def main():
     cases.append(dict(name='cadence_check',profile='cadence',q=1,nulls=20,seed=1900,kill=1,beta=1000,effectors=20,sample=.37))
     manifest=dict(status='running',calibrated=False,seeds=list(range(1900,1904)),workers=4,
         scope='Engineering pilot only; fixed populations, no growth or clinical relapse prediction',
-        executable_sha256=digest(exe),cases=cases,source_sha256={str(p.relative_to(root)):digest(p) for p in [*root.glob('include/cartffront/coculture*.hpp'),*root.glob('src/coculture*.cpp'),root/'python/validate_coculture.py',Path(__file__),root/'CMakeLists.txt']})
+        executable_sha256=digest(exe),cases=cases,source_sha256={str(p.relative_to(root)):digest(p) for p in [*root.glob('include/cartsim/coculture*.hpp'),*root.glob('src/coculture*.cpp'),root/'python/validate_coculture.py',Path(__file__),root/'CMakeLists.txt']})
     mp=out/'manifest.json';mp.write_text(json.dumps(manifest,indent=2)+'\n');started=time.monotonic()
     def run(c):
         folder=out/c['name'];command=[str(exe),str(folder),'--seed',str(c['seed']),'--recognition',str(c['q']),'--null-count',str(c['nulls']),'--kill',str(c['kill']),'--beta',str(c['beta']),'--effectors',str(c['effectors']),'--sample',str(c['sample'])]

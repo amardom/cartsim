@@ -3,7 +3,7 @@
 #include <random>
 #include <vector>
 
-namespace cartffront {
+namespace cartsim {
 // Rates are per minute; encounter_per_min = beta/volume for one available pair.
 // Recognition is an effective coefficient.
 struct PairRates {

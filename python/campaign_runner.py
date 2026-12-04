@@ -93,7 +93,7 @@ def run_campaign(out,exe,seeds,workers=4,max_cases=None,wall_seconds=None,resume
         identity=dict(version=1,seeds=seeds,design=dict(maps=MAPS,rates=RATES,dts=DTS,
             regimes=REGIMES,duration_min=30,negative_count=117),executable_sha256=digest(exe),
             source_sha256={str(p.relative_to(root)):digest(p) for pattern in
-                ('python/*.py','src/*.cpp','include/cartffront/*.hpp','CMakeLists.txt') for p in root.glob(pattern)})
+                ('python/*.py','src/*.cpp','include/cartsim/*.hpp','CMakeLists.txt') for p in root.glob(pattern)})
         # JSON-normalize tuples to support exact identity checks on resume.
         identity=json.loads(json.dumps(identity))
         mp=out/'manifest.json'

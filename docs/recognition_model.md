@@ -38,8 +38,8 @@ assignments and per-cell CSV export. Measured antigen maps and antigen-colored
 rendering are not implemented.
 
 ```sh
-./build/cartffront results/new_null_control --geometry irregular --duration 10 --dt .025 --attack-rate 4 --detach-rate 1 --recognition 0 --no-frames
-./build/cartffront results/new_positive_control --geometry irregular --duration 10 --dt .025 --attack-rate 4 --detach-rate 1 --recognition 1 --no-frames
+./build/cartsim results/new_null_control --geometry irregular --duration 10 --dt .025 --attack-rate 4 --detach-rate 1 --recognition 0 --no-frames
+./build/cartsim results/new_positive_control --geometry irregular --duration 10 --dt .025 --attack-rate 4 --detach-rate 1 --recognition 1 --no-frames
 ```
 
 ## Verification

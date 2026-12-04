@@ -4,7 +4,7 @@
 #include <cstdint>
 #include <string_view>
 #include <vector>
-namespace cartffront {
+namespace cartsim {
 struct AntigenProfile {
     bool a;
     bool b;

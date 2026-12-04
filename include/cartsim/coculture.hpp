@@ -1,10 +1,10 @@
 #pragma once
-#include "cartffront/coculture_pair.hpp"
+#include "cartsim/coculture_pair.hpp"
 #include <cstddef>
 #include <limits>
 #include <span>
 
-namespace cartffront {
+namespace cartsim {
 struct CocultureRates {
     double beta_volume_per_min, volume, kill_per_contact_min, detach_per_contact_min;
     double division_per_min{0};

@@ -1,11 +1,11 @@
 #pragma once
-#include "cartffront/attack.hpp"
+#include "cartsim/attack.hpp"
 #include <algorithm>
 #include <array>
 #include <cmath>
 #include <stdexcept>
 
-namespace cartffront {
+namespace cartsim {
 // One initially contacting pair, stopped at its first outcome; effective hazards are in 1/min.
 struct MicrowellRates {
     double target_death_per_min;

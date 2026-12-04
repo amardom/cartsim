@@ -1,5 +1,5 @@
-#include "cartffront/recognition_map.hpp"
-#include "cartffront/run_config.hpp"
+#include "cartsim/recognition_map.hpp"
+#include "cartsim/run_config.hpp"
 #include <gtest/gtest.h>
 #include <algorithm>
 #include <array>
@@ -7,7 +7,7 @@
 #include <limits>
 #include <stdexcept>
 using namespace std::literals;
-namespace cf = cartffront;
+namespace cf = cartsim;
 
 TEST(RecognitionMap, ExactlyMatchedCountsAndUnchangedIrregularGeometry) {
     const auto original = cf::make_irregular_spheroid(50, 5, 389, 2026);

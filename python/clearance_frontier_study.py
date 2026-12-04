@@ -137,7 +137,7 @@ def main():
     seeds=list(range(1000,1000+args.seeds));root=Path(__file__).resolve().parents[1]
     identity=json.loads(json.dumps(dict(seeds=seeds,scales=SCALES,rates=RATES,dts=DTS,
         engine_sha256=digest(exe),source_sha256={str(p.relative_to(root)):digest(p) for pattern in
-            ('python/*.py','src/*.cpp','include/cartffront/*.hpp','CMakeLists.txt') for p in root.glob(pattern)})))
+            ('python/*.py','src/*.cpp','include/cartsim/*.hpp','CMakeLists.txt') for p in root.glob(pattern)})))
     with coordinator_lock(out):
         mp=out/'manifest.json'
         if args.resume and json.loads(mp.read_text())['identity']!=identity:raise ValueError('Campaign source or design changed')

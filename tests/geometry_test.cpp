@@ -1,10 +1,10 @@
-#include "cartffront/geometry.hpp"
+#include "cartsim/geometry.hpp"
 
 #include <gtest/gtest.h>
 #include <limits>
 #include <stdexcept>
 
-namespace cf = cartffront;
+namespace cf = cartsim;
 
 TEST(Distance, HandlesThreeDimensionsAndCoincidentPoints) {
     EXPECT_DOUBLE_EQ(cf::distance({1, 2, 3}, {4, 6, 15}), 13.0);

@@ -1,10 +1,10 @@
-#include "cartffront/contact.hpp"
-#include "cartffront/motility.hpp"
+#include "cartsim/contact.hpp"
+#include "cartsim/motility.hpp"
 #include <gtest/gtest.h>
 #include <limits>
 #include <stdexcept>
 #include <vector>
-namespace cf = cartffront;
+namespace cf = cartsim;
 
 TEST(Contact, EmptySpacePreservesDisplacement) {
     const auto moved = cf::move_until_contact({1, 2, 3}, {4, 5, 6}, 1, {});

@@ -1,9 +1,9 @@
-#include "cartffront/coculture.hpp"
+#include "cartsim/coculture.hpp"
 #include <cmath>
 #include <algorithm>
 #include <stdexcept>
 
-namespace cartffront {
+namespace cartsim {
 Coculture::Coculture(CocultureRates rates, std::size_t effectors, std::vector<double> recognition,
                      std::uint64_t seed, std::size_t max_targets, std::size_t max_effectors)
     : rates_(rates), rng_(seed), partners_(effectors, no_partner), budgets_(effectors),

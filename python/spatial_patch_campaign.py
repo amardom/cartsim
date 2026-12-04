@@ -40,7 +40,7 @@ def audit(folder,frames):
 
 def main():
     p=argparse.ArgumentParser(description=__doc__);p.add_argument('output',type=Path);p.add_argument('--executable',type=Path,required=True);a=p.parse_args();out=a.output.resolve();out.mkdir(parents=True,exist_ok=False);(out/'cases').mkdir();exe=a.executable.resolve(strict=True)
-    root=Path(__file__).resolve().parents[1];sources=[*root.glob('src/*.cpp'),*root.glob('include/cartffront/*.hpp'),root/'python/spatial_patch_campaign.py',root/'python/study_support.py',root/'python/validate_demo.py',root/'CMakeLists.txt']
+    root=Path(__file__).resolve().parents[1];sources=[*root.glob('src/*.cpp'),*root.glob('include/cartsim/*.hpp'),root/'python/spatial_patch_campaign.py',root/'python/study_support.py',root/'python/validate_demo.py',root/'CMakeLists.txt']
     manifest={'status':'planned','calibrated':False,'scenarios':SCENARIOS,'seeds':SEEDS,'dt_values':[.05,.025],'duration_min':120,'workers':4,'frames_seed':7300,'engine_sha256':digest(exe),'sources':{str(f.relative_to(root)):digest(f) for f in sources},'scope':'Static synthetic target patch; open domain; no anatomical marrow model; reduced speed does not guarantee fewer contacts'}
     mp=out/'manifest.json';mp.write_text(json.dumps(manifest,indent=2)+'\n')
     def run(case):

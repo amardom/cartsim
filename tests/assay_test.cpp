@@ -1,9 +1,9 @@
-#include "cartffront/assay.hpp"
+#include "cartsim/assay.hpp"
 #include <gtest/gtest.h>
 #include <cmath>
 #include <limits>
 #include <stdexcept>
-namespace cf = cartffront;
+namespace cf = cartsim;
 
 TEST(Assay, ZeroTimeAndZeroRatesPreserveBothCompartments) {
     const cf::AssayState state{2, 3};

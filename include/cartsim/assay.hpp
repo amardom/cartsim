@@ -1,6 +1,6 @@
 #pragma once
 
-namespace cartffront {
+namespace cartsim {
 // Rates are per hour; L and D are live and retained dead-reporter equivalents.
 // dL/dt=(growth-kill)*L; dD/dt=kill*L-reporter_decay*D.
 struct AssayRates {

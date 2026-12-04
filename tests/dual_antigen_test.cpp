@@ -1,8 +1,8 @@
-#include "cartffront/dual_antigen.hpp"
-#include "cartffront/spatial_patch.hpp"
+#include "cartsim/dual_antigen.hpp"
+#include "cartsim/spatial_patch.hpp"
 #include <gtest/gtest.h>
 #include <limits>
-using namespace cartffront;
+using namespace cartsim;
 TEST(DualAntigen, CompleteTruthTableAndNoDoublePositiveBoost) {
     constexpr std::array<AntigenProfile, 4> p{
         {{true, false}, {false, true}, {true, true}, {false, false}}};

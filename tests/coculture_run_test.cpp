@@ -1,10 +1,10 @@
-#include "cartffront/coculture_run.hpp"
+#include "cartsim/coculture_run.hpp"
 #include <gtest/gtest.h>
 #include <filesystem>
 #include <fstream>
 #include <iterator>
 #include <stdexcept>
-namespace cf = cartffront;
+namespace cf = cartsim;
 TEST(CocultureRun, ParsesUnitsPopulationAndEffectiveRecognition) {
     auto c = cf::parse_coculture_run(
         {"out", "--seed",        "1901", "--targets",  "10", "--effectors", "2",  "--null-count",
@@ -35,7 +35,7 @@ TEST(CocultureRun, RejectsAmbiguousOrInvalidConfigurationBeforeWriting) {
         EXPECT_THROW(cf::parse_coculture_run(args), std::invalid_argument);
 }
 TEST(CocultureRun, WritesCompleteEmptyAssayAndRefusesOverwrite) {
-    const auto dir = std::filesystem::temp_directory_path() / "cartffront_coculture_empty_test";
+    const auto dir = std::filesystem::temp_directory_path() / "cartsim_coculture_empty_test";
     ASSERT_FALSE(std::filesystem::exists(dir));
     auto c = cf::parse_coculture_run(
         {dir.string(), "--targets", "0", "--effectors", "0", "--duration", "0"});
@@ -56,7 +56,7 @@ TEST(CocultureRun, TableConflictsAreRejectedInsteadOfIgnoringPopulationOptions) 
                      std::invalid_argument);
 }
 TEST(CocultureRun, TargetTableCanonicalizesIdsAndKeepsMeasurementsSeparate) {
-    const auto path = std::filesystem::temp_directory_path() / "cartffront_input_table_test.csv";
+    const auto path = std::filesystem::temp_directory_path() / "cartsim_input_table_test.csv";
     ASSERT_FALSE(std::filesystem::exists(path));
     {
         std::ofstream f(path);
@@ -70,7 +70,7 @@ TEST(CocultureRun, TargetTableCanonicalizesIdsAndKeepsMeasurementsSeparate) {
     std::filesystem::remove(path);
 }
 TEST(CocultureRun, RejectsMalformedAndAmbiguousTargetTables) {
-    const auto path = std::filesystem::temp_directory_path() / "cartffront_invalid_table_test.csv";
+    const auto path = std::filesystem::temp_directory_path() / "cartsim_invalid_table_test.csv";
     ASSERT_FALSE(std::filesystem::exists(path));
     for (const auto body : {"0,A,1,,\n0,B,1,,\n", "1,A,1,,\n", "0,A,nan,,\n", "0,A,.5,2,\n",
                             "0,A,.5,-2,MFI\n", "0,A,1,,\n1,A,0,,\n", "0,A,1.1,,\n"}) {

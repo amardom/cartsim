@@ -40,7 +40,7 @@ El control temporal de la interaccion principal cumple el objetivo previo de una
 Datos y manifiestos: results/architecture_001/. Video calculado a partir de results/irregular_video_001/, con validation.json. Scripts: python/architecture_study.py, python/render_demo.py y python/validate_demo.py.
 
 ```sh
-./build-release/cartffront results/nuevo_video --geometry irregular --geometry-seed 2026 --seed 42 --dt .00625 --duration 30 --attack-rate 4 --detach-rate 1 --refractory .5 --hold 2 --shrink 4 --frame-stride 16
+./build-release/cartsim results/nuevo_video --geometry irregular --geometry-seed 2026 --seed 42 --dt .00625 --duration 30 --attack-rate 4 --detach-rate 1 --refractory .5 --hold 2 --shrink 4 --frame-stride 16
 python3 python/render_demo.py results/nuevo_video nuevo_video.mp4 --view-radius 80
 python3 python/validate_demo.py results/nuevo_video --video nuevo_video.mp4
 ```

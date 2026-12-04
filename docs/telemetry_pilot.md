@@ -42,5 +42,5 @@ Conservar el mismo programa de muerte, contraccion y retirada, pero desactivar s
 Resultados y manifiestos: results/telemetry_001/. CSV poblacional por tiempo y CSV final por CAR-T, logs, hashes y controles incluidos. El manifiesto de referencia tambien esta identificado por hash.
 
 ```sh
-python3 python/telemetry_study.py results/attack_clearance_001 results/nuevo_diagnostico --executable build-release/cartffront --workers 4
+python3 python/telemetry_study.py results/attack_clearance_001 results/nuevo_diagnostico --executable build-release/cartsim --workers 4
 ```

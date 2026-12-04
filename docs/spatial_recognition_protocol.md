@@ -52,7 +52,7 @@ larger cohorts and per-arm controls are needed before a scientific conclusion.
 
 ```sh
 cmake --build build-release -j 2
-python3 python/spatial_recognition_study.py results/new_spatial_pilot --executable build-release/cartffront --workers 4 --seeds 4
+python3 python/spatial_recognition_study.py results/new_spatial_pilot --executable build-release/cartsim --workers 4 --seeds 4
 ```
 
 Four workers launch independent single-threaded simulator processes. They are not

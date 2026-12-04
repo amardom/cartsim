@@ -1,9 +1,9 @@
 #pragma once
-#include "cartffront/spatial_patch.hpp"
+#include "cartsim/spatial_patch.hpp"
 #include <limits>
 #include <random>
 #include <string>
-namespace cartffront {
+namespace cartsim {
 struct SpatialGrowthRates {
     double division_per_min{0};
     double loss_per_min{0};

@@ -1,8 +1,8 @@
 #pragma once
-#include "cartffront/attack.hpp"
+#include "cartsim/attack.hpp"
 #include <vector>
 #include <span>
-namespace cartffront {
+namespace cartsim {
 struct SpatialPatch {
     std::vector<TumorCell> targets;
     std::vector<MotileCell> effectors;

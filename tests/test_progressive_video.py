@@ -38,7 +38,7 @@ class ExportDriverFormattingTests(unittest.TestCase):
                             ('step % stride == 0 ||\n step == steps','std::round(2. / dt)')]:
    source='// untouched\nif ('+predicate+') { write(); }\nauto stride='+cadence+';'
    actual=patch_export_driver(source,'dose')
-   self.assertIn('if (cartffront::dense_video_frame_due(step, steps, dt, stride)) { write(); }',actual)
+   self.assertIn('if (cartsim::dense_video_frame_due(step, steps, dt, stride)) { write(); }',actual)
    self.assertIn('auto stride=std::round(.25 / dt);',actual)
    self.assertIn('// untouched',actual)
  def test_ambiguous_predicates_and_changed_cadence_are_rejected(self):

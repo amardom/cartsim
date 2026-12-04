@@ -1,5 +1,5 @@
-#include "cartffront/spatial_regrowth.hpp"
-#include "cartffront/output.hpp"
+#include "cartsim/spatial_regrowth.hpp"
+#include "cartsim/output.hpp"
 #include <algorithm>
 #include <cmath>
 #include <filesystem>
@@ -7,7 +7,7 @@
 #include <iomanip>
 #include <iostream>
 #include <sstream>
-using namespace cartffront;
+using namespace cartsim;
 int main(int argc, char** argv) {
     try {
         if (argc != 9 && argc != 10)

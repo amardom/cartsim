@@ -49,7 +49,7 @@ def acquire(manifest, root, audit_only=False, max_files=20):
         return report
     for row in missing[:max_files]:
         request = urllib.request.Request('https://china.scidb.cn/download?fileId=' + row['id'],
-                                         headers={'User-Agent': 'cartffront-public-data-audit/1.0'})
+                                         headers={'User-Agent': 'cartsim-public-data-audit/1.0'})
         try:
             with urllib.request.urlopen(request, timeout=30) as response:
                 if response.status != 200:

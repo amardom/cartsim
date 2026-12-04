@@ -49,6 +49,6 @@ Siguiente control necesario: cambiar la arquitectura inicial con cantidades glob
 Campana inicial: results/contact_robustness_001/. Refinamiento: results/contact_robustness_refinement_001/. Incluyen casos, logs, manifiestos con hashes, controles, resumenes y contrastes emparejados. La figura compara ambas reglas en el paso comun .0125.
 
 ```sh
-python3 python/contact_robustness_study.py results/telemetry_001 results/nuevo_contacto --executable build-release/cartffront --workers 4
-python3 python/refine_contact_robustness.py results/nuevo_contacto results/nuevo_refinamiento --executable build-release/cartffront --workers 4
+python3 python/contact_robustness_study.py results/telemetry_001 results/nuevo_contacto --executable build-release/cartsim --workers 4
+python3 python/refine_contact_robustness.py results/nuevo_contacto results/nuevo_refinamiento --executable build-release/cartsim --workers 4
 ```

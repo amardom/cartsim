@@ -102,7 +102,7 @@ def main():
     manifest=dict(source_csv_sha256=hashlib.sha256(args.observations.read_bytes()).hexdigest(),
         source_doi='https://doi.org/10.1038/s41467-025-61858-z',
         code_sha256={str(p.relative_to(source_root)):hashlib.sha256(p.read_bytes()).hexdigest()
-            for pattern in ('python/archive/gastric/gsu_control_growth.py','include/cartffront/assay.hpp','src/assay.cpp','tests/assay_test.cpp') for p in source_root.glob(pattern)},
+            for pattern in ('python/archive/gastric/gsu_control_growth.py','include/cartsim/assay.hpp','src/assay.cpp','tests/assay_test.cpp') for p in source_root.glob(pattern)},
         training_window_h=[0,24],temporal_holdout_h=[26,98],all_time_fit_h=[0,98],
         method='anchored nonnegative OLS in log signal, each UTD well independently',
         units='per hour; rates are effective reporter growth, not independently measured proliferation',

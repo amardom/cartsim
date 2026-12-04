@@ -59,7 +59,7 @@ def main():
     output.mkdir(exist_ok=False)
     root = Path(__file__).resolve().parents[1]
     source_hashes = {str(f.relative_to(root)): hashlib.sha256(f.read_bytes()).hexdigest()
-                     for pattern in ("src/*.cpp", "include/cartffront/*.hpp", "python/*.py", "CMakeLists.txt")
+                     for pattern in ("src/*.cpp", "include/cartsim/*.hpp", "python/*.py", "CMakeLists.txt")
                      for f in root.glob(pattern)}
     seeds = list(range(1000, 1000 + args.seeds))
     manifest = {"status": "running", "seeds": seeds, "dt_minutes": DTS,

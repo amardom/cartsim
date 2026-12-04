@@ -1,9 +1,9 @@
-#include "cartffront/coculture.hpp"
+#include "cartsim/coculture.hpp"
 #include <gtest/gtest.h>
 #include <algorithm>
 #include <cmath>
 #include <stdexcept>
-namespace cf = cartffront;
+namespace cf = cartsim;
 TEST(CocultureLoss, AnalyticSurvivalMeanAndVarianceWithoutTargets) {
     constexpr int n = 10000;
     double sum = 0, square = 0;

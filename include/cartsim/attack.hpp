@@ -3,11 +3,11 @@
 #include <optional>
 #include <random>
 #include <span>
-#include "cartffront/motility.hpp"
-#include "cartffront/tumor_cell.hpp"
-#include "cartffront/telemetry.hpp"
+#include "cartsim/motility.hpp"
+#include "cartsim/tumor_cell.hpp"
+#include "cartsim/telemetry.hpp"
 
-namespace cartffront {
+namespace cartsim {
 // Constant hazard per accumulated contact minute, with an independent random stream.
 class AttackClock {
   public:

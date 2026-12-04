@@ -1,8 +1,8 @@
-#include "cartffront/dual_antigen.hpp"
+#include "cartsim/dual_antigen.hpp"
 #include <algorithm>
 #include <random>
 #include <stdexcept>
-namespace cartffront {
+namespace cartsim {
 AntigenStrategy parse_antigen_strategy(std::string_view name) {
     if (name == "A")
         return AntigenStrategy::a;

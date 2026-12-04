@@ -1,7 +1,7 @@
-#include "cartffront/spatial_regrowth.hpp"
+#include "cartsim/spatial_regrowth.hpp"
 #include <gtest/gtest.h>
 #include <cmath>
-using namespace cartffront;
+using namespace cartsim;
 static SpatialPatch single(double recognition = 1) {
     SpatialPatch p;
     p.targets.emplace_back(Sphere{{0, 0, 0}, 5}, ClearanceLaw{2, 4}, recognition);

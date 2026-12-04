@@ -1,9 +1,9 @@
-#include "cartffront/output.hpp"
+#include "cartsim/output.hpp"
 #include <gtest/gtest.h>
 #include <sstream>
 #include <stdexcept>
 #include <vector>
-namespace cf = cartffront;
+namespace cf = cartsim;
 TEST(Output, WritesStableIdsRadiiTypesAndVertices) {
     const std::vector<cf::VisualCell> cells{{42, {{1, 2, 3}, 5}, 0}, {99, {{4, 5, 6}, 3}, 1}};
     std::ostringstream out;

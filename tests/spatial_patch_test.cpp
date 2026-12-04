@@ -1,7 +1,7 @@
-#include "cartffront/spatial_patch.hpp"
+#include "cartsim/spatial_patch.hpp"
 #include <gtest/gtest.h>
 #include <limits>
-using namespace cartffront;
+using namespace cartsim;
 TEST(SpatialPatch, InitialGeometryHasExactCountsAndNoOverlaps) {
     for (auto seed : {0ull, 7300ull, 0xffffffffffffffffull}) {
         auto p = make_spatial_patch(seed);

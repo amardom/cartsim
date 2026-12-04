@@ -1,8 +1,8 @@
 #pragma once
-#include "cartffront/geometry.hpp"
+#include "cartsim/geometry.hpp"
 #include <cstdint>
 
-namespace cartffront {
+namespace cartsim {
 struct PathObservation {
     double resident_minutes{};
     double depth_time_um_min{};

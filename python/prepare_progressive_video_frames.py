@@ -19,8 +19,8 @@ def patch_export_driver(source, kind):
     predicate = r'step\s*%\s*stride\s*==\s*0\s*\|\|\s*step\s*==\s*steps'
     require(len(re.findall(predicate, source)) == 1,
             'Unexpected export predicate; refuse unsafe patch')
-    patched = '#include "cartffront/video_export.hpp"\n' + re.sub(
-        predicate, 'cartffront::dense_video_frame_due(step, steps, dt, stride)', source)
+    patched = '#include "cartsim/video_export.hpp"\n' + re.sub(
+        predicate, 'cartsim::dense_video_frame_due(step, steps, dt, stride)', source)
     if kind == 'dose':
         cadence = r'std::round\(\s*2\.\s*/\s*dt\s*\)'
         require(len(re.findall(cadence, patched)) == 1,
@@ -31,8 +31,8 @@ def patch_export_driver(source, kind):
 def compile_exporter(root,kind,out):
  name='spatial_regrowth_main.cpp' if kind=='dose' else 'antigen_patch_main.cpp';original=root/'src'/name;source=original.read_text(encoding='utf-8-sig')
  patched=patch_export_driver(source,kind)
- original_copy=out/(kind+'_original.cpp');original_copy.write_bytes(original.read_bytes());generated=out/(kind+'_dense.cpp');generated.write_text(patched);exe=out/(kind+'_dense_export');library=root/'build-spatial-release/libcartffront_core.a';command=['g++','-std=c++20','-O3','-DNDEBUG','-I',str(root/'include'),str(generated),str(library),'-o',str(exe)];proc=subprocess.run(command,capture_output=True,text=True);(out/(kind+'_compile.log')).write_text(proc.stdout+proc.stderr);require(proc.returncode==0,'Dense exporter compilation failed')
- return exe,{'original_driver_sha256':digest(original),'source_snapshot_sha256':digest(original_copy),'generated_source_sha256':digest(generated),'header_sha256':digest(root/'include/cartffront/video_export.hpp'),'core_library_sha256':digest(library),'exporter_sha256':digest(exe),'compile_command':command,'compiler_version':subprocess.check_output(['g++','--version'],text=True).splitlines()[0],'change':'Only frame emission frequency; solver cadence and physics untouched'}
+ original_copy=out/(kind+'_original.cpp');original_copy.write_bytes(original.read_bytes());generated=out/(kind+'_dense.cpp');generated.write_text(patched);exe=out/(kind+'_dense_export');library=root/'build-spatial-release/libcartsim_core.a';command=['g++','-std=c++20','-O3','-DNDEBUG','-I',str(root/'include'),str(generated),str(library),'-o',str(exe)];proc=subprocess.run(command,capture_output=True,text=True);(out/(kind+'_compile.log')).write_text(proc.stdout+proc.stderr);require(proc.returncode==0,'Dense exporter compilation failed')
+ return exe,{'original_driver_sha256':digest(original),'source_snapshot_sha256':digest(original_copy),'generated_source_sha256':digest(generated),'header_sha256':digest(root/'include/cartsim/video_export.hpp'),'core_library_sha256':digest(library),'exporter_sha256':digest(exe),'compile_command':command,'compiler_version':subprocess.check_output(['g++','--version'],text=True).splitlines()[0],'change':'Only frame emission frequency; solver cadence and physics untouched'}
 
 def verify_original_files(new,hashes):
  names=[]

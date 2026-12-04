@@ -1,7 +1,7 @@
-#include "cartffront/spatial_regrowth.hpp"
+#include "cartsim/spatial_regrowth.hpp"
 #include <gtest/gtest.h>
 #include <map>
-using namespace cartffront;
+using namespace cartsim;
 TEST(SpatialDose, DefaultMatchesExplicitTwenty) {
     auto a = make_spatial_patch(7300), b = make_spatial_patch(7300, 6, 1, {2, 4}, {}, 20);
     ASSERT_EQ(a.effectors.size(), b.effectors.size());
