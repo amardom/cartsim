@@ -1,0 +1,87 @@
+{
+  "status": "selected_for_technical_ingestion_not_calibration",
+  "review_date": "2026-10-29",
+  "dataset": "BEHAV3D CART-ALL Exp28",
+  "landing_url": "https://zenodo.org/records/8328441",
+  "file_url": "https://zenodo.org/records/8328441/files/LSM880_example_dataset_CART_ALL_Exp28.ims?download=1",
+  "remote_file_size_bytes": 24283034599,
+  "full_file_downloaded": false,
+  "full_file_checksum_verified": false,
+  "accessed_cached_bytes": 77856768,
+  "timepoints": 480,
+  "duration_hours": 23.489910833333333,
+  "interval_sec": {
+    "min": 166.732,
+    "median": 175.6,
+    "max": 190.81
+  },
+  "stored_shape_zyx": [
+    32,
+    512,
+    512
+  ],
+  "metadata_valid_shape_zyx": [
+    30,
+    512,
+    512
+  ],
+  "stored_dtype": "uint16",
+  "selected_time_indices": [
+    0,
+    20,
+    40
+  ],
+  "selected_elapsed_min": {
+    "0": 0.0,
+    "20": 56.93326666666667,
+    "40": 114.03645
+  },
+  "roi": {
+    "resolution_level": 0,
+    "z": [
+      0,
+      30
+    ],
+    "y": [
+      0,
+      256
+    ],
+    "x": [
+      0,
+      256
+    ]
+  },
+  "channel_names": {
+    "0": "Cyan",
+    "1": "Green",
+    "2": "Yellow",
+    "3": "Magenta",
+    "4": "Masked Cyan",
+    "5": "Masked Green",
+    "6": "Leukemia"
+  },
+  "discrepancies": [
+    "Filename/repository describes LSM880, embedded metadata reports Leica LIF and TCS SP8.",
+    "README lists four signal channels; stored file includes seven, with Masked Cyan/Masked Green/Leukemia derived channels.",
+    "Embedded Image.NumberOfChannels is 4 despite seven stored channel groups.",
+    "README dye-to-index mapping requires verification against stored channels; do not infer CD4/CD8 labels solely from names."
+  ],
+  "readiness": {
+    "image_reading": "verified_on_selected_volumes",
+    "timestamps": "extracted_480",
+    "channel_identity": "pending_cross_check",
+    "cell_segmentation": "not_done",
+    "tracking": "not_done",
+    "contacts": "not_measured",
+    "target_fate": "not_annotated",
+    "quantitative_cd19": "not_identified_in_inspected_channels",
+    "controls_and_independent_holdout": "not_confirmed_for_this_acquisition",
+    "biological_fitting": "not_ready"
+  },
+  "evidence_sha256": {
+    "ims_metadata.json": "f47784a6728c5eddf600be51677ef2deca0eb3fe81e2590434022bd4878df755",
+    "roi_manifest.json": "8d937c6fb49ce401e96040468c0edb9b19896cfd71f48a423f4ae720c4983711",
+    "inspection_volumes.npz": "887c1358a5fc5512a52a6dae708c5b37459f03f0fbd0b3bd43d7ea82d37dc0f1",
+    "behav3d_all_timestamps.csv": "c1510fe073b8776dbb51adf339c3d8b98216f6e16343e0b4a1fcd3d485b1040d"
+  }
+}

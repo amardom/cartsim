@@ -1,0 +1,656 @@
+{
+  "dataset_doi": "10.57760/sciencedb.19235",
+  "version": "V1",
+  "acquisition": "v09_6_40_120_0-6_hd10",
+  "files": [
+    {
+      "id": "b4acc84f497a7a21bd26daee0029d885",
+      "fileName": "K_1_MMStack.ome.tif",
+      "size": 4294967296,
+      "md5": "b9ff59f85b5321635cefb45c60f6ef04"
+    },
+    {
+      "id": "df468dc8f921076674aa9a70ef26f941",
+      "fileName": "K_1_MMStack_1.ome.tif",
+      "size": 4294967296,
+      "md5": "63832305afbe59c3257624a89b01c09e"
+    },
+    {
+      "id": "476dc58b6a4e584bb4f24e1e2382df20",
+      "fileName": "K_1_MMStack_10.ome.tif",
+      "size": 4294967296,
+      "md5": "50d380afbffaa311c4e53930ed267120"
+    },
+    {
+      "id": "57da0bc277abef7ece6ebd69b488f0b1",
+      "fileName": "K_1_MMStack_100.ome.tif",
+      "size": 4294967296,
+      "md5": "87a76b7ac079fa599f33b484468c6aad"
+    },
+    {
+      "id": "b5183ed49914dfbd3b092c90a67cc9af",
+      "fileName": "K_1_MMStack_101.ome.tif",
+      "size": 4294967296,
+      "md5": "d176dcdecfd9567b98797505485f0618"
+    },
+    {
+      "id": "76b47a198742b16ca99efae0cc1b2fc0",
+      "fileName": "K_1_MMStack_102.ome.tif",
+      "size": 4294967296,
+      "md5": "bae81cf7747e2403ab123b49d36e6d66"
+    },
+    {
+      "id": "0aa4dcdaba409f828c476b50a5dea4f6",
+      "fileName": "K_1_MMStack_103.ome.tif",
+      "size": 4294967296,
+      "md5": "34d19cfcf7b57d43f412448799d40d49"
+    },
+    {
+      "id": "2b97e2afa459c5e6f71143439df5827c",
+      "fileName": "K_1_MMStack_104.ome.tif",
+      "size": 4294967296,
+      "md5": "22d8355b2a8a77dcd5f65c505d3d943f"
+    },
+    {
+      "id": "29b1bf23402f8537ec5f3d2557317940",
+      "fileName": "K_1_MMStack_105.ome.tif",
+      "size": 4294967296,
+      "md5": "74ebf6f8b40e088ea1c12df2b3af09a3"
+    },
+    {
+      "id": "fe4f3bf8eecd0444911b24de53add890",
+      "fileName": "K_1_MMStack_106.ome.tif",
+      "size": 4294967296,
+      "md5": "fcd26e58dd6631c383253731977f3b5e"
+    },
+    {
+      "id": "ed3b25ffa74eefca6007846777c65d8e",
+      "fileName": "K_1_MMStack_107.ome.tif",
+      "size": 4294967296,
+      "md5": "da3130e4f94b2245470da5109c066dcc"
+    },
+    {
+      "id": "4951ffb3f32d974ac5c12187a45259ef",
+      "fileName": "K_1_MMStack_11.ome.tif",
+      "size": 4294967296,
+      "md5": "d4d49c4875ba5c82dca02ea54868a374"
+    },
+    {
+      "id": "6a4f5548dd2bb9f06be3bba407ed0dbc",
+      "fileName": "K_1_MMStack_12.ome.tif",
+      "size": 4294967296,
+      "md5": "152355fa31dc0688f6be13ea2276ebe3"
+    },
+    {
+      "id": "9a278686bc59c3c27cb75d025f4ae443",
+      "fileName": "K_1_MMStack_13.ome.tif",
+      "size": 4294967296,
+      "md5": "e8c4485920cfad21ec12f8cb236ccbc7"
+    },
+    {
+      "id": "009478a63d4a24b62e2a133aec1ada5a",
+      "fileName": "K_1_MMStack_14.ome.tif",
+      "size": 4294967296,
+      "md5": "4b62137af8aedbaabf89f2e7b96b6a4c"
+    },
+    {
+      "id": "35e958813a32a7087f67ac502ecf9afe",
+      "fileName": "K_1_MMStack_15.ome.tif",
+      "size": 4294967296,
+      "md5": "bc34000d55629f8d20e197308656238e"
+    },
+    {
+      "id": "7ae6a3d695bf2295484fc0b482b92f84",
+      "fileName": "K_1_MMStack_16.ome.tif",
+      "size": 4294967296,
+      "md5": "bfa573f3107e8631038692a2f9947bfa"
+    },
+    {
+      "id": "833f16c53785071702353c33ffda470d",
+      "fileName": "K_1_MMStack_17.ome.tif",
+      "size": 4294967296,
+      "md5": "e4aa8165e9107a1c6c534ae31c69ed4e"
+    },
+    {
+      "id": "eb405f1e413120034ad01d5245942386",
+      "fileName": "K_1_MMStack_18.ome.tif",
+      "size": 4294967296,
+      "md5": "55252b9401c0dc0a7ef8bfdac9978dfd"
+    },
+    {
+      "id": "cde73542c60bd595d6c73dec8a28a7ae",
+      "fileName": "K_1_MMStack_19.ome.tif",
+      "size": 4294967296,
+      "md5": "d33b0523a2302de992d1eaa94c3f9fe6"
+    },
+    {
+      "id": "13e900e825163df956b3b560ec86c71c",
+      "fileName": "K_1_MMStack_2.ome.tif",
+      "size": 4294967296,
+      "md5": "5099797f32be40180d10022f7d0c2428"
+    },
+    {
+      "id": "e387010799e97971bdfc4383262cbbe1",
+      "fileName": "K_1_MMStack_20.ome.tif",
+      "size": 4294967296,
+      "md5": "d988fad76c782c92a36fbd5a5c47b3c9"
+    },
+    {
+      "id": "03792ff190f99be3abdf2b82fb31076a",
+      "fileName": "K_1_MMStack_21.ome.tif",
+      "size": 4294967296,
+      "md5": "19a4037fabb8d6a70a91d713f3b1bf04"
+    },
+    {
+      "id": "afa363b830fe27e1f6774cecc10338bf",
+      "fileName": "K_1_MMStack_22.ome.tif",
+      "size": 4294967296,
+      "md5": "c688df8a09d46ddf7a0cda33aa6ac1bc"
+    },
+    {
+      "id": "3f82a59110728b82241ddcc63daf4be2",
+      "fileName": "K_1_MMStack_23.ome.tif",
+      "size": 4294967296,
+      "md5": "bf07d2f02d006862f1d889cf440df28c"
+    },
+    {
+      "id": "e4f5b7614e6724e611c560f92022f944",
+      "fileName": "K_1_MMStack_24.ome.tif",
+      "size": 4294967296,
+      "md5": "85d7b9fd03edf29de99b79842da4f44d"
+    },
+    {
+      "id": "7bf01ce18c310dfd225dff3bef9790c9",
+      "fileName": "K_1_MMStack_25.ome.tif",
+      "size": 4294967296,
+      "md5": "3802c6d7fad7fa2a64e391df4c4bc2c1"
+    },
+    {
+      "id": "fe62f85c5240af2346df55c1694483a3",
+      "fileName": "K_1_MMStack_26.ome.tif",
+      "size": 4294967296,
+      "md5": "82159dce996b58ab8da939b99ef35b77"
+    },
+    {
+      "id": "1658fce979b9c1121304b21dc33c02ef",
+      "fileName": "K_1_MMStack_27.ome.tif",
+      "size": 4294967296,
+      "md5": "8792f9f6f47e55de60c0033212fd436f"
+    },
+    {
+      "id": "46de4a7e37da098e9741d7162deba3e3",
+      "fileName": "K_1_MMStack_28.ome.tif",
+      "size": 4294967296,
+      "md5": "3c63f6fa008530c525c881ad8cb6297a"
+    },
+    {
+      "id": "499f01e08149934f30ca197a47386849",
+      "fileName": "K_1_MMStack_29.ome.tif",
+      "size": 4294967296,
+      "md5": "563cff034e9b7ea3927f7af927be1f95"
+    },
+    {
+      "id": "15de8e02a3d9ba68d641ae0263775ebb",
+      "fileName": "K_1_MMStack_3.ome.tif",
+      "size": 4294967296,
+      "md5": "19e66e841f4cc3cc4946d06de50edaea"
+    },
+    {
+      "id": "0050e2011f416be1c78137292ed13754",
+      "fileName": "K_1_MMStack_30.ome.tif",
+      "size": 4294967296,
+      "md5": "d442feb2a9f46d8bfe74441dfaf3a1c6"
+    },
+    {
+      "id": "748ae9db2a455a9f693d85ad87a92a57",
+      "fileName": "K_1_MMStack_31.ome.tif",
+      "size": 4294967296,
+      "md5": "bd73b10cf297f41a5b451de646e5b2fe"
+    },
+    {
+      "id": "3e8b8d3fa5ae9f5a7554a3f42112802d",
+      "fileName": "K_1_MMStack_32.ome.tif",
+      "size": 4294967296,
+      "md5": "418d5ca4ea576c682a792003a649f702"
+    },
+    {
+      "id": "1ff0c740040a4801fdf1f862241dcfa7",
+      "fileName": "K_1_MMStack_33.ome.tif",
+      "size": 4294967296,
+      "md5": "13b71a36323c65d25ae5f787b5e4cd74"
+    },
+    {
+      "id": "b364ca338e572d394b379fb96473de47",
+      "fileName": "K_1_MMStack_34.ome.tif",
+      "size": 4294967296,
+      "md5": "7be38b72f3a1f63a639fc2b3cb4009b6"
+    },
+    {
+      "id": "493bd45e9d5794872fb2a8141139a256",
+      "fileName": "K_1_MMStack_35.ome.tif",
+      "size": 4294967296,
+      "md5": "4fa346550323ff0615e7b494563edfa3"
+    },
+    {
+      "id": "23758900ab13b934e20b206ed66f6d89",
+      "fileName": "K_1_MMStack_36.ome.tif",
+      "size": 4294967296,
+      "md5": "7d5de5a86d9bec731326d3b76ae2bcd3"
+    },
+    {
+      "id": "d5a962cbd3f16c275c6c25007492e230",
+      "fileName": "K_1_MMStack_37.ome.tif",
+      "size": 4294967296,
+      "md5": "6a45fbbe042aba561c1237c00bfb5184"
+    },
+    {
+      "id": "a9bca7bd6f6d047b38607bad008be036",
+      "fileName": "K_1_MMStack_38.ome.tif",
+      "size": 4294967296,
+      "md5": "cd18d81cbc28be144211e2add510746d"
+    },
+    {
+      "id": "1b8d1228f1ba14ad3adbda4f27a783d6",
+      "fileName": "K_1_MMStack_39.ome.tif",
+      "size": 4294967296,
+      "md5": "ff2b33534b442cda7634fcdb1efdf067"
+    },
+    {
+      "id": "42766cb11f2e893f36af5b64e7a86a6f",
+      "fileName": "K_1_MMStack_4.ome.tif",
+      "size": 4294967296,
+      "md5": "fbf1c7103caa19b08a9688951d4cfe22"
+    },
+    {
+      "id": "9cf1b017256b1ee40e02d86222d1cc5f",
+      "fileName": "K_1_MMStack_40.ome.tif",
+      "size": 4294967296,
+      "md5": "35f73c787971967462b331d41102cc62"
+    },
+    {
+      "id": "5e069094f4200ed1ebee2fadaac6a5fe",
+      "fileName": "K_1_MMStack_41.ome.tif",
+      "size": 4294967296,
+      "md5": "2ae3c6d7b0d1ee8bb420e41e09949c07"
+    },
+    {
+      "id": "834996a1492cba8327046b3f84cb5bee",
+      "fileName": "K_1_MMStack_42.ome.tif",
+      "size": 4294967296,
+      "md5": "40b9ec3f3fe85b06d9ef020b8bfb2795"
+    },
+    {
+      "id": "a69fca9920aa5e4239ffc3fb31370009",
+      "fileName": "K_1_MMStack_43.ome.tif",
+      "size": 4294967296,
+      "md5": "68b03302690e2b88baf4525da32cb194"
+    },
+    {
+      "id": "95fd09cfd0f01c11fad26ebba4d8b257",
+      "fileName": "K_1_MMStack_44.ome.tif",
+      "size": 4294967296,
+      "md5": "07f58f3f0d5ed4ecb0496e37837a5313"
+    },
+    {
+      "id": "2f1a1a501be24f258820aac0dfd8867a",
+      "fileName": "K_1_MMStack_45.ome.tif",
+      "size": 4294967296,
+      "md5": "4881d5ff2749b6bc14d926f3410bbc61"
+    },
+    {
+      "id": "f2e2fec3e934f87b980ca1235a2c51e1",
+      "fileName": "K_1_MMStack_46.ome.tif",
+      "size": 4294967296,
+      "md5": "98120f4f25827c2f07b85c5793838831"
+    },
+    {
+      "id": "334774ab380f9478a4d8798aba9a3df5",
+      "fileName": "K_1_MMStack_47.ome.tif",
+      "size": 4294967296,
+      "md5": "112923903f5a386892c0882545dc8bac"
+    },
+    {
+      "id": "367e4f7f00522e4dd4159b5b3d90835f",
+      "fileName": "K_1_MMStack_48.ome.tif",
+      "size": 4294967296,
+      "md5": "532bfd9fc350149acf8712e396f262cd"
+    },
+    {
+      "id": "eaa6333b09637f26a628f78ea297b1ab",
+      "fileName": "K_1_MMStack_49.ome.tif",
+      "size": 4294967296,
+      "md5": "c2db2fdb0bc651a45ff775f808e3c238"
+    },
+    {
+      "id": "a5d5eef76b06749298ed3fc5930bae3f",
+      "fileName": "K_1_MMStack_5.ome.tif",
+      "size": 4294967296,
+      "md5": "a10efa4882406ba7251fc88adc85439e"
+    },
+    {
+      "id": "7f687f1d7f4a7af1432f854b1d3e4e92",
+      "fileName": "K_1_MMStack_50.ome.tif",
+      "size": 4294967296,
+      "md5": "5dcaa46e9333554cb440d1d86dd3810e"
+    },
+    {
+      "id": "c52548706520739154e8c57975f4caf7",
+      "fileName": "K_1_MMStack_51.ome.tif",
+      "size": 4294967296,
+      "md5": "007d96f655cfb064654e01cbbc7fa37a"
+    },
+    {
+      "id": "c30b0d921b7fd2f6881adcec0357f2a6",
+      "fileName": "K_1_MMStack_52.ome.tif",
+      "size": 4294967296,
+      "md5": "e04d54e87ba1d284a568fcc935895f86"
+    },
+    {
+      "id": "b8e9c3b0d9b20c3e85acb88053a6b9b8",
+      "fileName": "K_1_MMStack_53.ome.tif",
+      "size": 4294967296,
+      "md5": "9d31bb0ff201582fce598a628f64a5ec"
+    },
+    {
+      "id": "43770182fe5aa0bb24ad1a96a203231c",
+      "fileName": "K_1_MMStack_54.ome.tif",
+      "size": 4294967296,
+      "md5": "af6e8ca0b821e31b24bc1e8c9dbc615a"
+    },
+    {
+      "id": "64ab99e8d7cbf652c4ac23b8652413d8",
+      "fileName": "K_1_MMStack_55.ome.tif",
+      "size": 4294967296,
+      "md5": "963df9c931d5761f15790b528195d9cf"
+    },
+    {
+      "id": "02a09757640ea3beca5be48c15d73bff",
+      "fileName": "K_1_MMStack_56.ome.tif",
+      "size": 4294967296,
+      "md5": "97e4dee286f9bde66cc9350fe509c463"
+    },
+    {
+      "id": "5c7963022063a0a2536fe96c206dcdfc",
+      "fileName": "K_1_MMStack_57.ome.tif",
+      "size": 4294967296,
+      "md5": "6d24577734446d4c25604bf68b85af7e"
+    },
+    {
+      "id": "3cc6a4bd9ce2d47c0968c4ed54d254d8",
+      "fileName": "K_1_MMStack_58.ome.tif",
+      "size": 4294967296,
+      "md5": "9f95c39f2afc4b24fe6c5a6f9706cff9"
+    },
+    {
+      "id": "c75b01f227f10f1ad71f9f4b8a6ae319",
+      "fileName": "K_1_MMStack_59.ome.tif",
+      "size": 4294967296,
+      "md5": "88beb827e51de6dfe01203aecd8230bb"
+    },
+    {
+      "id": "82b2fef2ead9f203d9947c4cf8f086da",
+      "fileName": "K_1_MMStack_6.ome.tif",
+      "size": 4294967296,
+      "md5": "069c96674a266939507011e14d75c62c"
+    },
+    {
+      "id": "b675e5ca01980ef66adfdb1d96456d1c",
+      "fileName": "K_1_MMStack_60.ome.tif",
+      "size": 4294967296,
+      "md5": "9f74500a7a065902c1c3110616e89e8d"
+    },
+    {
+      "id": "093ea6cfec6751a20171d5d6256d3954",
+      "fileName": "K_1_MMStack_61.ome.tif",
+      "size": 4294967296,
+      "md5": "3e0ea818f675c1f21fb4f6806277732a"
+    },
+    {
+      "id": "875dc2881b4fac9373b062e421fb8867",
+      "fileName": "K_1_MMStack_62.ome.tif",
+      "size": 4294967296,
+      "md5": "6e1c61e49cea01e770944a57a80cad1a"
+    },
+    {
+      "id": "4d0173e3fc1bdf43274fae5a79014f46",
+      "fileName": "K_1_MMStack_63.ome.tif",
+      "size": 4294967296,
+      "md5": "c7ec907b322770e9802500bd7c0378a6"
+    },
+    {
+      "id": "803211636f7a6200936c098248a3bb5b",
+      "fileName": "K_1_MMStack_64.ome.tif",
+      "size": 4294967296,
+      "md5": "3e5d63cab2066860ed412cc150603e40"
+    },
+    {
+      "id": "d4337883d78f30af30fe9978abd84946",
+      "fileName": "K_1_MMStack_65.ome.tif",
+      "size": 4294967296,
+      "md5": "ceec9fab70db29d1235f1b001c57f6ec"
+    },
+    {
+      "id": "80d7800aaaefe8dffd79cb34d673c76f",
+      "fileName": "K_1_MMStack_66.ome.tif",
+      "size": 4294967296,
+      "md5": "319a80ac0318e1ef7fb2861c960a4799"
+    },
+    {
+      "id": "3c9f2fb4948ac732393c6544d97e190a",
+      "fileName": "K_1_MMStack_67.ome.tif",
+      "size": 4294967296,
+      "md5": "e47044979d6dc256f9748a32b5d356ef"
+    },
+    {
+      "id": "5470f37b1a5469f15f861215655a9271",
+      "fileName": "K_1_MMStack_68.ome.tif",
+      "size": 4294967296,
+      "md5": "2cc6e64dd76740a1bcafd31aa465ebf0"
+    },
+    {
+      "id": "761176cb9ade10a25cd5696c82c33284",
+      "fileName": "K_1_MMStack_69.ome.tif",
+      "size": 4294967296,
+      "md5": "36820b23040a89b0b510d2897cdea6d4"
+    },
+    {
+      "id": "e64894b11e68d54b478ea9adf2acc131",
+      "fileName": "K_1_MMStack_7.ome.tif",
+      "size": 4294967296,
+      "md5": "0cf01ddb250d157fc5a62c69d955d828"
+    },
+    {
+      "id": "006a61dd60c980522428e4a9077759ab",
+      "fileName": "K_1_MMStack_70.ome.tif",
+      "size": 4294967296,
+      "md5": "ab4b303b61c88783acddd77fafbf2576"
+    },
+    {
+      "id": "c9c00df21a42df66e305e9038858aaf6",
+      "fileName": "K_1_MMStack_71.ome.tif",
+      "size": 4294967296,
+      "md5": "e55c22afebf61f0eb2e3321db026bce6"
+    },
+    {
+      "id": "cc045171b348858aaa420b255de2a094",
+      "fileName": "K_1_MMStack_72.ome.tif",
+      "size": 4294967296,
+      "md5": "3cf9944cbd3c1e5c5861cb55492e23bd"
+    },
+    {
+      "id": "dbe8f7a4f984ae3edc92eccc9c32e8a1",
+      "fileName": "K_1_MMStack_73.ome.tif",
+      "size": 4294967296,
+      "md5": "8f8f1031830b556d894bdece7c48a574"
+    },
+    {
+      "id": "9820bcd306941275c8baf753d159fc1b",
+      "fileName": "K_1_MMStack_74.ome.tif",
+      "size": 4294967296,
+      "md5": "c21e4d847d6bdefc2065257681e33078"
+    },
+    {
+      "id": "049bb83863bfe1caba08474330310b78",
+      "fileName": "K_1_MMStack_75.ome.tif",
+      "size": 4294967296,
+      "md5": "c190cbcf4537cf51e7c32553f5eb8a83"
+    },
+    {
+      "id": "7db2ff5d5ee74a1a8d4d0548f34cbba8",
+      "fileName": "K_1_MMStack_76.ome.tif",
+      "size": 4294967296,
+      "md5": "a2c89553ad54ae00a255c1e5e482fc90"
+    },
+    {
+      "id": "8afff16aaa0ff4d08dc6ff0cf4b13469",
+      "fileName": "K_1_MMStack_77.ome.tif",
+      "size": 4294967296,
+      "md5": "f4ff73f9897bd02ba3f96eddb1022a21"
+    },
+    {
+      "id": "fcfd727c73941a984f3cf263daa303ca",
+      "fileName": "K_1_MMStack_78.ome.tif",
+      "size": 4294967296,
+      "md5": "f99ed79b261f8bfb48095a72a8321e29"
+    },
+    {
+      "id": "4ed4a2c02cf2b9fb91660bd9a6a9eca8",
+      "fileName": "K_1_MMStack_79.ome.tif",
+      "size": 4294967296,
+      "md5": "8289bd8bb9f1982a4ed811d86764316f"
+    },
+    {
+      "id": "e2cb89f858e4621cd8237b64e731ba01",
+      "fileName": "K_1_MMStack_8.ome.tif",
+      "size": 4294967296,
+      "md5": "d8a6166cf30537e63230f86b0eb10e05"
+    },
+    {
+      "id": "aabf3bc4d473193cbbdb71fe694b32f5",
+      "fileName": "K_1_MMStack_80.ome.tif",
+      "size": 4294967296,
+      "md5": "9efeb0071f71c0f47a257bece378bb59"
+    },
+    {
+      "id": "1921a7e5b3f43951726c2e96e84c194c",
+      "fileName": "K_1_MMStack_81.ome.tif",
+      "size": 4294967296,
+      "md5": "5e071826ae31851e2deb2e0e40d0cf2e"
+    },
+    {
+      "id": "a9d2ff3f64effc4a6288b43c2e1f83a7",
+      "fileName": "K_1_MMStack_82.ome.tif",
+      "size": 4294967296,
+      "md5": "9db27f699922e5ccbe5141f40a8d76fc"
+    },
+    {
+      "id": "8d6eb10d067a597dc9068d48ec097c81",
+      "fileName": "K_1_MMStack_83.ome.tif",
+      "size": 4294967296,
+      "md5": "cc4d5c702fcbca76ef07a286b0d5f549"
+    },
+    {
+      "id": "40fb77132294420b16524d7f37bbc603",
+      "fileName": "K_1_MMStack_84.ome.tif",
+      "size": 4294967296,
+      "md5": "ffbf8eb599e334f1d77512635100bacb"
+    },
+    {
+      "id": "37474ed50f7468000f8509e407a4b53d",
+      "fileName": "K_1_MMStack_85.ome.tif",
+      "size": 4294967296,
+      "md5": "6a1781b1a3d255cff30765a400b8a0c9"
+    },
+    {
+      "id": "7651b55324e55260a3f0ebee86b779eb",
+      "fileName": "K_1_MMStack_86.ome.tif",
+      "size": 4294967296,
+      "md5": "8d486a254549ac26760689d995bd70f5"
+    },
+    {
+      "id": "1d0f0537d6e54707120e58c90122f384",
+      "fileName": "K_1_MMStack_87.ome.tif",
+      "size": 4294967296,
+      "md5": "0729046a7ed1a5231eb4517effc8b9a9"
+    },
+    {
+      "id": "b39c7b1ef3d9545841a5409d5308cc40",
+      "fileName": "K_1_MMStack_88.ome.tif",
+      "size": 4294967296,
+      "md5": "6156bc423df8b8398df5a77c5470c9c9"
+    },
+    {
+      "id": "7cb6ad40578c73ca21d0a0ce0b62b08d",
+      "fileName": "K_1_MMStack_89.ome.tif",
+      "size": 4294967296,
+      "md5": "00dbd269dea40eb329d678dd6c7155e8"
+    },
+    {
+      "id": "ebd018349c750a62e9558a6b976c6d37",
+      "fileName": "K_1_MMStack_9.ome.tif",
+      "size": 4294967296,
+      "md5": "d9d32f32cdad3e28ad2fd42e8384c867"
+    },
+    {
+      "id": "d6766fec2f614436bfb391d72e0ae510",
+      "fileName": "K_1_MMStack_90.ome.tif",
+      "size": 4294967296,
+      "md5": "464e64f1793dc43b3b4320391a62b5a6"
+    },
+    {
+      "id": "96a9cda1a7afa67096a0d141104d58a8",
+      "fileName": "K_1_MMStack_91.ome.tif",
+      "size": 4294967296,
+      "md5": "d78048e9e91a207ac29bb4c176af56e5"
+    },
+    {
+      "id": "56caaa6678d2083cb5195cc041b06e7d",
+      "fileName": "K_1_MMStack_92.ome.tif",
+      "size": 4294967296,
+      "md5": "96c4ee9ddf397b89ec4cd9e04de07e99"
+    },
+    {
+      "id": "ccf6f111745f7e1a1b26166687efd798",
+      "fileName": "K_1_MMStack_93.ome.tif",
+      "size": 4294967296,
+      "md5": "13d666bfe3992c02aeadace023fe14d0"
+    },
+    {
+      "id": "3e4f500ea030d8638e620f86b8d67a3e",
+      "fileName": "K_1_MMStack_94.ome.tif",
+      "size": 4294967296,
+      "md5": "5872cbfa47ef25063bee21e593c4ef6a"
+    },
+    {
+      "id": "e6520e4608edd65d940268acaedeb37e",
+      "fileName": "K_1_MMStack_95.ome.tif",
+      "size": 4294967296,
+      "md5": "bba37a69d9f7fd065d12c87ec14b5b44"
+    },
+    {
+      "id": "80435e0d58033383f0b643688e0f374a",
+      "fileName": "K_1_MMStack_96.ome.tif",
+      "size": 4294967296,
+      "md5": "e72f217a02123dd25301444ae8f69749"
+    },
+    {
+      "id": "b337c557f929ebe68a4664a84841257d",
+      "fileName": "K_1_MMStack_97.ome.tif",
+      "size": 4294967296,
+      "md5": "2daa460760851b8b4e6489abb69df43d"
+    },
+    {
+      "id": "e9ac1ba4e42b26aeec240665212a86d6",
+      "fileName": "K_1_MMStack_98.ome.tif",
+      "size": 4294967296,
+      "md5": "31352b3c172f783c2f29e638210cb989"
+    },
+    {
+      "id": "5b4bc52dde48e52c2e55f425c8b17358",
+      "fileName": "K_1_MMStack_99.ome.tif",
+      "size": 4294967296,
+      "md5": "eed4f0d9632bc987c2e73b1be7928f2b"
+    }
+  ],
+  "disposition": "Byte-range metadata access only; original TIFF images were not downloaded"
+}

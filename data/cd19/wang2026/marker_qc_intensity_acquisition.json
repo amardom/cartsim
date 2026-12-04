@@ -1,0 +1,26 @@
+{
+  "selection": "Initial frame plus two exploratory 405-bright frames for technical QC, not a calibration cohort",
+  "files": [
+    {
+      "id": "4751eeff6e99e4cf8ef9a61c7c516c70",
+      "fileName": "00055.h5",
+      "md5": "b05be004845a4aae501c570634ae2ede",
+      "size": 68420728,
+      "sha256": "f1dae2ec0ea7c1e3336083cbc0df2f83da5639494421ed9d6bd0e77cce110333"
+    },
+    {
+      "id": "6e332339037b80e24215b18ec19b4f06",
+      "fileName": "01017.h5",
+      "md5": "0de52cd74f4116684c33baba6f4781d6",
+      "size": 68420728,
+      "sha256": "498447b1879c487003bdd866c7af04388a89ed52aad2ff9728ec33cfce259821"
+    },
+    {
+      "id": "4e94b038d7f829d842a4d909bb934020",
+      "fileName": "04379.h5",
+      "md5": "4839c5984fc453824252bf2eb1a12ef3",
+      "size": 68420728,
+      "sha256": "a5c89ed464c7231c6368ea79245bfc57fbfa6f7a14eead821b0782dd984ef15e"
+    }
+  ]
+}

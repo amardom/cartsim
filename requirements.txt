@@ -1,0 +1,17 @@
+# Resolved Python dependencies for Ubuntu 24.04 / Python 3.12.
+# This includes transitive dependencies; update intentionally and revalidate.
+# Install CMake, g++, GoogleTest, ffmpeg, graphics libraries and fonts separately.
+contourpy==1.3.3
+cycler==0.12.1
+fonttools==4.68.0
+kiwisolver==1.5.1
+matplotlib==3.9.2
+numpy==1.26.4
+packaging==26.3
+pillow==10.2.0
+pyparsing==3.3.3
+python-dateutil==3.0.0
+scipy==1.11.4
+six==1.17.0
+tzdata==2026.6
+vtk==9.5.2

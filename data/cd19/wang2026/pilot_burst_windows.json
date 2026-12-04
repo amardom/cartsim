@@ -1,0 +1,230 @@
+{
+  "bursts": [
+    {
+      "burst": 0,
+      "first_volume": 55,
+      "last_volume": 60,
+      "start_s": 141.4159,
+      "end_s": 156.12233,
+      "window_s": 14.706430000000012,
+      "time_origin": "K-camera elapsed time, not exposure-corrected H-channel time"
+    },
+    {
+      "burst": 1,
+      "first_volume": 295,
+      "last_volume": 300,
+      "start_s": 743.3583,
+      "end_s": 758.06583,
+      "window_s": 14.70753000000002,
+      "time_origin": "K-camera elapsed time, not exposure-corrected H-channel time",
+      "gap_since_previous_window_s": 587.23597
+    },
+    {
+      "burst": 2,
+      "first_volume": 535,
+      "last_volume": 540,
+      "start_s": 1345.7735400000001,
+      "end_s": 1360.48151,
+      "window_s": 14.707969999999932,
+      "time_origin": "K-camera elapsed time, not exposure-corrected H-channel time",
+      "gap_since_previous_window_s": 587.7077100000001
+    },
+    {
+      "burst": 3,
+      "first_volume": 775,
+      "last_volume": 780,
+      "start_s": 1947.97673,
+      "end_s": 1962.6830899999998,
+      "window_s": 14.706359999999677,
+      "time_origin": "K-camera elapsed time, not exposure-corrected H-channel time",
+      "gap_since_previous_window_s": 587.49522
+    },
+    {
+      "burst": 4,
+      "first_volume": 1015,
+      "last_volume": 1020,
+      "start_s": 2549.72037,
+      "end_s": 2564.42755,
+      "window_s": 14.70717999999988,
+      "time_origin": "K-camera elapsed time, not exposure-corrected H-channel time",
+      "gap_since_previous_window_s": 587.0372800000002
+    },
+    {
+      "burst": 5,
+      "first_volume": 1255,
+      "last_volume": 1260,
+      "start_s": 3151.3947799999996,
+      "end_s": 3166.10074,
+      "window_s": 14.705960000000232,
+      "time_origin": "K-camera elapsed time, not exposure-corrected H-channel time",
+      "gap_since_previous_window_s": 586.9672299999997
+    },
+    {
+      "burst": 6,
+      "first_volume": 1495,
+      "last_volume": 1500,
+      "start_s": 3753.18242,
+      "end_s": 3767.89382,
+      "window_s": 14.711399999999685,
+      "time_origin": "K-camera elapsed time, not exposure-corrected H-channel time",
+      "gap_since_previous_window_s": 587.0816800000002
+    },
+    {
+      "burst": 7,
+      "first_volume": 1735,
+      "last_volume": 1740,
+      "start_s": 4354.662520000001,
+      "end_s": 4369.36816,
+      "window_s": 14.705639999999221,
+      "time_origin": "K-camera elapsed time, not exposure-corrected H-channel time",
+      "gap_since_previous_window_s": 586.768700000001
+    },
+    {
+      "burst": 8,
+      "first_volume": 1975,
+      "last_volume": 1980,
+      "start_s": 4956.30969,
+      "end_s": 4971.019480000001,
+      "window_s": 14.709790000000794,
+      "time_origin": "K-camera elapsed time, not exposure-corrected H-channel time",
+      "gap_since_previous_window_s": 586.9415300000001
+    },
+    {
+      "burst": 9,
+      "first_volume": 2215,
+      "last_volume": 2220,
+      "start_s": 5557.83016,
+      "end_s": 5572.539380000001,
+      "window_s": 14.709220000000641,
+      "time_origin": "K-camera elapsed time, not exposure-corrected H-channel time",
+      "gap_since_previous_window_s": 586.8106799999996
+    },
+    {
+      "burst": 10,
+      "first_volume": 2455,
+      "last_volume": 2460,
+      "start_s": 6159.87456,
+      "end_s": 6174.58479,
+      "window_s": 14.710229999999683,
+      "time_origin": "K-camera elapsed time, not exposure-corrected H-channel time",
+      "gap_since_previous_window_s": 587.3351799999991
+    },
+    {
+      "burst": 11,
+      "first_volume": 2695,
+      "last_volume": 2700,
+      "start_s": 6761.46724,
+      "end_s": 6776.177630000001,
+      "window_s": 14.710390000001098,
+      "time_origin": "K-camera elapsed time, not exposure-corrected H-channel time",
+      "gap_since_previous_window_s": 586.8824500000001
+    },
+    {
+      "burst": 12,
+      "first_volume": 2935,
+      "last_volume": 2940,
+      "start_s": 7362.9200900000005,
+      "end_s": 7377.62908,
+      "window_s": 14.708989999999176,
+      "time_origin": "K-camera elapsed time, not exposure-corrected H-channel time",
+      "gap_since_previous_window_s": 586.7424599999995
+    },
+    {
+      "burst": 13,
+      "first_volume": 3175,
+      "last_volume": 3180,
+      "start_s": 7964.346800000001,
+      "end_s": 7979.056320000001,
+      "window_s": 14.70951999999943,
+      "time_origin": "K-camera elapsed time, not exposure-corrected H-channel time",
+      "gap_since_previous_window_s": 586.7177200000015
+    },
+    {
+      "burst": 14,
+      "first_volume": 3415,
+      "last_volume": 3420,
+      "start_s": 8566.12824,
+      "end_s": 8580.837059999998,
+      "window_s": 14.708819999998013,
+      "time_origin": "K-camera elapsed time, not exposure-corrected H-channel time",
+      "gap_since_previous_window_s": 587.0719199999994
+    },
+    {
+      "burst": 15,
+      "first_volume": 3655,
+      "last_volume": 3660,
+      "start_s": 9167.45344,
+      "end_s": 9182.16165,
+      "window_s": 14.70821000000069,
+      "time_origin": "K-camera elapsed time, not exposure-corrected H-channel time",
+      "gap_since_previous_window_s": 586.6163800000013
+    },
+    {
+      "burst": 16,
+      "first_volume": 3895,
+      "last_volume": 3900,
+      "start_s": 9769.00833,
+      "end_s": 9783.716719999999,
+      "window_s": 14.708389999997962,
+      "time_origin": "K-camera elapsed time, not exposure-corrected H-channel time",
+      "gap_since_previous_window_s": 586.8466800000006
+    },
+    {
+      "burst": 17,
+      "first_volume": 4135,
+      "last_volume": 4140,
+      "start_s": 10370.58517,
+      "end_s": 10385.2954,
+      "window_s": 14.710230000000593,
+      "time_origin": "K-camera elapsed time, not exposure-corrected H-channel time",
+      "gap_since_previous_window_s": 586.8684500000018
+    },
+    {
+      "burst": 18,
+      "first_volume": 4375,
+      "last_volume": 4380,
+      "start_s": 12170.586889999999,
+      "end_s": 12185.29851,
+      "window_s": 14.711620000001858,
+      "time_origin": "K-camera elapsed time, not exposure-corrected H-channel time",
+      "gap_since_previous_window_s": 1785.2914899999978
+    },
+    {
+      "burst": 19,
+      "first_volume": 4615,
+      "last_volume": 4620,
+      "start_s": 13970.6071,
+      "end_s": 13985.316939999999,
+      "window_s": 14.70983999999953,
+      "time_origin": "K-camera elapsed time, not exposure-corrected H-channel time",
+      "gap_since_previous_window_s": 1785.3085899999987
+    },
+    {
+      "burst": 20,
+      "first_volume": 4855,
+      "last_volume": 4860,
+      "start_s": 15770.44817,
+      "end_s": 15785.15395,
+      "window_s": 14.705780000000232,
+      "time_origin": "K-camera elapsed time, not exposure-corrected H-channel time",
+      "gap_since_previous_window_s": 1785.1312300000009
+    },
+    {
+      "burst": 21,
+      "first_volume": 5095,
+      "last_volume": 5100,
+      "start_s": 17570.599700000002,
+      "end_s": 17585.30925,
+      "window_s": 14.709549999995943,
+      "time_origin": "K-camera elapsed time, not exposure-corrected H-channel time",
+      "gap_since_previous_window_s": 1785.4457500000026
+    }
+  ],
+  "pilot_horizon_s": 17443.89335,
+  "pilot_horizon_h": 4.845525930555555,
+  "sum_burst_envelopes_s": 323.5890499999943,
+  "envelope_fraction": 0.018550276793568812,
+  "minimum_gap_s": 586.6163800000013,
+  "maximum_gap_s": 1785.4457500000026,
+  "warning": "Envelope includes the sixth tubulin volume and small inter-volume dead time; not continuous target-membrane observation or measured contact exposure."
+}

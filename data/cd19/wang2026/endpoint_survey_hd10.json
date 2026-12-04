@@ -1,0 +1,882 @@
+[
+  {
+    "roi": 0,
+    "frames_in_full_inventory": 132,
+    "endpoints": [
+      {
+        "original_name": "00001.tif",
+        "max": 418,
+        "q999": 410.0,
+        "pixels_above_600": 0,
+        "file_id": "135a31341be7413235ec8a60ef7d4bb2",
+        "md5": "d46b4e83c407f2d0acca7bf5378f4a3a"
+      },
+      {
+        "original_name": "05045.tif",
+        "max": 421,
+        "q999": 410.0,
+        "pixels_above_600": 0,
+        "file_id": "9725638411bf0babd7fc2d0339700725",
+        "md5": "79a95332a7d2e0e461b28d6b1cc6d66c"
+      }
+    ]
+  },
+  {
+    "roi": 1,
+    "frames_in_full_inventory": 132,
+    "endpoints": [
+      {
+        "original_name": "00007.tif",
+        "max": 420,
+        "q999": 410.0,
+        "pixels_above_600": 0,
+        "file_id": "787e755a3eb3c4baf8c312a9c380a11c",
+        "md5": "2a96a946d96b8ad7a635818f778d424d"
+      },
+      {
+        "original_name": "05051.tif",
+        "max": 426,
+        "q999": 412.0,
+        "pixels_above_600": 0,
+        "file_id": "3bb748c97caa8a4d16e119894a41ba49",
+        "md5": "8f44a33a1512165233aded4177b350ab"
+      }
+    ]
+  },
+  {
+    "roi": 2,
+    "frames_in_full_inventory": 132,
+    "endpoints": [
+      {
+        "original_name": "00013.tif",
+        "max": 425,
+        "q999": 410.0,
+        "pixels_above_600": 0,
+        "file_id": "ecc58f1ef3248c181d5bf737191cea6e",
+        "md5": "efc8391d7a05fd5e7c0d1267fb50c6ac"
+      },
+      {
+        "original_name": "05057.tif",
+        "max": 426,
+        "q999": 416.0,
+        "pixels_above_600": 0,
+        "file_id": "f9c6ab6e0a23d5fee6ff7b754c432a81",
+        "md5": "f2c7c802331010bb422f2ae41e78d06e"
+      }
+    ]
+  },
+  {
+    "roi": 3,
+    "frames_in_full_inventory": 132,
+    "endpoints": [
+      {
+        "original_name": "00019.tif",
+        "max": 417,
+        "q999": 410.0,
+        "pixels_above_600": 0,
+        "file_id": "d87f4ee2cf4da56a61ff13dfe3d89f05",
+        "md5": "b491f86468c34469a5ce1ebd04f8e748"
+      },
+      {
+        "original_name": "05063.tif",
+        "max": 419,
+        "q999": 410.0,
+        "pixels_above_600": 0,
+        "file_id": "4ae6d8ed54fb7085bfd31c03f53c57b9",
+        "md5": "10e1cc656833f33cd54be624905770be"
+      }
+    ]
+  },
+  {
+    "roi": 4,
+    "frames_in_full_inventory": 132,
+    "endpoints": [
+      {
+        "original_name": "00025.tif",
+        "max": 419,
+        "q999": 409.0,
+        "pixels_above_600": 0,
+        "file_id": "eeec8308e9c68f68e1f5f83f67ab7f5d",
+        "md5": "45af150ea20c9752b0381c6c7b84eb53"
+      },
+      {
+        "original_name": "05069.tif",
+        "max": 437,
+        "q999": 426.0,
+        "pixels_above_600": 0,
+        "file_id": "db4cc1340146ad091dc5366242457944",
+        "md5": "08476ff3d7211ab1cbb08a666cd923aa"
+      }
+    ]
+  },
+  {
+    "roi": 5,
+    "frames_in_full_inventory": 132,
+    "endpoints": [
+      {
+        "original_name": "00031.tif",
+        "max": 422,
+        "q999": 410.0,
+        "pixels_above_600": 0,
+        "file_id": "a6f20184f5913006868db32d85980534",
+        "md5": "73a776023b2ebd561763701385632a7f"
+      },
+      {
+        "original_name": "05075.tif",
+        "max": 424,
+        "q999": 410.0,
+        "pixels_above_600": 0,
+        "file_id": "297474418c7f20cf1b5ff0e72ff4cd99",
+        "md5": "9a00108a21291351f9f4e10fee211c0e"
+      }
+    ]
+  },
+  {
+    "roi": 6,
+    "frames_in_full_inventory": 132,
+    "endpoints": [
+      {
+        "original_name": "00037.tif",
+        "max": 421,
+        "q999": 410.0,
+        "pixels_above_600": 0,
+        "file_id": "45dbc054c50bfd7326d31baa540cf8c7",
+        "md5": "7bc9a9f00e4c0da174253a5c776f989d"
+      },
+      {
+        "original_name": "05081.tif",
+        "max": 419,
+        "q999": 411.0,
+        "pixels_above_600": 0,
+        "file_id": "ae4d7503b6e2e982abb33101158893ce",
+        "md5": "499c1e77ff0293d9e1631fa5a79ba232"
+      }
+    ]
+  },
+  {
+    "roi": 7,
+    "frames_in_full_inventory": 132,
+    "endpoints": [
+      {
+        "original_name": "00043.tif",
+        "max": 419,
+        "q999": 409.0,
+        "pixels_above_600": 0,
+        "file_id": "c69ac8a2d9fc8e2fcf31ab6828d86205",
+        "md5": "789e9010c842eb809332ccf10c8ed8ae"
+      },
+      {
+        "original_name": "05087.tif",
+        "max": 431,
+        "q999": 420.0,
+        "pixels_above_600": 0,
+        "file_id": "c242848ce930a711f5c1ca38eb98350c",
+        "md5": "0494387ead60d367546059883d20971a"
+      }
+    ]
+  },
+  {
+    "roi": 8,
+    "frames_in_full_inventory": 132,
+    "endpoints": [
+      {
+        "original_name": "00049.tif",
+        "max": 419,
+        "q999": 409.4649999999965,
+        "pixels_above_600": 0,
+        "file_id": "bfecd195df7b858bd70ecbfeaae50695",
+        "md5": "da6a884289bebddea1b1358d54d90bb9"
+      },
+      {
+        "original_name": "05093.tif",
+        "max": 419,
+        "q999": 412.0,
+        "pixels_above_600": 0,
+        "file_id": "dd77fa053666f59cbac472ee6b838e27",
+        "md5": "baeddc5d19ec9a6a5a3e5560d26be796"
+      }
+    ]
+  },
+  {
+    "roi": 9,
+    "frames_in_full_inventory": 132,
+    "endpoints": [
+      {
+        "original_name": "00055.tif",
+        "max": 425,
+        "q999": 410.0,
+        "pixels_above_600": 0,
+        "file_id": "35749c82a92326a261b52ec90f2b1d6c",
+        "md5": "4f411df0802803ad07cac419e9843ac2"
+      },
+      {
+        "original_name": "05099.tif",
+        "max": 419,
+        "q999": 410.0,
+        "pixels_above_600": 0,
+        "file_id": "751a8256a4c0045cdfd01ac20a0869ab",
+        "md5": "c5c042f7ce8a40d3e2c3696f15095892"
+      }
+    ]
+  },
+  {
+    "roi": 10,
+    "frames_in_full_inventory": 132,
+    "endpoints": [
+      {
+        "original_name": "00061.tif",
+        "max": 421,
+        "q999": 410.0,
+        "pixels_above_600": 0,
+        "file_id": "bbfd1ff1128031d1f2394f7cdfdd379d",
+        "md5": "d48a6028dcc3157a90d7335b5bd6d705"
+      },
+      {
+        "original_name": "05105.tif",
+        "max": 437,
+        "q999": 421.4649999999965,
+        "pixels_above_600": 0,
+        "file_id": "a4d788bd57447ffaae15bc5074856815",
+        "md5": "af531b8a2c45b2b2dd2c055dcc5d8180"
+      }
+    ]
+  },
+  {
+    "roi": 11,
+    "frames_in_full_inventory": 132,
+    "endpoints": [
+      {
+        "original_name": "00067.tif",
+        "max": 419,
+        "q999": 410.0,
+        "pixels_above_600": 0,
+        "file_id": "6e1f59042a4fe8d70d43c718de3b5c21",
+        "md5": "1d39c45d85ff865887eda8314fafedc1"
+      },
+      {
+        "original_name": "05111.tif",
+        "max": 420,
+        "q999": 410.0,
+        "pixels_above_600": 0,
+        "file_id": "b06c7e08b65cc05d0e9b1620ae28d631",
+        "md5": "87f9d723e19fdf21913388b8cda434fd"
+      }
+    ]
+  },
+  {
+    "roi": 12,
+    "frames_in_full_inventory": 132,
+    "endpoints": [
+      {
+        "original_name": "00073.tif",
+        "max": 424,
+        "q999": 410.0,
+        "pixels_above_600": 0,
+        "file_id": "d05d83a36658c5f5882de557db4e63e2",
+        "md5": "182ff2871253cfefd8882d2a86899df4"
+      },
+      {
+        "original_name": "05117.tif",
+        "max": 423,
+        "q999": 410.0,
+        "pixels_above_600": 0,
+        "file_id": "8067c952abe76035e6222afb4d84be5d",
+        "md5": "c8099d579b3c7ec50b73bb2fc8eeed77"
+      }
+    ]
+  },
+  {
+    "roi": 13,
+    "frames_in_full_inventory": 132,
+    "endpoints": [
+      {
+        "original_name": "00079.tif",
+        "max": 422,
+        "q999": 410.0,
+        "pixels_above_600": 0,
+        "file_id": "783789775a111f26ed88c8bc0b05c84e",
+        "md5": "b758a394969c8d8b1d8a3ec9bee11755"
+      },
+      {
+        "original_name": "05123.tif",
+        "max": 422,
+        "q999": 410.0,
+        "pixels_above_600": 0,
+        "file_id": "add0f19f2afd274e19d79a89e609e48e",
+        "md5": "0229465e7a0ea4baedbbdf05520cb9c5"
+      }
+    ]
+  },
+  {
+    "roi": 14,
+    "frames_in_full_inventory": 132,
+    "endpoints": [
+      {
+        "original_name": "00085.tif",
+        "max": 419,
+        "q999": 409.0,
+        "pixels_above_600": 0,
+        "file_id": "aafa4083ba918902304a093221967057",
+        "md5": "4849c345171de15d408c889197062b08"
+      },
+      {
+        "original_name": "05129.tif",
+        "max": 422,
+        "q999": 412.0,
+        "pixels_above_600": 0,
+        "file_id": "fee0320f9e763f8529fe350ae63d27c2",
+        "md5": "a7c21373eda82ef87dce58bd7c0d93dd"
+      }
+    ]
+  },
+  {
+    "roi": 15,
+    "frames_in_full_inventory": 132,
+    "endpoints": [
+      {
+        "original_name": "00091.tif",
+        "max": 426,
+        "q999": 410.0,
+        "pixels_above_600": 0,
+        "file_id": "058536d016257540933b5733423e027b",
+        "md5": "4ffd415371616c9646b4315401ca9df0"
+      },
+      {
+        "original_name": "05135.tif",
+        "max": 422,
+        "q999": 410.0,
+        "pixels_above_600": 0,
+        "file_id": "d3362ed5d22e9c1339722412f7d1eac1",
+        "md5": "e1ae47173e1e03ad35ed6810f36c4c5b"
+      }
+    ]
+  },
+  {
+    "roi": 16,
+    "frames_in_full_inventory": 132,
+    "endpoints": [
+      {
+        "original_name": "00097.tif",
+        "max": 424,
+        "q999": 409.4649999999965,
+        "pixels_above_600": 0,
+        "file_id": "5fbeb04ac75d69515da8ae06ce33ef40",
+        "md5": "e7de18a3a2c8ab0a1448355964cd7577"
+      },
+      {
+        "original_name": "05141.tif",
+        "max": 416,
+        "q999": 411.0,
+        "pixels_above_600": 0,
+        "file_id": "dbe7a215ac907b7383d65f871d27d41c",
+        "md5": "fcc93925bc36a2c88ab655489099b9cd"
+      }
+    ]
+  },
+  {
+    "roi": 17,
+    "frames_in_full_inventory": 132,
+    "endpoints": [
+      {
+        "original_name": "00103.tif",
+        "max": 418,
+        "q999": 409.0,
+        "pixels_above_600": 0,
+        "file_id": "2444c501941806cd2f7a4f96016a8d72",
+        "md5": "7ec1f9e56566e850939c14ee1fa62227"
+      },
+      {
+        "original_name": "05147.tif",
+        "max": 435,
+        "q999": 427.0,
+        "pixels_above_600": 0,
+        "file_id": "1e683e6feb0ab68412bf4e7b36de99e0",
+        "md5": "e545c3cfcbdb55411860428762483b4f"
+      }
+    ]
+  },
+  {
+    "roi": 18,
+    "frames_in_full_inventory": 132,
+    "endpoints": [
+      {
+        "original_name": "00109.tif",
+        "max": 421,
+        "q999": 410.0,
+        "pixels_above_600": 0,
+        "file_id": "48f7b5956ef2f97a55db06d77fc4ab36",
+        "md5": "21916aae214436fcba337624f11e0dc1"
+      },
+      {
+        "original_name": "05153.tif",
+        "max": 422,
+        "q999": 413.0,
+        "pixels_above_600": 0,
+        "file_id": "f94d0227bde143d10802e6d4a4ca033b",
+        "md5": "d2bbb210b1520d9a5edc4c89368ac30e"
+      }
+    ]
+  },
+  {
+    "roi": 19,
+    "frames_in_full_inventory": 132,
+    "endpoints": [
+      {
+        "original_name": "00115.tif",
+        "max": 419,
+        "q999": 409.0,
+        "pixels_above_600": 0,
+        "file_id": "2c8a2866257d4e7e271e67966320040e",
+        "md5": "87b990ef7e881c6b29d37326e3f5e358"
+      },
+      {
+        "original_name": "05159.tif",
+        "max": 429,
+        "q999": 412.0,
+        "pixels_above_600": 0,
+        "file_id": "6dd89cf3c3f6b17d65efab12bd5ae4a8",
+        "md5": "eac3caf8c75a12808bfaa63319bcb7e8"
+      }
+    ]
+  },
+  {
+    "roi": 20,
+    "frames_in_full_inventory": 132,
+    "endpoints": [
+      {
+        "original_name": "00121.tif",
+        "max": 426,
+        "q999": 415.0,
+        "pixels_above_600": 0,
+        "file_id": "18c7b6708142562c63fd1c4b038ca5e4",
+        "md5": "0a942f8d7f243f37f394f486411a064b"
+      },
+      {
+        "original_name": "05165.tif",
+        "max": 418,
+        "q999": 410.0,
+        "pixels_above_600": 0,
+        "file_id": "59ca4f79e3b99a4e411c1075d4e6d46a",
+        "md5": "5bd108a56c24e50769ec5c68dde4a09d"
+      }
+    ]
+  },
+  {
+    "roi": 21,
+    "frames_in_full_inventory": 132,
+    "endpoints": [
+      {
+        "original_name": "00127.tif",
+        "max": 420,
+        "q999": 410.0,
+        "pixels_above_600": 0,
+        "file_id": "7e4c870403877710a48105e75ea18290",
+        "md5": "aff23eeb18a10333b71fcbd91a0b7ec3"
+      },
+      {
+        "original_name": "05171.tif",
+        "max": 423,
+        "q999": 411.0,
+        "pixels_above_600": 0,
+        "file_id": "677bb169a0852144b0729686d3b7b0de",
+        "md5": "d3025b979313fac0cc672faae24c6379"
+      }
+    ]
+  },
+  {
+    "roi": 22,
+    "frames_in_full_inventory": 132,
+    "endpoints": [
+      {
+        "original_name": "00133.tif",
+        "max": 421,
+        "q999": 410.0,
+        "pixels_above_600": 0,
+        "file_id": "81b883582d6a9d3af8b1b7380368f5d9",
+        "md5": "ec454f561c7ea14b40e46938aa949750"
+      },
+      {
+        "original_name": "05177.tif",
+        "max": 420,
+        "q999": 410.0,
+        "pixels_above_600": 0,
+        "file_id": "2308dd35af7eaf54db33cd612b140a49",
+        "md5": "8380ddf54a3208c16400f38404560611"
+      }
+    ]
+  },
+  {
+    "roi": 23,
+    "frames_in_full_inventory": 132,
+    "endpoints": [
+      {
+        "original_name": "00139.tif",
+        "max": 420,
+        "q999": 409.0,
+        "pixels_above_600": 0,
+        "file_id": "bb2d6d9aed9ebcb8d9c27b24805edbda",
+        "md5": "74722e23a04abea7f6c0eb97e6953548"
+      },
+      {
+        "original_name": "05183.tif",
+        "max": 449,
+        "q999": 427.0,
+        "pixels_above_600": 0,
+        "file_id": "3390a555faee3161b9c865e812d3ebfa",
+        "md5": "cf3a74df305bc64f45f1430685892da4"
+      }
+    ]
+  },
+  {
+    "roi": 24,
+    "frames_in_full_inventory": 132,
+    "endpoints": [
+      {
+        "original_name": "00145.tif",
+        "max": 420,
+        "q999": 409.0,
+        "pixels_above_600": 0,
+        "file_id": "6fcd026b5069bb005dd14136c0b33aed",
+        "md5": "47d0b68db8605e3815f45b2ad447bcc5"
+      },
+      {
+        "original_name": "05189.tif",
+        "max": 422,
+        "q999": 415.0,
+        "pixels_above_600": 0,
+        "file_id": "be9777e5ce8964609f1ed1d2a8bad6b3",
+        "md5": "cb6fa2d174636ae0e56f35819e82a2c6"
+      }
+    ]
+  },
+  {
+    "roi": 25,
+    "frames_in_full_inventory": 132,
+    "endpoints": [
+      {
+        "original_name": "00151.tif",
+        "max": 425,
+        "q999": 410.0,
+        "pixels_above_600": 0,
+        "file_id": "1971e2d522868d0976883dc19138104d",
+        "md5": "c0196c3edfcf8bc75ee63d90281da327"
+      },
+      {
+        "original_name": "05195.tif",
+        "max": 442,
+        "q999": 430.0,
+        "pixels_above_600": 0,
+        "file_id": "8d2c0aa2fdd6fbacc0c529c79a14616a",
+        "md5": "2dd00552d9d0c37365e3faca2e257b92"
+      }
+    ]
+  },
+  {
+    "roi": 26,
+    "frames_in_full_inventory": 132,
+    "endpoints": [
+      {
+        "original_name": "00157.tif",
+        "max": 419,
+        "q999": 409.0,
+        "pixels_above_600": 0,
+        "file_id": "c68e5dbc7393099ee3235c1789414f14",
+        "md5": "d55ca3570e5908522058e54daf23ae39"
+      },
+      {
+        "original_name": "05201.tif",
+        "max": 421,
+        "q999": 410.4649999999965,
+        "pixels_above_600": 0,
+        "file_id": "0a19fac3909b3b45e57e05ce473e62db",
+        "md5": "bb253dd6450c1b380926995a09b51901"
+      }
+    ]
+  },
+  {
+    "roi": 27,
+    "frames_in_full_inventory": 132,
+    "endpoints": [
+      {
+        "original_name": "00163.tif",
+        "max": 421,
+        "q999": 409.0,
+        "pixels_above_600": 0,
+        "file_id": "bf5fbfc6e2fda6c21a668c9b9bd3c0a4",
+        "md5": "72c83df35f0cc71e6859115873694a8b"
+      },
+      {
+        "original_name": "05207.tif",
+        "max": 436,
+        "q999": 426.0,
+        "pixels_above_600": 0,
+        "file_id": "85e701c7ee46ccad1326110e77f455e2",
+        "md5": "fe9c3b148e93e5efab23feae6b57e2c2"
+      }
+    ]
+  },
+  {
+    "roi": 28,
+    "frames_in_full_inventory": 132,
+    "endpoints": [
+      {
+        "original_name": "00169.tif",
+        "max": 420,
+        "q999": 410.0,
+        "pixels_above_600": 0,
+        "file_id": "65378466f2a4e65dcd0616963c784f87",
+        "md5": "ecfedc7f1e6844973ec0a573b8d1b61d"
+      },
+      {
+        "original_name": "05213.tif",
+        "max": 478,
+        "q999": 465.4649999999965,
+        "pixels_above_600": 0,
+        "file_id": "5607dfbead5fe62ee580387208435553",
+        "md5": "9f35e78497e1639d6c95af7472d77092"
+      }
+    ]
+  },
+  {
+    "roi": 29,
+    "frames_in_full_inventory": 132,
+    "endpoints": [
+      {
+        "original_name": "00175.tif",
+        "max": 423,
+        "q999": 410.0,
+        "pixels_above_600": 0,
+        "file_id": "ca1681da332a06903bdb7d29d6cbf988",
+        "md5": "8ecbdfa46ae932cfb713565111d17de2"
+      },
+      {
+        "original_name": "05219.tif",
+        "max": 436,
+        "q999": 423.0,
+        "pixels_above_600": 0,
+        "file_id": "fd64a01897537d23344a28fdfadd4f06",
+        "md5": "715684eefa4c1a23cac1bdc9f54351bb"
+      }
+    ]
+  },
+  {
+    "roi": 30,
+    "frames_in_full_inventory": 132,
+    "endpoints": [
+      {
+        "original_name": "00181.tif",
+        "max": 418,
+        "q999": 410.0,
+        "pixels_above_600": 0,
+        "file_id": "c27fb92d8346d8595061167822204d62",
+        "md5": "4c89c09983ca95549ecb01b5fe45bc98"
+      },
+      {
+        "original_name": "05225.tif",
+        "max": 437,
+        "q999": 428.0,
+        "pixels_above_600": 0,
+        "file_id": "d572fd21b87a3afac8ba61efe7e1e8f4",
+        "md5": "062167f18bf042ed25ef4bb5d14b98d9"
+      }
+    ]
+  },
+  {
+    "roi": 31,
+    "frames_in_full_inventory": 132,
+    "endpoints": [
+      {
+        "original_name": "00187.tif",
+        "max": 419,
+        "q999": 409.0,
+        "pixels_above_600": 0,
+        "file_id": "1c0591c06eaf55570de2f695b611f07e",
+        "md5": "7cfef01755b455bc140658973a2fbf17"
+      },
+      {
+        "original_name": "05231.tif",
+        "max": 438,
+        "q999": 427.0,
+        "pixels_above_600": 0,
+        "file_id": "fbdc4951589eb0824e4c07110d13b5df",
+        "md5": "eedcbe37e6aac8e27e443cd75c51f1d2"
+      }
+    ]
+  },
+  {
+    "roi": 32,
+    "frames_in_full_inventory": 132,
+    "endpoints": [
+      {
+        "original_name": "00193.tif",
+        "max": 427,
+        "q999": 410.0,
+        "pixels_above_600": 0,
+        "file_id": "1aaa94d0893d410665013ce705f81752",
+        "md5": "57d25f64c8f2da552b492ba480b3865d"
+      },
+      {
+        "original_name": "05237.tif",
+        "max": 418,
+        "q999": 410.0,
+        "pixels_above_600": 0,
+        "file_id": "65c39b1aebedbd7b041931dbefa10227",
+        "md5": "e68000353cae4fd938c1d73dde2c13d2"
+      }
+    ]
+  },
+  {
+    "roi": 33,
+    "frames_in_full_inventory": 132,
+    "endpoints": [
+      {
+        "original_name": "00199.tif",
+        "max": 423,
+        "q999": 410.0,
+        "pixels_above_600": 0,
+        "file_id": "cffc3c663c24dc4e1454e321c7c3eef0",
+        "md5": "75fd657e8c15f14a97d4387595f44b45"
+      },
+      {
+        "original_name": "05243.tif",
+        "max": 426,
+        "q999": 412.0,
+        "pixels_above_600": 0,
+        "file_id": "1ee072069e4dc643d5e768268521db76",
+        "md5": "d82493caaec51dbb90485a15f5bcbd35"
+      }
+    ]
+  },
+  {
+    "roi": 34,
+    "frames_in_full_inventory": 132,
+    "endpoints": [
+      {
+        "original_name": "00205.tif",
+        "max": 418,
+        "q999": 410.0,
+        "pixels_above_600": 0,
+        "file_id": "6950ec9a24d36cce54713e5ef7ef9d3e",
+        "md5": "91501668f25fe8c08cda6666412408b7"
+      },
+      {
+        "original_name": "05249.tif",
+        "max": 420,
+        "q999": 410.0,
+        "pixels_above_600": 0,
+        "file_id": "5ab66359a6a0a8bf551af38a8a1dc7b5",
+        "md5": "bf0d7ffca9e68cff757e8c69d80149f3"
+      }
+    ]
+  },
+  {
+    "roi": 35,
+    "frames_in_full_inventory": 132,
+    "endpoints": [
+      {
+        "original_name": "00211.tif",
+        "max": 418,
+        "q999": 410.0,
+        "pixels_above_600": 0,
+        "file_id": "cf893666c5b4bfd1b97e8daf93704e2b",
+        "md5": "c8f0830f1a95e23834ccd30ebc1478a8"
+      },
+      {
+        "original_name": "05255.tif",
+        "max": 426,
+        "q999": 411.0,
+        "pixels_above_600": 0,
+        "file_id": "68a9a99f56b55512b7fd313a79157e12",
+        "md5": "2ac99425abffbb37be95286350e33fcc"
+      }
+    ]
+  },
+  {
+    "roi": 36,
+    "frames_in_full_inventory": 132,
+    "endpoints": [
+      {
+        "original_name": "00217.tif",
+        "max": 421,
+        "q999": 409.0,
+        "pixels_above_600": 0,
+        "file_id": "cce08e351b006213bf847328379cac3b",
+        "md5": "887d993a1724b061a1ed65dbf164d497"
+      },
+      {
+        "original_name": "05261.tif",
+        "max": 435,
+        "q999": 425.0,
+        "pixels_above_600": 0,
+        "file_id": "7b94d59fff9c0c37b8044372e3575fb4",
+        "md5": "bde00d85a428b153a2822d418f0e5a85"
+      }
+    ]
+  },
+  {
+    "roi": 37,
+    "frames_in_full_inventory": 132,
+    "endpoints": [
+      {
+        "original_name": "00223.tif",
+        "max": 418,
+        "q999": 409.0,
+        "pixels_above_600": 0,
+        "file_id": "74c21b5f6515b9edd55744f3ca83a7b1",
+        "md5": "b5cfbf9c0c71688623ed5d236d33f332"
+      },
+      {
+        "original_name": "05267.tif",
+        "max": 418,
+        "q999": 410.0,
+        "pixels_above_600": 0,
+        "file_id": "0728120c9ac4c7c9fb956593cd2a158b",
+        "md5": "d06282943c761a349edb0f4bc0a365e4"
+      }
+    ]
+  },
+  {
+    "roi": 38,
+    "frames_in_full_inventory": 132,
+    "endpoints": [
+      {
+        "original_name": "00229.tif",
+        "max": 420,
+        "q999": 410.0,
+        "pixels_above_600": 0,
+        "file_id": "68da95661c07906bfb2f31d477499484",
+        "md5": "cf55e8ec8433e9c140d90342c5cdcfd6"
+      },
+      {
+        "original_name": "05273.tif",
+        "max": 419,
+        "q999": 410.0,
+        "pixels_above_600": 0,
+        "file_id": "fe33d5b4ef82fcc4eed162956820c2db",
+        "md5": "ff52c61359c02145895a2fcc082bc797"
+      }
+    ]
+  },
+  {
+    "roi": 39,
+    "frames_in_full_inventory": 132,
+    "endpoints": [
+      {
+        "original_name": "00235.tif",
+        "max": 417,
+        "q999": 409.0,
+        "pixels_above_600": 0,
+        "file_id": "125e9b5781dc30fd51c74cce669524e3",
+        "md5": "6e478212d623da10a91505a01d247f9b"
+      },
+      {
+        "original_name": "05279.tif",
+        "max": 421,
+        "q999": 411.0,
+        "pixels_above_600": 0,
+        "file_id": "6bb9dfa6afb112398528b21ecb39b81f",
+        "md5": "5b4cb59459997a7fe0795969fa6f3307"
+      }
+    ]
+  }
+]

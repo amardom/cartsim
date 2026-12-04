@@ -1,0 +1,166 @@
+{
+  "schema": "cd19_image_handoff_example_v1",
+  "synthetic_example": true,
+  "usable_for_model_fitting": false,
+  "purpose": "Illustrate requested observations, not simulated or experimental evidence.",
+  "acquisition": {
+    "acquisition_id": "DEMO_WELL_01",
+    "biological_replicate_id": "DEMO_REPLICATE_01",
+    "batch_id": "DEMO_BATCH_01",
+    "target_system": "Fictional CD19-positive ALL coculture",
+    "car_construct": "unknown",
+    "effector_donor_id": "unknown",
+    "target_source_id": "unknown",
+    "treatment_condition": "CAR-T coculture",
+    "effector_target_ratio_initial": null,
+    "volume_um3": null,
+    "temperature_c": null,
+    "coordinate_system": "registered XYZ in micrometers; origin at image volume corner",
+    "timestamps_min": [
+      0,
+      3,
+      6,
+      9,
+      12,
+      15,
+      18
+    ],
+    "missing_frame_ids": [
+      3
+    ],
+    "voxel_spacing_um": [
+      1,
+      1,
+      1
+    ],
+    "full_volume_coverage": false,
+    "channel_provenance": "Not supplied in this fictional example",
+    "registration_method": "Not supplied",
+    "source_files": []
+  },
+  "objects": [
+    {
+      "object_id": "E01",
+      "role": "effector",
+      "identity_basis": "Fictional effector-specific label",
+      "first_frame_id": 0,
+      "last_frame_id": 6,
+      "identity_review": "illustrative_only"
+    },
+    {
+      "object_id": "T01",
+      "role": "target",
+      "identity_basis": "Fictional independent target-specific label",
+      "first_frame_id": 0,
+      "last_frame_id": 6,
+      "identity_review": "illustrative_only"
+    },
+    {
+      "object_id": "T02",
+      "role": "target",
+      "identity_basis": "Fictional independent target-specific label",
+      "first_frame_id": 0,
+      "last_frame_id": 4,
+      "identity_review": "illustrative_only"
+    },
+    {
+      "object_id": "T03",
+      "role": "target",
+      "identity_basis": "Fictional independent target-specific label",
+      "first_frame_id": 0,
+      "last_frame_id": 6,
+      "identity_review": "illustrative_only"
+    }
+  ],
+  "contact_observations": [
+    {
+      "contact_id": "C01",
+      "effector_id": "E01",
+      "target_id": "T01",
+      "definition": "Illustrative surface distance <= 1 um; proximity does not prove synapse",
+      "start_interval_min": [
+        3,
+        6
+      ],
+      "end_interval_min": [
+        12,
+        15
+      ],
+      "observation_gap_intervals_min": [
+        [
+          6,
+          12
+        ]
+      ],
+      "continuous_contact_through_gap": "unknown",
+      "spatial_uncertainty_um": 1,
+      "review_status": "illustrative_only"
+    }
+  ],
+  "marker_observations": [
+    {
+      "target_id": "T01",
+      "marker": "Fictional membrane-impermeant death dye",
+      "last_negative_min": 12,
+      "first_positive_min": 15,
+      "onset_interval_min": [
+        12,
+        15
+      ],
+      "biological_killing_time_min": null,
+      "causal_effector_id": null,
+      "interpretation": "Interval-censored marker onset; causal killing and marker delay unresolved",
+      "review_status": "illustrative_only"
+    },
+    {
+      "target_id": "T02",
+      "marker": "Fictional membrane-impermeant death dye",
+      "last_negative_min": 12,
+      "first_positive_min": null,
+      "onset_interval_min": null,
+      "biological_killing_time_min": null,
+      "causal_effector_id": null,
+      "interpretation": "Track lost at field boundary after 12 min; subsequent marker status unknown",
+      "review_status": "illustrative_only"
+    },
+    {
+      "target_id": "T03",
+      "marker": "Fictional membrane-impermeant death dye",
+      "last_negative_min": 18,
+      "first_positive_min": null,
+      "onset_interval_min": null,
+      "biological_killing_time_min": null,
+      "causal_effector_id": null,
+      "interpretation": "Marker-negative through observation end; right-censored at 18 min",
+      "review_status": "illustrative_only"
+    }
+  ],
+  "censoring": [
+    {
+      "object_id": "T01",
+      "time_min": 18,
+      "reason": "acquisition_end",
+      "outcome": "marker_onset_observed"
+    },
+    {
+      "object_id": "T02",
+      "time_min": 12,
+      "reason": "field_exit_or_tracking_loss",
+      "outcome": "unknown_after_last_observation"
+    },
+    {
+      "object_id": "T03",
+      "time_min": 18,
+      "reason": "acquisition_end",
+      "outcome": "no_marker_onset_observed"
+    }
+  ],
+  "required_supporting_artifacts": {
+    "registered_multichannel_3d_images": "not_supplied",
+    "per_frame_object_masks_and_identity_links": "not_supplied",
+    "channel_construction_and_marker_validation": "not_supplied",
+    "annotation_review_and_disagreements": "not_supplied",
+    "source_checksums_and_processing_versions": "not_supplied"
+  },
+  "inference_limit": "Not compatible with the current exact-event likelihood. No midpoint conversion, zero-filled gaps, inferred recognition q, or causal killing assignment."
+}

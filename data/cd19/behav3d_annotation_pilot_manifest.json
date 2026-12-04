@@ -1,0 +1,55 @@
+{
+  "status": "technical_pilot_reviewed_not_biological_validation",
+  "acquisition": "BEHAV3D CART-ALL Exp28",
+  "time_indices": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "duration_min": 14.235833333333334,
+  "roi_zyx": [
+    [
+      0,
+      30
+    ],
+    [
+      0,
+      256
+    ],
+    [
+      0,
+      256
+    ]
+  ],
+  "objects": 3,
+  "annotation_rows": 18,
+  "review_scope": "Assistant inspection of XY/XZ crop projections; no expert biological ground truth or full slice-by-slice review",
+  "development_data": true,
+  "heldout_data": false,
+  "baseline_C0_detection_frames": [
+    0,
+    4,
+    5
+  ],
+  "revised_C0_detection_frames": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "ambiguous_object": "C2_C",
+  "confirmed_contact_events": 0,
+  "confirmed_death_events": 0,
+  "warning": "Zero annotated events is not evidence that no biological events occurred.",
+  "source_sha256": {
+    "consecutive_roi_t0_t5.npz": "419630cf7304e82bf967143edad265f9c3615d237b201d21bd87097468823cc3",
+    "scene_shallow_metadata.json": "f4fdca653c99f59acc15588f2d3fb34867561bf3360e6fa42a591bab2b335a98",
+    "candidate_tracks.csv": "715c9ba70a72e7f6129fcb453ed0a2794b12bbcddf340d0440943f5c26adb9dc",
+    "behav3d_annotation_pilot.csv": "0458ce55be184520ecf60f7afe0bb62b8ae42e2e5fb649e463ff04435df900d9"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "status": "embedded_processing_labels_not_independent_ground_truth",
+  "objects": [
+    {
+      "object_path": "Scene8/MegaSurfaces0",
+      "object_name": "CD4Tcell",
+      "source_channel": 0,
+      "tracking": "true"
+    },
+    {
+      "object_path": "Scene8/MegaSurfaces1",
+      "object_name": "CD8Tcell",
+      "source_channel": 1,
+      "tracking": "true"
+    },
+    {
+      "object_path": "Scene8/MegaSurfaces2",
+      "object_name": "Leukemia",
+      "source_channel": 6,
+      "tracking": "false"
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+target_id,source_id,recognition,cd19_value,cd19_unit
+0,synthetic_A,0,,
+1,synthetic_B,0.1,,
+2,synthetic_C,0.25,,
+3,synthetic_D,0.5,,
+4,synthetic_E,1,,
+5,synthetic_F,1,,

@@ -1,0 +1,124 @@
+{
+  "checked_date": "2026-10-28",
+  "question": "Time from target death to restored local traversability in CLDN18.2-positive gastric microtumors",
+  "review_type": "targeted primary-source and repository metadata audit, not systematic/exhaustive",
+  "images_downloaded": false,
+  "images_opened": false,
+  "decision": "No reviewed candidate confirmed to cover contact, death, retained structure, aggregate passage and antigen context together",
+  "metadata_artifacts": [
+    {
+      "filename": "behav3d_zenodo.json",
+      "bytes": 9906,
+      "sha256": "fbd59f3fbfb82b042295bbddbc85ef439eb1e6477263fb4c651c0d25afe747c6"
+    },
+    {
+      "filename": "behav3d_bioimage.json",
+      "bytes": 15840,
+      "sha256": "3cf668c62a5205cbe524274ba1548b8f263ccc2ca51a2dda08d372ae61808d99"
+    },
+    {
+      "filename": "behav3d_readme.md",
+      "bytes": 1685,
+      "sha256": "e9f1f1ca9988679b09ea4ff47975d40f1b59961ce1d013508a3deed73bbadaa0"
+    },
+    {
+      "filename": "sciencedb_landing.html",
+      "bytes": 795380,
+      "sha256": "6aeba32539054bcdd2fe316002511290dbcbd3a92e7c73b74711fdd0ca74c2de"
+    },
+    {
+      "filename": "sciencedb_jsonld_0.json",
+      "bytes": 4230,
+      "sha256": "caef83c420b009f90564e93ec096957c4405492b7bf507e28aa994376c3a401b"
+    }
+  ],
+  "candidates": [
+    {
+      "id": "behav3d_examples",
+      "article": "https://doi.org/10.1038/s41587-022-01397-w",
+      "repository": "https://zenodo.org/records/8328441",
+      "dataset_doi": "10.5061/dryad.3n5tb2rp6",
+      "access": "Public file list and README/API downloaded; large image files not opened",
+      "license_declared_by_zenodo": {
+        "id": "cc-zero"
+      },
+      "files": [
+        {
+          "name": "LSM880_example_dataset_TEG_BC_organoids_2019_06_26.ims",
+          "bytes": 15124774705,
+          "advertised_checksum": "md5:e24b03a9aed6fbc836db9d135fedc9dc",
+          "checksum_verified": false
+        },
+        {
+          "name": "README.md",
+          "bytes": 1685,
+          "advertised_checksum": "md5:e135801643de8866fd303505a3a483ae",
+          "checksum_verified": true
+        },
+        {
+          "name": "LSM880_example_dataset_CART_ALL_Exp28.ims",
+          "bytes": 24283034599,
+          "advertised_checksum": "md5:18e88629e10a27792c5dd5a020e6d4cd",
+          "checksum_verified": false
+        }
+      ],
+      "planned_role": "Technical 3D tracking/death extraction test; breast TEG/organoid and CD19/ALL contexts distinct",
+      "missing": [
+        "Gastric CLDN18.2 match",
+        "Confirmed retained physical debris/whole-cell occupancy",
+        "Confirmed passage-after-death endpoint"
+      ]
+    },
+    {
+      "id": "behav3d_raw",
+      "repository": "https://www.ebi.ac.uk/biostudies/bioimages/studies/S-BIAD448",
+      "access": "Study JSON downloaded, identifies TEG/organoid behavioral-map raw data; file payloads not opened",
+      "license": "Not established in inspected study JSON",
+      "metadata_warning": "Study JSON E:T 1:3 versus paper method 1:30 for relevant assay; verify per acquisition",
+      "analysis_warning": "Published processing excludes debris; do not infer clearance from retained processed objects alone"
+    },
+    {
+      "id": "cd19_light_sheet",
+      "article": "https://doi.org/10.1038/s41597-026-06829-9",
+      "repository": "https://doi.org/10.57760/sciencedb.19235",
+      "access": "Landing HTML/JSON-LD downloaded; no per-file data inventory in inspected JSON-LD",
+      "repository_declared_access": "PUBLIC",
+      "repository_declared_license": "https://creativecommons.org/licenses/by/4.0/",
+      "repository_declared_bytes": 21499776368379,
+      "planned_role": "Potential CD19/Nalm6 contact-to-death and target morphology method test",
+      "limitations": [
+        "Cell-pair microchambers, not dense gastric aggregate",
+        "Nonuniform sampling: short bursts plus long recovery intervals",
+        "Actual channels/masks/timestamps need volume inspection"
+      ]
+    },
+    {
+      "id": "ctl_spheroids",
+      "article": "https://doi.org/10.1038/s41467-022-30575-2",
+      "repository": "https://github.com/BaroudLab/CTL_tracking_in_droplets",
+      "access": "Article source-data statement and public code inspected; complete raw volumetric deposit not confirmed",
+      "planned_role": "Contact/fragmentation event methodology",
+      "limitation": "OT-I/B16-OVA focal observations do not calibrate CLDN18.2 3D access"
+    },
+    {
+      "id": "gastric_organoids",
+      "article": "https://doi.org/10.3877/cma.j.issn.1674-0793.2025.02.003",
+      "access": "Primary article page inspected; raw 3D temporal repository not identified",
+      "planned_role": "Biology-specific collaboration lead; not yet importable public image dataset"
+    },
+    {
+      "id": "her2_oct",
+      "article": "https://doi.org/10.7150/thno.118722",
+      "access": "Primary article states supporting data available from corresponding author upon request",
+      "planned_role": "Aggregate structural-imaging reference, not verified public raw image import",
+      "limitation": "HER2/BT474 context and coarse structural time points do not establish local death-to-passage timing"
+    },
+    {
+      "id": "gsu_signal",
+      "article": "https://doi.org/10.1038/s41467-025-61858-z",
+      "access": "Previously audited public source workbook",
+      "planned_role": "Exploratory reporter model only",
+      "limitation": "No calibrated physical post-death opening trajectory"
+    }
+  ]
+}

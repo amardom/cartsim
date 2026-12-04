@@ -1,0 +1,16 @@
+{
+  "article_doi": "10.1038/s41467-024-51039-9",
+  "source_file": "wang_source.xlsx",
+  "sha256": "6cdff04936c5dbf1acce3f3c5a0d88025115855d51cb4fcb5d2ab6450954853b",
+  "sheet": "Figure 5g",
+  "group_cells": "B4:N4",
+  "total_cells": "B6:N6",
+  "kill_cells": "B7:N7",
+  "reported_rate_cells": "B8:N8",
+  "status": "Descriptive transcription and arithmetic audit only; biological cohort mapping unverified",
+  "mismatch_groups": [
+    "7",
+    "8",
+    "9"
+  ]
+}

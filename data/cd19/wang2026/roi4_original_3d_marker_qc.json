@@ -1,0 +1,59 @@
+{
+  "method": "Reimplementation of source Gaussian/threshold/closing/component screen; not the complete instance/contact pipeline and not an independently validated death classifier",
+  "rows": [
+    {
+      "volume": "00025",
+      "scope": "Technical 3D marker QC; no cell fate annotation",
+      "source_threshold": 398,
+      "source_smoothing_sigma_voxels": 3,
+      "large_marker_components": 0,
+      "marker_voxels": 0,
+      "nuclear_signal": {
+        "1": {
+          "voxels": 20984,
+          "mean": 390.64268013724745,
+          "median": 391.0,
+          "max": 406,
+          "source_marker_overlap_voxels": 0
+        },
+        "2": {
+          "voxels": 17189,
+          "mean": 390.86974227703763,
+          "median": 391.0,
+          "max": 411,
+          "source_marker_overlap_voxels": 0
+        }
+      },
+      "projection_equality": {
+        "405": true
+      }
+    },
+    {
+      "volume": "05069",
+      "scope": "Technical 3D marker QC; no cell fate annotation",
+      "source_threshold": 398,
+      "source_smoothing_sigma_voxels": 3,
+      "large_marker_components": 3,
+      "marker_voxels": 14495,
+      "nuclear_signal": {
+        "1": {
+          "voxels": 12,
+          "mean": 392.4166666666667,
+          "median": 392.0,
+          "max": 398,
+          "source_marker_overlap_voxels": 0
+        },
+        "2": {
+          "voxels": 86,
+          "mean": 396.40697674418607,
+          "median": 397.0,
+          "max": 402,
+          "source_marker_overlap_voxels": 0
+        }
+      },
+      "projection_equality": {
+        "405": true
+      }
+    }
+  ]
+}

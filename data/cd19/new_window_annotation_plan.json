@@ -1,0 +1,80 @@
+{
+  "status": "frozen_before_new_window_pixels",
+  "development_time_indices": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "evaluation_time_indices": [
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+  ],
+  "roi_zyx": [
+    [
+      0,
+      30
+    ],
+    [
+      0,
+      256
+    ],
+    [
+      0,
+      256
+    ]
+  ],
+  "channels": [
+    0,
+    2
+  ],
+  "seed_positions": [
+    {
+      "track_id": "C0_A",
+      "channel": 0,
+      "last_position_zyx": [
+        13.26330532212885,
+        160.9439775910364,
+        154.42857142857142
+      ]
+    },
+    {
+      "track_id": "C2_B",
+      "channel": 2,
+      "last_position_zyx": [
+        14.202090592334494,
+        31.912891986062718,
+        157.73867595818814
+      ]
+    },
+    {
+      "track_id": "C2_C",
+      "channel": 2,
+      "last_position_zyx": [
+        11.843137254901961,
+        57.40196078431372,
+        38.333333333333336
+      ]
+    }
+  ],
+  "detector": {
+    "gaussian_sigma": 1,
+    "threshold_by_channel": {
+      "0": 2000,
+      "2": 5000
+    },
+    "min_voxels": 30,
+    "max_voxels": 3000,
+    "max_step_voxels": 12,
+    "ambiguity_margin_voxels": 3
+  },
+  "rule": "Continue from last development centroid; flag missed detections; do not accept post-gap identity as continuous without review.",
+  "comparison": "Imaris CD4Tcell tracks for channel 0 only; processing reference, not ground truth",
+  "primary_output": "Detection/association review on this small convenience sample; no population accuracy estimate"
+}

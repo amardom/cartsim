@@ -1,0 +1,75 @@
+{
+  "repository": "https://github.com/feilab-hust/CAR-T-analysis",
+  "head_at_audit": "203b1f5f50faa1bd447678eef4cfcec4e94e8dec",
+  "local_snapshot_files": [
+    {
+      "file": "configure.m",
+      "sha256": "b461929df87711472a29a636c82837bb2844bc9c138cb4f503b724e506514190",
+      "candidate_paths": [
+        "main/configure.m"
+      ],
+      "verified_commit_matches": [
+        {
+          "path": "main/configure.m",
+          "url": "https://raw.githubusercontent.com/feilab-hust/CAR-T-analysis/203b1f5f50faa1bd447678eef4cfcec4e94e8dec/main/configure.m"
+        }
+      ]
+    },
+    {
+      "file": "step3_roi.m",
+      "sha256": "7ef474a724e1410b3f23666731305d58cbb714c2df1ed7d25d7a4b93ba90fd6d",
+      "candidate_paths": [
+        "main/reconstruction/step3_roi.m"
+      ],
+      "verified_commit_matches": []
+    },
+    {
+      "file": "step4_reconstruct.m",
+      "sha256": "3aec02a0c9d4cdaaabbd8f0842d5322408182d7df0eca019c3cb43088891d714",
+      "candidate_paths": [
+        "main/reconstruction/step4_reconstruct.m"
+      ],
+      "verified_commit_matches": []
+    },
+    {
+      "file": "step2_instance_seg.m",
+      "sha256": "944dae60f49d56c50617ccd09798cd94c9d136cebdd5230766c3b582e1fd0cd1",
+      "candidate_paths": [
+        "main/analysis/step2_instance_seg.m"
+      ],
+      "verified_commit_matches": [
+        {
+          "path": "main/analysis/step2_instance_seg.m",
+          "url": "https://raw.githubusercontent.com/feilab-hust/CAR-T-analysis/203b1f5f50faa1bd447678eef4cfcec4e94e8dec/main/analysis/step2_instance_seg.m"
+        }
+      ]
+    },
+    {
+      "file": "step3_analysis.m",
+      "sha256": "e056630e87f032083ed037b46a50a3e01eecc573be078e3f377b10f8b3b03a14",
+      "candidate_paths": [
+        "main/analysis/step3_analysis.m"
+      ],
+      "verified_commit_matches": [
+        {
+          "path": "main/analysis/step3_analysis.m",
+          "url": "https://raw.githubusercontent.com/feilab-hust/CAR-T-analysis/203b1f5f50faa1bd447678eef4cfcec4e94e8dec/main/analysis/step3_analysis.m"
+        }
+      ]
+    },
+    {
+      "file": "dcimg_reader.m",
+      "sha256": "7ee6413c188cbd5924cf0e734b904a056b5a32dd0f208fa4e0d604f7f76e005e",
+      "candidate_paths": [],
+      "verified_commit_matches": []
+    }
+  ],
+  "note": "Only files with nonempty verified_commit_matches are byte-matched to this commit; extracted GUI functions require the app archive provenance.",
+  "reconstruction_app_verified_commit_matches": [
+    {
+      "path": "reconsitution_app_eng.mlapp",
+      "url": "https://raw.githubusercontent.com/feilab-hust/CAR-T-analysis/203b1f5f50faa1bd447678eef4cfcec4e94e8dec/reconsitution_app_eng.mlapp",
+      "sha256": "2b09df425d33ed96a93499903d959b01121cdb4645bfcd03ced01d7122e69231"
+    }
+  ]
+}

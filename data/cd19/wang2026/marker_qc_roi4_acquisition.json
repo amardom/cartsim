@@ -1,0 +1,33 @@
+{
+  "selection": "Exploratory technical follow-up of first/last 405 projection quantile change; not an unbiased biological cohort",
+  "files": [
+    {
+      "id": "49ab79a673179a466d3a763fc253722b",
+      "fileName": "00025.h5",
+      "size": 68420728,
+      "md5": "4162dd02d89e95834217432da6acbfe5",
+      "sha256": "fb3e41e73990e95fd670b4f9ee6eeda2ea1a6b843900e398da3b2f9935f7f0d3"
+    },
+    {
+      "id": "9b832f509e3badf38905a3bc7043fadc",
+      "fileName": "00025_predictions.h5",
+      "size": 94226,
+      "md5": "f82a80ad07f170986493778ed67ed0c3",
+      "sha256": "32d32657a851cddfddc6a7d51e7ac472737dc806c25d336fed1e17ae6a01456c"
+    },
+    {
+      "id": "cbe19d26814ea6d057d296cca9e2f3c6",
+      "fileName": "05069.h5",
+      "size": 68420728,
+      "md5": "deeba5a918f7de50fac99db618829284",
+      "sha256": "1f8e7d53d05aaed22534507f3ba10976c50961e97f0576d6a81ecdcf498fb827"
+    },
+    {
+      "id": "596773274438591ee62e0bebe0485e68",
+      "fileName": "05069_predictions.h5",
+      "size": 46440,
+      "md5": "8af465d6eddafa9ee105765b24134a9e",
+      "sha256": "8bb85aa5b820ced771c65ae5689a1c395631c465359a0b9ec37c1bfcc13047c6"
+    }
+  ]
+}

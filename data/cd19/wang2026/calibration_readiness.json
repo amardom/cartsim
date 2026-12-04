@@ -1,0 +1,58 @@
+{
+  "audit_date": "2026-10-31",
+  "status": "bounded_public_acquisition_complete_biological_event_table_not_ready",
+  "calibration_ready": false,
+  "biological_parameters_fitted": [],
+  "linked_reviewed_target_death_events": 0,
+  "acquired": {
+    "pilot_xy_and_predictions": {
+      "expected_files": 528,
+      "verified_files": 528,
+      "missing_files": 0,
+      "downloaded_this_run": 0,
+      "calibration_ready": false,
+      "status": "complete"
+    },
+    "pilot_volume_ids": 132,
+    "donor_label": "hd10 (technical development, not held-out validation)",
+    "endpoint_survey_rois": 40,
+    "endpoint_survey_images": 80,
+    "original_intensity_volumes_roi9": 4,
+    "original_intensity_volumes_roi4": 2,
+    "K_camera_burst_endpoint_records": 88,
+    "original_TIFF_planes_indexed": 633600
+  },
+  "observed_timing": {
+    "pilot_horizon_s": 17443.89335,
+    "pilot_horizon_h": 4.845525930555555,
+    "sum_burst_envelopes_s": 323.5890499999943,
+    "envelope_fraction": 0.018550276793568812,
+    "minimum_gap_s": 586.6163800000013,
+    "maximum_gap_s": 1785.4457500000026,
+    "warning": "Envelope includes the sixth tubulin volume and small inter-volume dead time; not continuous target-membrane observation or measured contact exposure."
+  },
+  "data_quality_findings": [
+    "Sixth long-wavelength volume is tubulin, not target membrane",
+    "XY transpose verified against matching raw intensities",
+    "Last four burst cycles are approximately 30 minutes apart",
+    "Exploratory bright-pixel threshold is not a death label",
+    "ROI4 final source-like marker mask occupies 14495 voxels, all semantic background; nuclear labels shrink sharply",
+    "Published Figure 5g groups 7,8,9 have count/rate discrepancies beyond rounding",
+    "Downloaded test_config.yaml is U-Net inference configuration without voxel geometry or timestamps"
+  ],
+  "external_or_annotation_requirements": [
+    "Reconcile donor/acquisition/ROI/cell identity and published cohort denominators",
+    "Recover/confirm actual voxel geometry and camera/channel mapping",
+    "Construct and review linked contacts, target/effector marker events and censoring, preserving gaps",
+    "Define effective marker endpoint or constrain lethal-commitment/marker delay separately",
+    "Freeze donor-separated analysis and demonstrate identifiability before fitting"
+  ],
+  "verification": {
+    "google_tests_passed": 239,
+    "python_tests_passed": 296,
+    "wang_specific_python_tests_passed": 19,
+    "timing_replay": "88 endpoints exactly reproduced with network access disabled"
+  },
+  "data_repository": "https://doi.org/10.57760/sciencedb.19235",
+  "article": "https://doi.org/10.1038/s41597-026-06829-9"
+}

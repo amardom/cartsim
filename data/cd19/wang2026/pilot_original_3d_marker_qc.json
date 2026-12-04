@@ -1,0 +1,119 @@
+{
+  "method": "Reimplementation of source Gaussian/threshold/closing/component screen; not the complete instance/contact pipeline and not an independently validated death classifier",
+  "rows": [
+    {
+      "volume": "00055",
+      "scope": "Technical 3D marker QC; no cell fate annotation",
+      "source_threshold": 398,
+      "source_smoothing_sigma_voxels": 3,
+      "large_marker_components": 0,
+      "marker_voxels": 0,
+      "nuclear_signal": {
+        "1": {
+          "voxels": 3179,
+          "mean": 390.5423089021705,
+          "median": 390.0,
+          "max": 401,
+          "source_marker_overlap_voxels": 0
+        },
+        "2": {
+          "voxels": 3881,
+          "mean": 391.37387271321825,
+          "median": 391.0,
+          "max": 404,
+          "source_marker_overlap_voxels": 0
+        }
+      },
+      "projection_equality": {
+        "405": true,
+        "488": true,
+        "561": true
+      }
+    },
+    {
+      "volume": "01017",
+      "scope": "Technical 3D marker QC; no cell fate annotation",
+      "source_threshold": 398,
+      "source_smoothing_sigma_voxels": 3,
+      "large_marker_components": 1,
+      "marker_voxels": 748,
+      "nuclear_signal": {
+        "1": {
+          "voxels": 11754,
+          "mean": 389.93346945720606,
+          "median": 390.0,
+          "max": 407,
+          "source_marker_overlap_voxels": 0
+        },
+        "2": {
+          "voxels": 9369,
+          "mean": 390.3104920482442,
+          "median": 390.0,
+          "max": 405,
+          "source_marker_overlap_voxels": 0
+        }
+      },
+      "projection_equality": {
+        "405": true,
+        "488": true,
+        "561": true
+      }
+    },
+    {
+      "volume": "04379",
+      "scope": "Technical 3D marker QC; no cell fate annotation",
+      "source_threshold": 398,
+      "source_smoothing_sigma_voxels": 3,
+      "large_marker_components": 0,
+      "marker_voxels": 0,
+      "nuclear_signal": {
+        "1": {
+          "voxels": 14473,
+          "mean": 391.1658951150418,
+          "median": 391.0,
+          "max": 406,
+          "source_marker_overlap_voxels": 0
+        },
+        "2": {
+          "voxels": 16358,
+          "mean": 391.11168847047315,
+          "median": 391.0,
+          "max": 406,
+          "source_marker_overlap_voxels": 0
+        }
+      },
+      "projection_equality": {
+        "405": true,
+        "488": true
+      }
+    },
+    {
+      "volume": "05099",
+      "scope": "Technical 3D marker QC; no cell fate annotation",
+      "source_threshold": 398,
+      "source_smoothing_sigma_voxels": 3,
+      "large_marker_components": 0,
+      "marker_voxels": 0,
+      "nuclear_signal": {
+        "1": {
+          "voxels": 10189,
+          "mean": 391.4730591814702,
+          "median": 391.0,
+          "max": 405,
+          "source_marker_overlap_voxels": 0
+        },
+        "2": {
+          "voxels": 139,
+          "mean": 391.8705035971223,
+          "median": 392.0,
+          "max": 401,
+          "source_marker_overlap_voxels": 0
+        }
+      },
+      "projection_equality": {
+        "405": true,
+        "488": true
+      }
+    }
+  ]
+}

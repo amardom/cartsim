@@ -1,0 +1,15 @@
+[run]
+branch = True
+source = python
+relative_files = True
+patch = subprocess
+data_file = results/.coverage
+
+[report]
+show_missing = True
+
+[html]
+directory = results/coverage_html
+
+[json]
+output = results/python_coverage.json

@@ -1,0 +1,64 @@
+{
+  "schema": "cd19_heldout_plan_v1",
+  "status": "draft_requires_experimental_review",
+  "data_available": false,
+  "model": "well_mixed_fixed_population",
+  "question": "Can a model constrained on calibration assays predict residual target counts in a withheld effector-count condition without refitting?",
+  "primary_endpoint": "viable_target_count_at_predeclared_horizon",
+  "secondary_endpoints": [
+    "viable_count_time_series",
+    "encounter_counts_and_durations",
+    "target_class_composition_if_measurable"
+  ],
+  "candidate_holdout_axis": "initial_effector_count",
+  "illustrative_only": {
+    "initial_targets": 200,
+    "calibration_effectors": 20,
+    "candidate_validation_effectors": 40,
+    "horizon_min": 120
+  },
+  "split": {
+    "assignment_unit": "whole_well",
+    "cross_condition_same_donor_permitted": true,
+    "claim": "within-assay condition transfer only; not independent-donor generalization",
+    "calibration_well_ids": [],
+    "validation_well_ids": [],
+    "independent_donor_validation_required_for_donor_generalization": true
+  },
+  "parameters": {
+    "transfer_without_refit": [
+      "encounter_beta",
+      "effective_contact_killing_hazard",
+      "separation_rate"
+    ],
+    "validation_inputs": [
+      "initial_target_count",
+      "initial_effector_count",
+      "volume",
+      "measured_initial_population"
+    ],
+    "not_identified_separately": [
+      "absolute_effective_recognition_scale",
+      "intrinsic_killing_scale"
+    ]
+  },
+  "observation": {
+    "timestamps": "retain acquisition intervals and censoring",
+    "death": "retain last-negative/first-positive bounds and marker definition",
+    "contacts": "retain tracking loss, missed-contact uncertainty, contact definition and unresolved multiplets",
+    "antigen": "measured CD19 stays separate from effective recognition",
+    "counts": "retain absolute-count calibration and measurement uncertainty"
+  },
+  "freeze_required_before_validation": {
+    "horizon_min": null,
+    "observation_schedule_min": null,
+    "independent_replicate_definition": null,
+    "well_assignments": null,
+    "minimum_predictively_distinguishable_difference_cells": null,
+    "maximum_acceptable_primary_count_error_cells": null,
+    "uncertainty_method": null,
+    "model_code_and_input_hashes": null,
+    "baseline_death_growth_effector_dynamics_checks": null
+  },
+  "readiness": "Not ready for experimental validation: data, observation model, lab feasibility and frozen acceptance criteria are pending."
+}

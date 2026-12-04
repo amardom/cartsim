@@ -1,0 +1,18 @@
+[
+  {
+    "track_id": "C0_A",
+    "frame_start": 1,
+    "frame_end": 3,
+    "issue": "visible_signal_below_baseline_detection_threshold",
+    "interpretation": "detector_failure_not_evidence_of_effector_loss",
+    "status": "development_observation"
+  },
+  {
+    "track_id": "C2_C",
+    "frame_start": 3,
+    "frame_end": 5,
+    "issue": "crowded_identity_association",
+    "interpretation": "do_not_use_as_confirmed_track_or_death",
+    "status": "unresolved"
+  }
+]

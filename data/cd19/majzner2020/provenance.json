@@ -1,0 +1,21 @@
+{
+  "article_doi": "10.1158/2159-8290.CD-19-0945",
+  "article_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7939454/",
+  "supplement_url": "https://aacr.figshare.com/articles/journal_contribution/Supplementary_Data_from_Tuning_the_Antigen_Density_Requirement_for_CAR_T-cell_Activity/22535654",
+  "supplement_download": "https://ndownloader.figshare.com/files/39998930",
+  "supplement_sha256": "fac26a506f95e84fa259e3b64948dbf51b17fdb820cb5b1fe7448d7230432305",
+  "supplement_md5": "bd38bb1db792a2a775deb7c955b094ea",
+  "emf_member": "word/media/image10.emf",
+  "emf_sha256": "a6ef096d9b44f12cec3cbb853f32aa5408fdb5acfddc479f2b16884f6b5e5f4d",
+  "bitmap_record_offset": 2963892,
+  "bitmap_size": [
+    419,
+    140
+  ],
+  "bitmap_sha256": "d515fb8e95d0649c91689e4c4d76a06f7384167f6e25993c42fe48ef0e467aee",
+  "observations": "Approximate bar means digitized from original embedded raster, NOT event histories or raw replicate values. Six experiments across two donors; pairing and donor assignments unavailable.",
+  "method": "First solid fill row minus one pixel estimates bar edge. Two native pixels of conservative reading uncertainty include edge and axis placement. Means are derived by linear axis mapping.",
+  "digitization_bound_is": "Image-reading bound, not SD, SEM or biological confidence interval",
+  "license": "Supplement CC BY 4.0; Majzner et al., Cancer Discovery 2020, 10:702-723.",
+  "trackpy_doi_is_software_not_data": "10.5281/zenodo.3492186"
+}

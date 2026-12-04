@@ -1,0 +1,32 @@
+{
+  "status": "new_window_checked_without_threshold_retuning",
+  "heldout_scope": "Adjacent temporal window in same acquisition; not independent biology or broad tracker validation",
+  "source_time_indices": [
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+  ],
+  "time_min": [
+    17.100666666666665,
+    31.363183333333332
+  ],
+  "c0_detected_frames": 6,
+  "c0_processing_reference_track_id": 1000000009,
+  "c0_nearest_reference_distance_um": {
+    "min": 0.18756025349920907,
+    "median": 0.3618186515307118,
+    "max": 0.574149293312275
+  },
+  "channel6_formula": "not_recovered_from_inspected_metadata",
+  "confirmed_contacts": 0,
+  "confirmed_deaths": 0,
+  "biological_fit_performed": false,
+  "warning": "No annotated event is not evidence of no biological event.",
+  "plan_sha256": "d00918358325fcc031f132f5617d770d4c9ac34a434ec19dfe17476cce810bc5",
+  "annotation_sha256": "478b1e8bf3081e96b6376f9f576613791d8da57d11578b5a88deeaf4e57953b4",
+  "source_arrays_sha256": "4d2a95238a81f4df383a96320f1132f0e1a760d1fe88af303f1a0dfa2637ba02",
+  "proposal_module_sha256": "b57a0b813b456077a32a480f39332c474d86bed351105519e4971ee57d16e0ad"
+}

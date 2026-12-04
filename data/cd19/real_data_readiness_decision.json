@@ -1,0 +1,12 @@
+{
+  "date": "2026-10-29",
+  "dataset": "BEHAV3D CART ALL Exp28",
+  "technical_benchmark": "go",
+  "target_specific_biological_fitting": "no_go_with_current_evidence",
+  "derived_leukemia_formula": "not_recovered",
+  "confirmed_target_death_events_in_reviewed_sample": 0,
+  "zero_events_does_not_imply_absence": true,
+  "full_acquisition_audited": false,
+  "further_threshold_tuning": "pause_until_new_evidence",
+  "evidence_report": "docs/cd19_real_data_go_no_go.md"
+}

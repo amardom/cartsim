@@ -1,0 +1,9 @@
+{
+  "file_id": "f55211ab2de386f3e1294a4510bbe6e6",
+  "repository_path": "/V1/v09_6_40_120_0-6_hd10/MIP_ROI_9/ROIauto/test_config.yaml",
+  "bytes": 735,
+  "md5": "f9221ecf6421dcb1146a0a31373d40a6",
+  "sha256": "aa74e2cf05ef16fffeb3558809b5a4e83892774e293b36f9295c4249c88b4501",
+  "contents": "UNet inference configuration; no acquisition voxel geometry or timestamps",
+  "raw_file_local": "results/wang_calibration_acquisition_20261031/roi9_test_config.yaml"
+}

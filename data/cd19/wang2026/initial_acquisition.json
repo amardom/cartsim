@@ -1,0 +1,95 @@
+{
+  "schema": "wang2026_initial_acquisition_v1",
+  "article_doi": "10.1038/s41597-026-06829-9",
+  "dataset_doi": "10.57760/sciencedb.19235",
+  "dataset_id": "9cedf7a29c494cc59c49db4a2af54325",
+  "version": "V1",
+  "dataset_license": "CC BY 4.0 according to repository Croissant metadata",
+  "repository_size_bytes": 21499776368379,
+  "sample_selection": "First matched image/prediction pair exposed in public H5 search inventory; technical access/format sample, not outcome-selected or a representative biological cohort.",
+  "sample_context": {
+    "folder": "v09_6_40_120_0-6_hd10",
+    "donor_label": "hd10",
+    "roi_label": "MIP_ROI_9",
+    "frame_filename": "05099",
+    "experimental_elapsed_time_min": null
+  },
+  "files": [
+    {
+      "file_id": "0d5becaf9f99f3cbc46926cb1d9d7c3c",
+      "repository_path": "/V1/v09_6_40_120_0-6_hd10/MIP_ROI_9/ROIauto/05099.h5",
+      "original_name": "05099.h5",
+      "local_name": "sample_raw_05099.h5",
+      "size_bytes": 68420728,
+      "md5": "810f6d7af70b7e4f82cf59f094a95d59",
+      "sha256": "8edf4c42eee2ab365c60c29f348d8d5ada67cb8318db6f42932f208f8e2ff199",
+      "download_url": "https://china.scidb.cn/download?fileId=0d5becaf9f99f3cbc46926cb1d9d7c3c"
+    },
+    {
+      "file_id": "5ec6b76526b7736d89d62b1caa5c9424",
+      "repository_path": "/V1/v09_6_40_120_0-6_hd10/MIP_ROI_9/ROIauto/05099_predictions.h5",
+      "original_name": "05099_predictions.h5",
+      "local_name": "sample_prediction.h5",
+      "size_bytes": 66227,
+      "md5": "db7474b71c5b88a9169d8c389913f9b5",
+      "sha256": "0c6a3b2b693886e1de94738c2ae7ecbab00ce9c7856c4256123c3a0775b063eb",
+      "download_url": "https://china.scidb.cn/download?fileId=5ec6b76526b7736d89d62b1caa5c9424"
+    }
+  ],
+  "verified_hdf5": [
+    {
+      "file": "sample_raw_05099.h5",
+      "sha256": "8edf4c42eee2ab365c60c29f348d8d5ada67cb8318db6f42932f208f8e2ff199",
+      "datasets": [
+        {
+          "key": "raw",
+          "shape": [
+            3,
+            174,
+            256,
+            256
+          ],
+          "dtype": "uint16",
+          "min": 375.0,
+          "max": 475.0,
+          "nonzero": 34209792
+        }
+      ]
+    },
+    {
+      "file": "sample_prediction.h5",
+      "sha256": "0c6a3b2b693886e1de94738c2ae7ecbab00ce9c7856c4256123c3a0775b063eb",
+      "datasets": [
+        {
+          "key": "predictions",
+          "shape": [
+            174,
+            256,
+            256
+          ],
+          "dtype": "uint8",
+          "min": 0.0,
+          "max": 4.0,
+          "nonzero": 130213
+        }
+      ]
+    }
+  ],
+  "local_cache": "data/raw/wang2026/sample_hd10_roi9",
+  "confirmed": [
+    "Public read-only file inventory and direct download without author contact",
+    "Thirteen top-level acquisitions with donor and treated-condition folder labels",
+    "Matched image and prediction spatial shape",
+    "Repository MD5 and locally recorded SHA256",
+    "Nonzero class-specific image contrast in sample channels 1 and 2"
+  ],
+  "not_yet_confirmed": [
+    "Complete timestamp mapping for each volume and alternating marker acquisition",
+    "Every donor/ROI identity matches published experimental metadata",
+    "Target-specific death-marker onset observable in selected temporal sequences",
+    "Reviewed contact histories and tracking/censoring rules",
+    "Complete linked event table suitable for biological rate inference"
+  ],
+  "status": "obtained_for_observability_pilot",
+  "biological_calibration_ready": false
+}

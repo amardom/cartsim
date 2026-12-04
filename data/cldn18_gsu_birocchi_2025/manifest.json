@@ -1,0 +1,68 @@
+{
+  "doi": "https://doi.org/10.1038/s41467-025-61858-z",
+  "source_url": "https://media.springernature.com/original/springer-static/esm/art%3A10.1038%2Fs41467-025-61858-z/MediaObjects/41467_2025_61858_MOESM4_ESM.xlsx",
+  "sha256": "0b884449bf3efe94afbd9b736494bb6dbc3039a112fa52f0d979cf4240a7ab00",
+  "source_sheet": "Figure 4",
+  "panel": "4C",
+  "observation_count": 1800,
+  "et_ratio": 3,
+  "donors": [
+    "ND5",
+    "ND4"
+  ],
+  "replicates_per_donor_condition": 3,
+  "source_time_unit": "hours",
+  "time_range_h": [
+    0,
+    98
+  ],
+  "time_mapping": "B18:B67, cross-checked against V18:V67; WT borrows shared B clock",
+  "signal": "Source-normalized GFP; all initial values 100; not percent survival",
+  "exclusions": [
+    "LINK construct",
+    "Figure 1: unresolved time-label discrepancy"
+  ],
+  "limitations": [
+    "98 h source endpoint exceeds generic methods' 72-96 h",
+    "No absolute antigen density or contact-to-death observations",
+    "Reporter ratio is not a calibrated killing hazard"
+  ],
+  "terminal_reporter_ratios": [
+    {
+      "genotype": "CLDN18.2KO",
+      "donor": "ND4",
+      "time_h": 98.0,
+      "relative_gfp": 1.069737465062055
+    },
+    {
+      "genotype": "CLDN18.2KO",
+      "donor": "ND5",
+      "time_h": 98.0,
+      "relative_gfp": 1.018129715019955
+    },
+    {
+      "genotype": "MesoKO",
+      "donor": "ND4",
+      "time_h": 98.0,
+      "relative_gfp": 0.049995777325956434
+    },
+    {
+      "genotype": "MesoKO",
+      "donor": "ND5",
+      "time_h": 98.0,
+      "relative_gfp": 0.04808550119265262
+    },
+    {
+      "genotype": "WT",
+      "donor": "ND4",
+      "time_h": 98.0,
+      "relative_gfp": 0.05294844053806074
+    },
+    {
+      "genotype": "WT",
+      "donor": "ND5",
+      "time_h": 98.0,
+      "relative_gfp": 0.043695060456916866
+    }
+  ]
+}
